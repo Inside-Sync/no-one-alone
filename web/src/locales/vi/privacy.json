@@ -1,0 +1,59 @@
+{
+  "pause": "Tạm dừng chia sẻ đến ngày mai",
+  "resume": "Tiếp tục chia sẻ",
+  "categories": {
+    "safety": {
+      "name": "Cảnh báo an toàn",
+      "detail": "Té ngã, khẩn cấp, cảnh báo nắng nóng"
+    },
+    "checkin": {
+      "name": "Lần hỏi thăm \"Tôi ổn\"",
+      "detail": "Bà có trả lời không và có khỏe không"
+    },
+    "heart": {
+      "name": "Tim, huyết áp, cơ thể",
+      "detail": "Nhịp tim, HA, cân nặng"
+    },
+    "sleep": {
+      "name": "Giấc ngủ",
+      "detail": "Số giờ và chất lượng giấc ngủ"
+    },
+    "activity": {
+      "name": "Vận động và số bước chân",
+      "detail": "Số bước, đi bộ, thăng bằng"
+    },
+    "mood": {
+      "name": "Tâm trạng và cảm xúc",
+      "detail": "Bà nói mình cảm thấy thế nào"
+    },
+    "meds": {
+      "name": "Thuốc",
+      "detail": "Đã uống hoặc bỏ lỡ"
+    },
+    "speech": {
+      "name": "Thính giác và giọng nói",
+      "detail": "Từ các cuộc trò chuyện hằng ngày của bà"
+    },
+    "home": {
+      "name": "Cảm biến trong nhà",
+      "detail": "Nhiệt độ, chuyển động trong 2 phòng"
+    },
+    "records": {
+      "name": "Hồ sơ sức khỏe",
+      "detail": "Bệnh lý, xét nghiệm, lần khám"
+    },
+    "location": {
+      "name": "Ở nhà hay ra ngoài",
+      "detail": "Không bao giờ hiện địa chỉ hay bản đồ"
+    }
+  },
+  "shareOn": "Đang chia sẻ {{category}} với {{name}}",
+  "shareOff": "Đã ngừng chia sẻ {{category}} với {{name}}",
+  "paused": "Tạm dừng chia sẻ đến 9 giờ sáng mai · cảnh báo an toàn vẫn bật",
+  "resumed": "Đã tiếp tục chia sẻ",
+  "presetDone": {
+    "safety": "Gia đình giờ chỉ thấy cảnh báo an toàn",
+    "all": "Gia đình giờ thấy mọi thứ",
+    "family": "Gia đình thấy hầu hết mọi thứ, trừ tâm trạng của bà"
+  }
+}

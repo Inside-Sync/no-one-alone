@@ -1,0 +1,202 @@
+{
+  "treatment": {
+    "plan": {
+      "meta": "Từ Corniche Stroke Centre · do trợ lý gửi",
+      "source": "Kế hoạch xuất viện, Corniche Stroke Centre",
+      "time": "17 Oct",
+      "summary": {
+        "self": "Bạn bị một cơn đột quỵ nhỏ vào ngày 15 tháng 10. Bệnh viện đã điều trị kịp thời và bạn đang hồi phục tốt. Họ cũng phát hiện nhịp tim của bạn đôi khi không đều, vì vậy có thêm một loại thuốc mới để ngừa cục máu đông.",
+        "family": "Mai bị một cơn đột quỵ nhỏ vào ngày 15 tháng 10. Bệnh viện đã điều trị kịp thời và bà đang hồi phục tốt. Họ cũng phát hiện nhịp tim của bà đôi khi không đều, vì vậy có thêm một loại thuốc mới để ngừa cục máu đông."
+      },
+      "day": 11,
+      "chips": [
+        {
+          "icon": "octagon-x",
+          "tone": "stop",
+          "text": "Ngừng: Aspirin"
+        },
+        {
+          "icon": "ban",
+          "tone": "plain",
+          "text": "Không lái xe trong 1 tháng"
+        },
+        {
+          "icon": "cooking-pot",
+          "tone": "plain",
+          "text": "Ăn ít muối"
+        },
+        {
+          "icon": "droplets",
+          "tone": "plain",
+          "text": "1.5 L nước"
+        }
+      ]
+    },
+    "reminders": {
+      "source": "Nhắc nhở của Noa",
+      "time": "Hôm nay 15:08",
+      "now": "15:08"
+    },
+    "tasks": {
+      "source": "Hộp thuốc và ứng dụng",
+      "time": "Hôm nay 15:08",
+      "items": [
+        {
+          "time": "08:00",
+          "kind": "MED",
+          "icon": "pill",
+          "title": "Apixaban 5 mg + Perindopril 4 mg + Vitamin D 1000 IU",
+          "why": "Ngừa cục máu đông hình thành do nhịp tim không đều. Thay cho aspirin. Hạ huyết áp và bảo vệ não. Bổ sung cho xương, như trước.",
+          "done": true
+        },
+        {
+          "time": "08:15",
+          "kind": "ACTIVITY",
+          "icon": "stethoscope",
+          "title": "Đo huyết áp",
+          "why": "Ngồi nghỉ 5 phút trước khi đo. Mục tiêu dưới 130/80.",
+          "done": true
+        },
+        {
+          "time": "10:00",
+          "kind": "ACTIVITY",
+          "icon": "footprints",
+          "title": "Đi bộ 20 phút",
+          "why": "Đi bộ nhẹ nhàng giúp não hồi phục và giữ huyết áp ổn định.",
+          "done": true
+        },
+        {
+          "time": "11:00",
+          "kind": "ACTIVITY",
+          "icon": "drop",
+          "title": "Uống một cốc nước",
+          "why": "Mục tiêu hôm nay là 1.5 L.",
+          "done": true
+        },
+        {
+          "time": "14:00",
+          "kind": "ACTIVITY",
+          "icon": "speech",
+          "title": "Tập nói, 15 phút",
+          "why": "Luyện các âm mà chuyên viên ngôn ngữ trị liệu đã hướng dẫn.",
+          "done": true
+        },
+        {
+          "time": "16:00",
+          "kind": "ACTIVITY",
+          "icon": "drop",
+          "title": "Uống một cốc nước",
+          "why": "Đã đi được nửa chặng đường.",
+          "done": false
+        },
+        {
+          "time": "18:00",
+          "kind": "MED",
+          "icon": "pill",
+          "title": "Apixaban 5 mg + Amlodipine 5 mg",
+          "why": "Ngừa cục máu đông hình thành do nhịp tim không đều. Thay cho aspirin. Thuốc huyết áp, như trước.",
+          "done": false
+        },
+        {
+          "time": "18:15",
+          "kind": "ACTIVITY",
+          "icon": "stethoscope",
+          "title": "Đo huyết áp",
+          "why": "Lần đo buổi tối.",
+          "done": false
+        },
+        {
+          "time": "21:00",
+          "kind": "MED",
+          "icon": "pill",
+          "title": "Atorvastatin 40 mg",
+          "why": "Hạ cholesterol. Liều tăng từ 20 mg.",
+          "done": false
+        }
+      ]
+    },
+    "medicines": {
+      "source": "Kế hoạch xuất viện",
+      "time": "17 Oct",
+      "items": [
+        {
+          "name": "Apixaban 5 mg",
+          "when": "sáng và tối",
+          "why": "Ngừa cục máu đông hình thành do nhịp tim không đều. Thay cho aspirin.",
+          "change": "New",
+          "entry": "t3"
+        },
+        {
+          "name": "Perindopril 4 mg",
+          "when": "sáng",
+          "why": "Hạ huyết áp và bảo vệ não.",
+          "change": "New",
+          "entry": "t3"
+        },
+        {
+          "name": "Atorvastatin 40 mg",
+          "when": "đêm",
+          "why": "Hạ cholesterol. Liều tăng từ 20 mg.",
+          "change": "Increased",
+          "entry": "t3"
+        },
+        {
+          "name": "Amlodipine 5 mg",
+          "when": "tối",
+          "why": "Thuốc huyết áp, như trước.",
+          "change": "Continue",
+          "entry": "h2"
+        },
+        {
+          "name": "Vitamin D 1000 IU",
+          "when": "sáng",
+          "why": "Bổ sung cho xương, như trước.",
+          "change": "Continue",
+          "entry": ""
+        }
+      ]
+    },
+    "appointments": {
+      "source": "Lịch hẹn bệnh viện và phòng khám",
+      "time": "23 Oct",
+      "items": [
+        {
+          "title": "Tái khám bác sĩ gia đình, BS. Bùi Phương",
+          "when": "Thứ Sáu 23 Oct, 10:30",
+          "entry": "f2"
+        },
+        {
+          "title": "Vật lý trị liệu tại nhà",
+          "when": "Thứ Ba 20 Oct",
+          "entry": "f1"
+        },
+        {
+          "title": "Ngôn ngữ trị liệu (hằng tuần × 6)",
+          "when": "từ Thứ Năm 22 Oct",
+          "entry": "f1"
+        },
+        {
+          "title": "Phòng khám đột quỵ, Corniche",
+          "when": "Thứ Hai 30 Nov, 09:00",
+          "entry": "t4"
+        },
+        {
+          "title": "Xét nghiệm máu (thận, khi dùng apixaban)",
+          "when": "Thứ Sáu 23 Oct",
+          "entry": ""
+        }
+      ]
+    },
+    "warning": {
+      "source": "Hướng dẫn của khoa đột quỵ",
+      "time": "17 Oct"
+    },
+    "calls": {
+      "source": "Cuộc gọi thoại của Noa",
+      "time": "Hôm nay 08:10",
+      "done": [
+        1
+      ]
+    }
+  }
+}

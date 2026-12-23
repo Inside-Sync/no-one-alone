@@ -4,8 +4,11 @@ import { useTranslation } from 'react-i18next'
 import { currentLanguage, LANGUAGE_INFO, LANGUAGES, type Language } from '@/i18n'
 import s from './shell.module.css'
 
+/** The `common:nav` key that names each language for a screen reader, in the language in use. */
+const LABEL_KEY = { en: 'nav.languageEn', ar: 'nav.languageAr', vi: 'nav.languageVi' } as const satisfies Record<Language, string>
+
 /**
- * Language switch, the first item of the header's right group: one pill with both letters, `EN` and `ع`, the active one
+ * Language switch, the first item of the header's right group: one pill with a badge per language, `EN`, `ع` and `VI`, the active one
  * filled. Each state is a real button with `aria-pressed`, so Tab, Enter and Space work and a screen reader hears the language by its own name.
  * `i18n.changeLanguage` re-renders the app, reloads its data in that language, and sets `<html lang dir>`.
  */
@@ -26,7 +29,7 @@ export function LocaleSwitch() {
           id={`locale-${l}`}
           lang={LANGUAGE_INFO[l].html}
           aria-pressed={l === cur}
-          aria-label={t(l === 'en' ? 'nav.languageEn' : 'nav.languageAr')}
+          aria-label={t(LABEL_KEY[l])}
           title={LANGUAGE_INFO[l].name}
           onClick={() => pick(l)}
         >

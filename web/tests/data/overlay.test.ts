@@ -1,7 +1,7 @@
 import i18n from '@/i18n'
 import type { FamilyDoc, PersonDoc } from '@/data/contract'
 import { mockSource } from '@/data/sources/mock'
-import { overlayCircle, overlayLineage, overlayPerson, type Seed } from '@/data/sources/overlay'
+import { overlayCircle, overlayLineage, overlayOrbit, overlayPerson, overlaySharePeople, type Seed } from '@/data/sources/overlay'
 
 const person: PersonDoc = {
   displayName: 'Margaret Collins',
@@ -131,5 +131,38 @@ describe('in Arabic', () => {
     expect(l.generations.map((g) => g.label)).toEqual([t('lineage.generation.grandparents'), t('lineage.generation.self', { name: 'Margaret' }), t('lineage.generation.children')])
     expect(l.generations[2].nodes[0].sub).toBe(`${t('relation.son')}${t('youSuffix')}`)
     expect(l.matrix[0].person).toBe(`Arthur (${t('lineage.toViewer.grandfather')})`)
+  })
+})
+
+describe('in Vietnamese', () => {
+  // The Abu Dhabi seed's names, as core-api writes them.
+  const abuDhabi: Seed = {
+    ...seed,
+    person: { ...person, displayName: 'Moza Al Hammadi' },
+    members: {
+      david: { ...seed.members.david, displayName: 'Hamad' },
+      aisha: { ...seed.members.aisha, displayName: 'Shamma' },
+      james: { ...seed.members.james, displayName: 'Khalid' },
+      sarah: { ...seed.members.sarah, displayName: 'Alia' },
+    },
+  }
+
+  beforeEach(async () => {
+    await i18n.changeLanguage('vi')
+  })
+
+  test('the seed names show as the Vietnamese mock names, by member id', async () => {
+    const share = overlaySharePeople(await mockSource.getSharePeople(), abuDhabi)
+    expect(Object.fromEntries(share.filter((p) => ['james', 'sarah', 'david'].includes(p.id)).map((p) => [p.id, [p.name, p.initials]])))
+      .toEqual({ james: ['Khang', 'K'], sarah: ['Lan', 'L'], david: ['Hùng', 'H'] })
+    const circle = overlayCircle(await mockSource.getCareCircle('margaret'), abuDhabi, 'james')
+    expect(circle.find((m) => m.id === 'aisha')!.name.startsWith('Thắm · ')).toBe(true)
+    expect(overlayPerson(await mockSource.getPerson('margaret'), abuDhabi.person).name).toBe('Trần Mai')
+    expect(overlayOrbit(await mockSource.getOrbitScene(), abuDhabi, 'james').centre.name).toBe('Mai')
+  })
+
+  test('a name changed in Firestore is shown as it is', async () => {
+    const share = overlaySharePeople(await mockSource.getSharePeople(), seed)
+    expect(share.find((p) => p.id === 'james')!.name).toBe('James')
   })
 })

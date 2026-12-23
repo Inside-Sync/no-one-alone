@@ -1,0 +1,482 @@
+{
+  "header": {
+    "title": "Noa · sức khoẻ gia đình",
+    "sub": "Chạm vào một người để mở hồ sơ của họ. Noa làm từng bước; bạn hành động khi đến lượt, hoặc bấm Tiếp<n/>.",
+    "speaks": "Noa nói",
+    "en": "English",
+    "ar": "العربية",
+    "aiLabel": "Bật hoặc tắt AI trực tiếp",
+    "ai": {
+      "live": "AI trực tiếp · các tác nhân Noa",
+      "thinking": "Tác nhân Noa đang suy nghĩ…",
+      "off": "Văn bản soạn sẵn (tắt AI)",
+      "none": "Văn bản soạn sẵn (không có AI trực tiếp ở đây)"
+    },
+    "reset": "Đặt lại"
+  },
+  "tree": {
+    "label": "Cây gia đình",
+    "gen": {
+      "1": "Ông bà",
+      "2": "Cha mẹ",
+      "3": "Con cái"
+    },
+    "open": "Mở hồ sơ của {{name}}",
+    "nameAge": "{{name}}, {{age}}",
+    "months": "{{n}} th",
+    "small": "{{rel}} · {{line}}",
+    "married": "kết hôn",
+    "parentOf": "là cha/mẹ của",
+    "legend": "Lan (con gái của Mai, ở London) và mẹ của An không có trong hộ chiếu sức khoẻ này. Chạm vào bất kỳ ai để mở hồ sơ của họ.",
+    "heart": "{{pct}}",
+    "family": "Gia đình",
+    "show": "Hiện cây gia đình",
+    "collapse": "Thu gọn cây"
+  },
+  "steps": {
+    "label": "Hành trình"
+  },
+  "mode": "Chế độ {{mode}}",
+  "note": {
+    "done": "Xong · {{title}}"
+  },
+  "welcome": {
+    "h": "Phòng ngừa và sàng lọc cho cả gia đình",
+    "p": "Chạm vào bất kỳ ai trong cây để chọn họ và mở hồ sơ. Sau đó là sàng lọc tại nhà: Noa <b>phát hiện</b> từ các tín hiệu, hồ sơ cá nhân và hồ sơ gia đình, <b>bảo vệ</b> dữ liệu của họ, thực hiện <b>sàng lọc tại nhà</b> hai phút (kiểm tra giọng nói và các câu hỏi), rồi chuyển họ đến <b>lộ trình phù hợp</b> theo đúng hướng dẫn, với các quyết định của bác sĩ được tách riêng.",
+    "saeed": {
+      "t": "Sơn, 64 · bắt đầu demo",
+      "d": "Tim đập nhanh hôm nay → kiểm tra giọng nói → câu hỏi → lộ trình phù hợp."
+    },
+    "moza": {
+      "t": "Mai, 78 · bạn",
+      "d": "Về nhà sau đột quỵ: những gì vẫn đáng kiểm tra."
+    },
+    "khalid": {
+      "t": "Khang, 38",
+      "d": "Thấy khoẻ, hút thuốc, chưa từng sàng lọc. Có nguy cơ cholesterol di truyền."
+    },
+    "more": "Hoặc chọn một ca mẫu có sẵn bên dưới khung này."
+  },
+  "em": {
+    "title": "Mức khẩn cấp: ngay lập tức",
+    "text": "{{name}} cần gặp bác sĩ ngay (khoa cấp cứu). Sàng lọc tạm dừng."
+  },
+  "sync": {
+    "live": "Trực tiếp từ thiết bị đeo",
+    "ago": "đồng bộ {{n}} giây trước · mô phỏng trong bản mẫu này",
+    "hr": "{{n}} bpm",
+    "irr": " · không đều",
+    "bp": "{{sbp}}/{{dbp}} mmHg",
+    "wt": "BMI {{bmi}}",
+    "glu": "{{glu}} mmol/L",
+    "how": "Cách đồng bộ hoạt động",
+    "s1": "Đồng hồ, máy đo huyết áp, cân và cảm biến đường huyết ghi lại số đo (nhịp tim từ đồng hồ vài phút một lần lúc nghỉ; cảnh báo nhịp không đều ngay khi xảy ra)",
+    "s2": "Chúng được đưa vào Apple Health (HealthKit) hoặc Health Connect trên điện thoại",
+    "s3": "Ứng dụng InsideSync đồng bộ chúng ở chế độ nền, trong vòng vài phút",
+    "s4": "Một yêu cầu được ký và kiểm tra sự đồng ý sẽ gửi chúng đến No One Alone (đã xây dựng và thử nghiệm cục bộ, chưa triển khai)",
+    "s5": "Tác nhân Chăm sóc cá nhân đọc chúng so với mức bình thường của chính {{name}}",
+    "liveAgo": "Trực tiếp · {{n}} giây trước",
+    "sim": "Mô phỏng trong bản mẫu này"
+  },
+  "dom": {
+    "care": "Chăm sóc cá nhân",
+    "screen": "Sàng lọc",
+    "spec": "Chuyên khoa",
+    "gov": "Chính phủ",
+    "orch": "Bộ điều phối"
+  },
+  "hand": {
+    "rule": "quy tắc {{rule}}",
+    "checked": "Bộ điều phối đã kiểm tra quy tắc {{rule}}: {{text}}",
+    "sameFrom": "{{dom}}: {{agent}}",
+    "from": "{{dom}} · {{agent}}"
+  },
+  "agent": {
+    "skill": "{{name}} · {{role}}",
+    "src": {
+      "live": "AI trực tiếp",
+      "prepared": "Soạn sẵn",
+      "fixed": "Kịch bản cố định",
+      "guardrail": "Rào chắn an toàn"
+    },
+    "say": "Đọc to",
+    "writing": "đang viết…",
+    "thinking": "tác nhân đang suy nghĩ…"
+  },
+  "pattern": {
+    "lab": "Noa Guardian · kiểm tra mẫu hình trực tiếp so với mức bình thường của chính {{name}} · số đo mô phỏng",
+    "foot": "Cách hoạt động: mỗi số đo được so với dải 14 ngày của chính {{name}}, không phải người trung bình. Chỉ nhắc kiểm tra khi một giá trị nằm ngoài dải đó liên tục (tim: từ 10 phút trở lên lúc nghỉ) hoặc vượt ngưỡng an toàn. Trong thực tế, số đo được đồng bộ từ thiết bị qua ứng dụng InsideSync.",
+    "aria": {
+      "hr": "Nhịp tim lúc nghỉ: 14 ngày rồi đến hôm nay",
+      "bp": "Huyết áp, 12 tháng",
+      "glu": "Đường huyết ban đêm, mỗi 20 phút",
+      "wt": "Cân nặng, 12 tháng",
+      "steps": "Số bước, 14 ngày"
+    }
+  },
+  "push": {
+    "to": "Tự động nhắc → {{to}}"
+  },
+  "famw": {
+    "lab": "Hồ sơ sức khoẻ gia đình · cách Noa dùng cho {{name}}",
+    "rel": "Người thân",
+    "cond": "Tình trạng",
+    "src": "Nguồn",
+    "eff": "Quy tắc → ảnh hưởng đến {{name}}",
+    "deg1": "bậc một",
+    "deg2": "bậc hai",
+    "at": "{{cond}} (lúc {{n}})",
+    "foot": "Làm thay đổi kế hoạch · – có xem xét, không thay đổi. Tình trạng của người thân chỉ được dùng khi họ đồng ý; chi tiết không bao giờ hiển thị cho người thân khác, chỉ hiển thị ảnh hưởng.",
+    "none": "Chưa ghi nhận gì."
+  },
+  "flags": {
+    "lab": "Vì sao {{name}} được cảnh báo · ưu tiên theo cộng đồng, không phải chẩn đoán"
+  },
+  "vt": {
+    "plan": "Sàng lọc tại nhà bằng giọng nói · chọn cho {{name}}",
+    "why": "Lý do: {{why}}",
+    "ev": "{{tool}} · {{ev}}",
+    "notUsed": "Không dùng hôm nay ({{n}})",
+    "res": "Kết quả sàng lọc bằng giọng nói"
+  },
+  "path": {
+    "pp": "Ưu tiên theo cộng đồng · trong phạm vi hướng dẫn · Noa có thể đặt lịch",
+    "cd": "Quyết định lâm sàng · chỉ bác sĩ quyết định",
+    "item": "{{n}}. {{name}}",
+    "urg": "{{u}} · {{due}}",
+    "urgCd": "Mức khẩn cấp: {{u}} · {{due}}",
+    "guide": "Hướng dẫn: {{t}}",
+    "for": "Với {{name}}: {{t}}",
+    "st": {
+      "overdue": "quá hạn",
+      "due": "đến hạn",
+      "done": "đã xong",
+      "not yet": "chưa đến",
+      "ended": "đã kết thúc"
+    },
+    "nonePp": "Hiện không có gì đến hạn theo hướng dẫn.",
+    "noneCd": "Hiện không có gì cần quyết định lâm sàng.",
+    "foot": "Mỗi mục có mức khẩn cấp và ngày đến hạn (quy tắc U1); bất cứ điều gì khẩn cấp đều được chuyển lên bác sĩ dù người đó nói “để sau”. Noa xếp thứ tự ưu tiên và đặt lịch các lần kiểm tra theo cộng đồng; Noa không bao giờ chẩn đoán hay điều trị. Các dòng hướng dẫn là bản tóm tắt demo về các chương trình của Bộ Y tế, cần được xác nhận trước khi thí điểm."
+  },
+  "done": {
+    "again": "Chọn người khác",
+    "doctor": "Xem giấy giới thiệu với vai trò bác sĩ →",
+    "accepted": "✓ {{doctor}} đã chấp nhận · {{clinic}} · {{time}}",
+    "declined": "{{doctor}} đã từ chối · {{time}}: {{reason}}"
+  },
+  "card": {
+    "turn": "Đến lượt bạn · {{who}}",
+    "free": "Chạm vào một câu trả lời, hoặc gõ bên dưới.",
+    "confirm": "Xác nhận",
+    "done": "Xong",
+    "waiting": "đang chờ",
+    "protect": {
+      "q": "Noa được dùng những gì, và ai được xem lộ trình?",
+      "data": "Dữ liệu Noa được dùng",
+      "wear": "Thiết bị đeo (ứng dụng InsideSync)",
+      "clinic": "Hồ sơ phòng khám (Malaffi, demo)",
+      "family": "Tiền sử gia đình (cần sự đồng ý của người thân)",
+      "genomic": "Kết quả di truyền (tuỳ chọn; có thể tắt)",
+      "who": "Ai được xem lộ trình",
+      "contact": "{{name}} ({{rel}})",
+      "noAdults": "Chưa liên kết người thân trưởng thành nào."
+    },
+    "qset": {
+      "head": "{{name}}",
+      "tool": "· {{tool}}",
+      "yes": "Có",
+      "no": "Không",
+      "auto": "{{v}} · từ hồ sơ",
+      "autoYes": "có",
+      "autoNo": "không"
+    },
+    "din": {
+      "q": "Thính lực: nghe số trong tiếng ồn",
+      "hint": "· bấm phát để nghe ba chữ số trong tiếng ồn nền, rồi gõ lại. Trong thực tế hãy dùng tai nghe.",
+      "round": "Vòng {{n}} · {{noise}}",
+      "play": "Phát",
+      "aria": "Các chữ số nghe được ở vòng {{n}}",
+      "foot": "Bản demo rút gọn 3 vòng của phương pháp nghe số trong tiếng ồn (bài kiểm tra đã được kiểm chứng dùng khoảng 23 bộ ba số với tiếng ồn thích ứng). Các câu trả lời được điền sẵn cho bản demo; hãy thay đổi để thử."
+    }
+  },
+  "spx": {
+    "title": "Noa Speech Check",
+    "core": "Kiểm tra được kích hoạt",
+    "sub": "So sánh giọng nói hôm nay với giọng nói của chính {{name}}, không phải mức trung bình",
+    "ready": "Sẵn sàng · mức nền từ {{n}} cuộc trò chuyện buổi sáng",
+    "lvl": {
+      "green": "Xanh · như thường ngày",
+      "amber": "Vàng · hơi khác",
+      "red": "Đỏ · thay đổi rõ rệt",
+      "none": "Đỏ · không có câu trả lời"
+    },
+    "normalHis": "Bình thường của ông",
+    "normalHer": "Bình thường của bà",
+    "base": "mức nền · 30 ngày",
+    "today": "Hôm nay",
+    "second": "Hôm nay · lần thử thứ hai",
+    "secs": "{{n}} giây",
+    "typed": "gõ",
+    "runsHim": "Chạy khi Noa cần kiểm tra tình trạng của ông. {{name}} đọc lại một câu ngắn.",
+    "runsHer": "Chạy khi Noa cần kiểm tra tình trạng của bà. {{name}} đọc lại một câu ngắn.",
+    "speak": "Nói",
+    "prompt": "{{name}}, hãy đọc theo câu này: {{sentence}}.",
+    "noaSays": "Noa đang đọc câu; micro sẽ mở khi Noa đọc xong…",
+    "done": "Xong",
+    "takeTime": "Cứ từ từ: nói theo nhịp của bạn. Noa tiếp tục lắng nghe qua các quãng nghỉ và dừng sau từ cuối cùng của bạn khoảng 3 giây (tối đa 20 giây), hoặc bấm Xong.",
+    "stop": "Dừng",
+    "listening": "Đang nghe…",
+    "usual": "Dùng giọng nói bình thường của {{name}}",
+    "unclear": "Dùng giọng hơi ngọng",
+    "slurred": "Dùng giọng ngọng rõ rệt",
+    "noMic": "Ở đây không có micro: hãy gõ câu vào ô bên dưới, hoặc dùng mẫu có sẵn. ",
+    "say": "Hãy nói: ",
+    "saidSecs": " · {{n}} giây",
+    "saidTyped": " · đã gõ",
+    "m": {
+      "measure": "Chỉ số",
+      "today": "Hôm nay",
+      "clar": "Độ rõ (phát âm)",
+      "wpm": "Tốc độ nói",
+      "pause": "Quãng nghỉ giữa các từ",
+      "words": "Số từ nhận diện được",
+      "steady": "Độ ổn định của giọng"
+    },
+    "wpmV": "{{n}} từ/phút",
+    "pauseV": "{{n}} giây",
+    "wordsV": "{{m}}/{{n}}",
+    "steadyV": {
+      "green": "ổn định",
+      "amber": "hơi không ổn định",
+      "red": "không ổn định",
+      "none": "—"
+    },
+    "c1His": "<b>Học giọng của ông</b> từ các cuộc trò chuyện buổi sáng 2 phút",
+    "c1Her": "<b>Học giọng của bà</b> từ các cuộc trò chuyện buổi sáng 2 phút",
+    "c2": "<b>Một câu</b> khi Noa cần kiểm tra",
+    "c3His": "<b>5 chỉ số</b> được so với mức bình thường của chính ông, trong chưa đầy 2 giây",
+    "c3Her": "<b>5 chỉ số</b> được so với mức bình thường của chính bà, trong chưa đầy 2 giây",
+    "c4": "<b>Thay đổi rõ rệt = Đỏ:</b> Noa dừng lại và khuyên đi khám bác sĩ ngay",
+    "foot": "Chạy khi Noa thấy dấu hiệu bất thường, hoặc làm bài kiểm tra phục hồi sau đột quỵ; không bao giờ là xét nghiệm sàng lọc định kỳ cho người không có triệu chứng. Giọng địa phương và máy trợ thính được tính vào mức nền; chỉ lưu điểm số, không lưu bản ghi âm. Đây là phương pháp riêng của Noa, sẽ được kiểm chứng trong giai đoạn thí điểm; các con số ở đây chỉ mang tính minh hoạ.",
+    "micOff": "Micro đang tắt trên trang này. Hãy gõ thay vào đó, hoặc dùng mẫu có sẵn.",
+    "micFail": "Chuyển giọng nói thành văn bản không khởi động được. Hãy gõ thay vào đó, hoặc dùng mẫu có sẵn.",
+    "noWords": "Không nhận được từ nào. Hãy thử lại, gõ vào, hoặc dùng mẫu có sẵn.",
+    "coreRecovery": "Kiểm tra phục hồi"
+  },
+  "comp": {
+    "aria": "Tin nhắn gửi Noa",
+    "ask": "Hỏi Noa một câu…",
+    "working": "Noa đang làm việc…",
+    "speech": "Gõ điều {{name}} nói…",
+    "free": "Trả lời với vai trò {{who}} bằng lời của bạn…",
+    "speak": "Nói",
+    "send": "Gửi",
+    "next": "Tiếp",
+    "nextTitle": "Bàn phím: →"
+  },
+  "team": {
+    "lab": "Dàn tác nhân",
+    "sub": "Trực tiếp: ai đang giữ ca và mọi lần bàn giao",
+    "wait": "Đang chờ một người để chăm sóc",
+    "ruleOk": "quy tắc {{rule}} ✓",
+    "consent": "đồng ý ✓",
+    "logged": "đã ghi nhật ký ✓",
+    "holding": "● đang giữ ca của {{name}}",
+    "can": "{{can}}. Không được: {{cannot}}",
+    "log": "Nhật ký bàn giao",
+    "live": "lượt AI trực tiếp",
+    "prepared": "soạn sẵn",
+    "guardrail": "rào chắn an toàn",
+    "overruled": "AI bị ghi đè",
+    "foot": "Các tác nhân AI viết và đọc nội dung. Quy tắc của Bộ điều phối chọn tác nhân tiếp theo. Con người quyết định điều trị.",
+    "hist": "Mọi thứ cho đến nay ({{n}})",
+    "rules": "Quy tắc đã áp dụng ({{n}})",
+    "gov": "Bộ Y tế · không kèm tên",
+    "k": {
+      "journeys": "hành trình",
+      "booked": "đã đặt lịch",
+      "why": "đã trả lời “vì sao?”",
+      "referrals": "giấy giới thiệu",
+      "rules": "quy tắc đã dùng",
+      "notNow": "để sau",
+      "refAccepted": "đã chấp nhận",
+      "refDeclined": "đã từ chối"
+    }
+  },
+  "tcs": {
+    "h": "Ca thử nhanh",
+    "sub": "Mỗi ca tải một người với dữ liệu và câu trả lời cài sẵn; bấm Tiếp<n/> (hoặc →) để đi từng bước, hoặc tự trả lời. Mọi người và dữ liệu đều là hư cấu.",
+    "context": "Bối cảnh",
+    "try": "Thử",
+    "expect": "Kết quả mong đợi",
+    "run": "Chạy ca này"
+  },
+  "drawer": {
+    "label": "Hồ sơ cá nhân",
+    "close": "Đóng hồ sơ",
+    "relAge": "{{rel}} · {{age}}",
+    "overdue": "{{n}} quá hạn",
+    "due": "{{n}} đến hạn",
+    "ok": "Đã cập nhật đầy đủ",
+    "back": "Quay lại sàng lọc của {{name}}",
+    "start": "Bắt đầu sàng lọc tại nhà với Noa",
+    "details": "Thông tin cá nhân",
+    "medical": "Hồ sơ y tế",
+    "history": "Lịch sử sàng lọc",
+    "family": "Hồ sơ sức khoẻ gia đình · cách Noa sử dụng",
+    "try": "Thử dữ liệu khác (để kiểm tra)",
+    "k": {
+      "nat": "Quốc tịch",
+      "age": "Tuổi",
+      "sex": "Giới tính",
+      "lang": "Ngôn ngữ",
+      "lives": "Nơi ở",
+      "work": "Công việc",
+      "day": "Ngày",
+      "bmi": "BMI",
+      "clinic": "Phòng khám",
+      "doc": "Bác sĩ",
+      "dev": "Thiết bị",
+      "allergy": "Dị ứng",
+      "fits": "Phù hợp nhất",
+      "cond": "Bệnh lý",
+      "meds": "Thuốc",
+      "last": "Hồ sơ gần nhất · {{date}}",
+      "readings": "Số đo tại nhà mới nhất",
+      "gen": "Di truyền"
+    },
+    "lives": "{{home}}, Abu Dhabi",
+    "growth": "trên biểu đồ tăng trưởng",
+    "readings": "HA {{sbp}}/{{dbp}} · tim {{hr}} bpm · {{steps}} bước/ngày",
+    "a1c": " · HbA1c {{a1c}}%",
+    "chol": " · cholesterol {{tc}}/{{hdl}}",
+    "cholNever": " · chưa từng đo cholesterol",
+    "th": {
+      "check": "Kiểm tra",
+      "last": "Lần gần nhất",
+      "every": "Tần suất",
+      "status": "Trạng thái"
+    },
+    "st": {
+      "overdue": "quá hạn",
+      "due": "đến hạn",
+      "done": "đã xong",
+      "not yet": "chưa đến",
+      "ended": "đã kết thúc theo tuổi"
+    },
+    "f": {
+      "hr": "Nhịp tim lúc nghỉ",
+      "sbp": "HA tâm thu",
+      "dbp": "HA tâm trương",
+      "age": "Tuổi",
+      "wt": "Cân nặng",
+      "steps": "Số bước mỗi ngày",
+      "ageM": "Tuổi",
+      "overdueW": "Lần khám quá hạn"
+    },
+    "u": {
+      "bpm": "bpm",
+      "mmHg": "mmHg",
+      "yrs": "tuổi",
+      "kg": "kg",
+      "months": "tháng",
+      "weeks": "tuần"
+    },
+    "t": {
+      "smoker": "Hút thuốc",
+      "bpTx": "Thuốc huyết áp",
+      "dm": "Tiểu đường"
+    },
+    "hint": "Thay đổi một giá trị, rồi chạy lại. Ví dụ: nhịp tim lúc nghỉ từ {{thr}} trở lên khiến Noa tự nhắc làm kiểm tra.",
+    "hintChild": "Thay đổi một giá trị, rồi chạy lại.",
+    "rerun": "Chạy lại Noa cho {{name}}",
+    "foot": "Hồ sơ hư cấu cho bản mẫu. Tình trạng của người thân chỉ hiển thị khi họ đồng ý. Các khoảng thời gian sàng lọc là bản tóm tắt demo; hãy đối chiếu với tiêu chuẩn hiện hành của Bộ Y tế.",
+    "range": "{{min}} đến {{max}}"
+  },
+  "chat": {
+    "fab": "Tin nhắn của Noa",
+    "fabNew": "Tin nhắn của Noa, {{n}} tin mới",
+    "open": "Mở tin nhắn của Noa",
+    "title": "Noa · tin nhắn gia đình",
+    "sub": "Gửi đến gia đình Mai khi có diễn biến",
+    "close": "Đóng tin nhắn",
+    "empty": "Chưa có tin nhắn nào.",
+    "toast": "Gửi {{name}}",
+    "noa": "Noa · {{t}}",
+    "to": "Gửi {{name}} · {{t}}",
+    "you": "bạn",
+    "ph": "Hỏi Noa bất cứ điều gì…",
+    "aria": "Hỏi Noa",
+    "send": "Gửi"
+  },
+  "nowh": {
+    "what": "Điều gì xảy ra ở đây",
+    "did": "Bước này đã làm gì",
+    "past": "{{stage}} · điều đã xảy ra ({{n}})",
+    "open": "Xem điều đã xảy ra ở bước {{stage}}"
+  },
+  "wi": {
+    "try": "Thử xem",
+    "readings": "Số đo của {{name}}",
+    "hint": "Kéo một số đo hoặc chọn một kịch bản. Màu đỏ là nơi Noa hành động, màu xanh là khoẻ mạnh.",
+    "hide": "Ẩn",
+    "edit": "Chỉnh số đo",
+    "scenarios": "Kịch bản",
+    "sc": {
+      "race": "Tim đập nhanh",
+      "slow": "Tim đập rất chậm",
+      "bp": "Cơn tăng huyết áp",
+      "o2": "Oxy thấp",
+      "hypo": "Đường huyết thấp ban đêm",
+      "rhythm": "Cảnh báo nhịp tim",
+      "normal": "Tất cả bình thường"
+    },
+    "f": {
+      "hr": "Nhịp tim lúc nghỉ",
+      "sbp": "HA tâm thu",
+      "dbp": "HA tâm trương",
+      "spo2": "Oxy",
+      "glu": "Đường huyết",
+      "irrAlerts": "Cảnh báo nhịp tim",
+      "wt": "Cân nặng",
+      "age": "Tuổi",
+      "ageM": "Tuổi",
+      "overdueW": "Lần khám tới quá hạn"
+    },
+    "u": {
+      "hr": "bpm",
+      "sbp": "mmHg",
+      "dbp": "mmHg",
+      "spo2": "%",
+      "glu": "mmol/L",
+      "irrAlerts": "14 ngày",
+      "wt": "kg",
+      "age": "tuổi",
+      "ageM": "tháng",
+      "overdueW": "tuần"
+    },
+    "t": {
+      "smoker": "Hút thuốc",
+      "dm": "Tiểu đường",
+      "bpTx": "Thuốc huyết áp",
+      "cvd": "Từng bị nhồi máu cơ tim hoặc đột quỵ"
+    },
+    "run": "Chạy Noa với các số đo này",
+    "reset": "Đặt lại",
+    "heart": "Nguy cơ tim mạch",
+    "heartV": "<b>{{pct}}</b> trong 10 năm ({{cat}}) · tuổi tim {{ha}}",
+    "tests": "Bài kiểm tra bằng giọng nói",
+    "none": "không có",
+    "also": "Cũng đến hạn: {{list}}",
+    "sum": {
+      "bp": "HA {{sbp}}/{{dbp}}",
+      "o2": "O₂ {{n}}%",
+      "glu": "Đường huyết {{n}}",
+      "bmi": "BMI {{n}}",
+      "child": "{{m}} tháng · khám {{v}}",
+      "overdue": "quá hạn {{n}} tuần",
+      "onTime": "đúng hạn"
+    },
+    "resetAria": "Đặt lại số đo của {{name}}"
+  }
+}

@@ -1,0 +1,1021 @@
+{
+  "surroundings": {
+    "homeMap": {
+      "kicker": "Nơi Mai sống",
+      "title": "Al Bateen, Abu Dhabi",
+      "detail": "Abu Dhabi Island · cạnh Corniche",
+      "lat": -33.911,
+      "lng": 151.155,
+      "address": "Villa 12, Street 18, Al Bateen, Abu Dhabi",
+      "legend": [
+        {
+          "color": "#14a08c",
+          "label": "Nhà của Mai"
+        },
+        {
+          "color": "#2f6fb0",
+          "label": "Người thân gần đó"
+        },
+        {
+          "color": "#ffffff",
+          "label": "Dịch vụ y tế",
+          "ring": true
+        },
+        {
+          "color": "#8f6fd0",
+          "label": "Cộng đồng"
+        },
+        {
+          "color": "#9b7fd4",
+          "label": "Cây bóng mát",
+          "round": true
+        }
+      ],
+      "chips": [
+        {
+          "icon": "people",
+          "text": "Hùng · 450 m · đi bộ 6 phút"
+        },
+        {
+          "icon": "clinic",
+          "text": "Bác sĩ gia đình · 350 m"
+        },
+        {
+          "icon": "pill",
+          "text": "Nhà thuốc · 280 m"
+        },
+        {
+          "icon": "hospital",
+          "text": "Corniche Stroke Centre · 3.4 km · 11 phút"
+        },
+        {
+          "icon": "siren",
+          "text": "Xe cứu thương trung vị 9.4 phút (Al Bateen)"
+        },
+        {
+          "icon": "sun",
+          "text": "Thứ Năm 38 °C"
+        }
+      ],
+      "ariaLabel": "Mô hình 3D các con phố của Mai ở Al Bateen: nhà bà trên Street 18, em trai Hùng cách 450 mét về phía tây, phòng khám bác sĩ gia đình và nhà thuốc gần đó, phòng mát của majlis cộng đồng, nhóm đi bộ trong công viên và Khor Al Bateen ở phía nam",
+      "pins": [
+        {
+          "name": "Nhà của Mai",
+          "sub": "Nhà",
+          "color": "#14a08c",
+          "initials": "M",
+          "big": true,
+          "kind": "home",
+          "geo": {
+            "lat": -33.911,
+            "lng": 151.155
+          }
+        },
+        {
+          "name": "Hùng (em trai)",
+          "sub": "",
+          "detail": "450 m · đi bộ 6 phút",
+          "color": "#2f6fb0",
+          "initials": "D",
+          "phase": 0.3,
+          "kind": "family",
+          "geo": {
+            "lat": -33.913964,
+            "lng": 151.151753
+          }
+        },
+        {
+          "name": "Bác sĩ gia đình",
+          "sub": "",
+          "detail": "Al Bateen Family Health Centre · BS. Bùi Phương · 350 m",
+          "color": "#ffffff",
+          "ink": "#0b7f71",
+          "initials": "+",
+          "phase": 0.5,
+          "at": {
+            "x": 162,
+            "y": 132,
+            "z": 12
+          },
+          "kind": "health",
+          "geo": {
+            "lat": -33.908548,
+            "lng": 151.153182
+          }
+        },
+        {
+          "name": "Nhà thuốc",
+          "sub": "",
+          "detail": "280 m · mở cửa đến 21:00",
+          "color": "#ffffff",
+          "ink": "#1fb39c",
+          "initials": "Rx",
+          "phase": 0.7,
+          "at": {
+            "x": 127,
+            "y": 133,
+            "z": 9
+          },
+          "kind": "health",
+          "geo": {
+            "lat": -33.908579,
+            "lng": 151.151856
+          }
+        },
+        {
+          "name": "Phòng mát majlis cộng đồng",
+          "sub": "",
+          "detail": "400 m · 120 chỗ",
+          "color": "#8f6fd0",
+          "initials": "L",
+          "phase": 0.1,
+          "at": {
+            "x": 305,
+            "y": 301,
+            "z": 21
+          },
+          "kind": "community",
+          "geo": {
+            "lat": -33.913861,
+            "lng": 151.158598
+          }
+        },
+        {
+          "name": "Nhóm đi bộ",
+          "sub": "",
+          "detail": "Thứ Năm 9:00 · Al Bateen Park",
+          "color": "#8f6fd0",
+          "initials": "W",
+          "phase": 0.6,
+          "at": {
+            "x": 329,
+            "y": 211,
+            "z": 2
+          },
+          "kind": "community",
+          "geo": {
+            "lat": -33.911031,
+            "lng": 151.159508
+          }
+        },
+        {
+          "name": "→ Corniche Stroke Centre 3.4 km",
+          "sub": "",
+          "detail": "Corniche Stroke Centre · phía đông bắc · 11 phút bằng xe cứu thương",
+          "color": "#ef4e4a",
+          "initials": "",
+          "tag": true,
+          "at": {
+            "x": 398,
+            "y": 398,
+            "z": 2
+          }
+        }
+      ],
+      "walkRing": {
+        "label": "ĐI BỘ 5 PHÚT",
+        "radius": 118
+      },
+      "labels": [
+        {
+          "text": "Al Khaleej Al Arabi St",
+          "x": 345,
+          "y": 150,
+          "bold": true
+        },
+        {
+          "text": "Al Bateen St",
+          "x": 110,
+          "y": 384,
+          "bold": true
+        },
+        {
+          "text": "Street 18",
+          "x": 52,
+          "y": 270
+        },
+        {
+          "text": "Street 9",
+          "x": 250,
+          "y": 305
+        },
+        {
+          "text": "Khor Al Bateen",
+          "x": 300,
+          "y": 12
+        },
+        {
+          "text": "Al Bateen Park",
+          "x": 329,
+          "y": 240
+        },
+        {
+          "text": "Trạm xe buýt",
+          "x": 220,
+          "y": 345
+        }
+      ],
+      "icon": "map-pin"
+    },
+    "watchMap": {
+      "kicker": "Cộng đồng cùng để mắt",
+      "title": "Quanh nhà Mai",
+      "detail": "Những điều cần chú ý khi sống một mình · 8 mục trong bán kính 1 km",
+      "ariaLabel": "Bản đồ 3D các con phố của Mai với cảnh báo khu phố: thi công vỉa hè, kẻ giả danh bảo trì máy lạnh, đèn đường hỏng, lát lại lối đi, lối đi bộ tắt đèn và phòng mát của majlis cộng đồng",
+      "legend": [
+        {
+          "color": "#d9443f",
+          "label": "Hành động"
+        },
+        {
+          "color": "#c88a05",
+          "label": "Lưu ý"
+        },
+        {
+          "color": "#1fb39c",
+          "label": "Hữu ích"
+        }
+      ],
+      "ring": {
+        "label": "KHU VỰC THEO DÕI",
+        "radius": 150
+      },
+      "icon": "eye"
+    },
+    "pins": [
+      {
+        "name": "Mai",
+        "sub": "",
+        "detail": "Nhà",
+        "color": "#14a08c",
+        "initials": "M",
+        "big": true,
+        "kind": "home",
+        "geo": {
+          "lat": -33.911,
+          "lng": 151.155
+        }
+      },
+      {
+        "name": "Thi công vỉa hè",
+        "sub": "",
+        "detail": "Street 9 trước nhà thuốc · mặt đường gồ ghề đến 6 tháng 11",
+        "color": "#c88a05",
+        "initials": "!",
+        "phase": 0.2,
+        "at": {
+          "x": 225,
+          "y": 146,
+          "z": 2
+        },
+        "kind": "alert",
+        "tone": "watch",
+        "geo": {
+          "lat": -33.908988,
+          "lng": 151.155568
+        }
+      },
+      {
+        "name": "Có báo cáo lừa đảo",
+        "sub": "",
+        "detail": "Kẻ giả danh bảo trì máy lạnh · 3 báo cáo trên con phố này từ Thứ Hai",
+        "color": "#d9443f",
+        "initials": "!",
+        "phase": 0.4,
+        "at": {
+          "x": 70,
+          "y": 205,
+          "z": 8
+        },
+        "kind": "alert",
+        "tone": "act",
+        "geo": {
+          "lat": -33.910843,
+          "lng": 151.149697
+        }
+      },
+      {
+        "name": "Đèn đường hỏng",
+        "sub": "",
+        "detail": "Street 18 từ Chủ Nhật · đã báo cho chính quyền thành phố #AD-48213",
+        "color": "#c88a05",
+        "initials": "☾",
+        "phase": 0.6,
+        "at": {
+          "x": 160,
+          "y": 270,
+          "z": 6
+        },
+        "kind": "alert",
+        "tone": "watch",
+        "geo": {
+          "lat": -33.912886,
+          "lng": 151.153106
+        }
+      },
+      {
+        "name": "Lát lại lối đi",
+        "sub": "",
+        "detail": "Al Bateen Park, lối đi phía tây · lát lại đến tháng 11",
+        "color": "#c88a05",
+        "initials": "P",
+        "phase": 0.8,
+        "at": {
+          "x": 350,
+          "y": 235,
+          "z": 6
+        },
+        "kind": "alert",
+        "tone": "watch",
+        "geo": {
+          "lat": -33.911786,
+          "lng": 151.160303
+        }
+      },
+      {
+        "name": "Lối đi tắt đèn",
+        "sub": "",
+        "detail": "Lối đi bộ Khor Al Bateen · tắt đèn từ Thứ Bảy",
+        "color": "#c88a05",
+        "initials": "☾",
+        "phase": 0.1,
+        "at": {
+          "x": 60,
+          "y": 36,
+          "z": 2
+        },
+        "kind": "alert",
+        "tone": "watch",
+        "geo": {
+          "lat": -33.905529,
+          "lng": 151.149318
+        }
+      },
+      {
+        "name": "Phòng mát",
+        "sub": "",
+        "detail": "Majlis cộng đồng · mở 9–8 Thứ Năm · còn 74 chỗ",
+        "color": "#1fb39c",
+        "initials": "M",
+        "phase": 0.5,
+        "at": {
+          "x": 305,
+          "y": 301,
+          "z": 21
+        },
+        "kind": "alert",
+        "tone": "info",
+        "geo": {
+          "lat": -33.913861,
+          "lng": 151.158598
+        }
+      },
+      {
+        "name": "Vắc-xin",
+        "sub": "",
+        "detail": "Nhà thuốc · tiêm cúm và COVID không cần hẹn Thứ Năm–Thứ Bảy",
+        "color": "#1fb39c",
+        "initials": "+",
+        "phase": 0.7,
+        "at": {
+          "x": 127,
+          "y": 133,
+          "z": 9
+        },
+        "kind": "alert",
+        "tone": "info",
+        "geo": {
+          "lat": -33.908579,
+          "lng": 151.151856
+        }
+      }
+    ],
+    "weather": {
+      "heading": "Thời tiết ở Al Bateen",
+      "meta": "Bây giờ · 15:10",
+      "temp": "33°",
+      "summary": "Nắng và ẩm, gió tây bắc nhẹ",
+      "feelsLike": "Cảm giác như 35° · trong nhà 29.5°",
+      "stats": [
+        {
+          "label": "Bình minh",
+          "value": "05:47",
+          "note": "hoàng hôn 17:52"
+        },
+        {
+          "label": "Độ ẩm",
+          "value": "41%",
+          "note": "điểm sương 18°"
+        },
+        {
+          "label": "Áp suất",
+          "value": "1009",
+          "note": "hPa · đang giảm"
+        },
+        {
+          "label": "Thấp nhất đêm nay",
+          "value": "24°",
+          "note": "Thứ Năm · đêm nóng"
+        },
+        {
+          "label": "Bụi",
+          "value": "Cao",
+          "note": "Thứ Năm–Thứ Sáu"
+        },
+        {
+          "label": "Tầm nhìn",
+          "value": "10 km",
+          "note": "quang đãng"
+        }
+      ],
+      "note": "Thứ Năm và Thứ Sáu rất nóng. Gió shamal dự kiến vào tối Thứ Sáu, mang theo bụi và gió giật tới 45 km/h.",
+      "icon": "cloud-sun"
+    },
+    "week": [
+      {
+        "day": "T4",
+        "icon": "sun",
+        "high": 33,
+        "low": 19,
+        "hot": false
+      },
+      {
+        "day": "T5",
+        "icon": "sun",
+        "high": 38,
+        "low": 24,
+        "hot": true
+      },
+      {
+        "day": "T6",
+        "icon": "wind",
+        "high": 36,
+        "low": 18,
+        "hot": true
+      },
+      {
+        "day": "T7",
+        "icon": "cloud",
+        "high": 26,
+        "low": 16,
+        "hot": false
+      },
+      {
+        "day": "CN",
+        "icon": "cloud",
+        "high": 24,
+        "low": 15,
+        "hot": false
+      },
+      {
+        "day": "T2",
+        "icon": "drop",
+        "high": 23,
+        "low": 14,
+        "hot": false
+      },
+      {
+        "day": "T3",
+        "icon": "sun",
+        "high": 25,
+        "low": 15,
+        "hot": false
+      }
+    ],
+    "kpis": [
+      {
+        "icon": "thermometer",
+        "label": "Nhiệt độ",
+        "value": "33",
+        "unit": "°C",
+        "color": "#e07a3f",
+        "baseline": "cao nhất hôm nay",
+        "delta": "cao hơn bình thường 6°",
+        "tone": "warn",
+        "spark": [
+          22,
+          24,
+          27,
+          29,
+          31,
+          32,
+          33,
+          33,
+          33
+        ]
+      },
+      {
+        "icon": "thermometer-sun",
+        "label": "Cảm giác như",
+        "value": "35",
+        "unit": "°C",
+        "color": "#d9443f",
+        "baseline": "không khí ẩm",
+        "delta": "Nóng",
+        "tone": "warn",
+        "spark": [
+          23,
+          25,
+          28,
+          31,
+          33,
+          34,
+          35,
+          35,
+          35
+        ]
+      },
+      {
+        "icon": "wind",
+        "label": "Gió",
+        "value": "22",
+        "unit": "km/h",
+        "color": "#5a7fe0",
+        "baseline": "từ hướng đông bắc",
+        "delta": "Shamal Thứ Sáu",
+        "tone": "good",
+        "spark": [
+          8,
+          10,
+          12,
+          15,
+          18,
+          20,
+          22,
+          22,
+          22
+        ]
+      },
+      {
+        "icon": "glasses",
+        "label": "Cường độ nắng",
+        "value": "11",
+        "unit": "UV",
+        "color": "#c2417a",
+        "baseline": "10 giờ sáng–3:30 chiều",
+        "delta": "Cực đoan: hãy ở chỗ bóng râm",
+        "tone": "bad",
+        "spark": [
+          1,
+          3,
+          6,
+          9,
+          11,
+          11,
+          10,
+          8,
+          6
+        ],
+        "explain": "sun strength"
+      },
+      {
+        "icon": "cloud-rain",
+        "label": "Mưa",
+        "value": "10",
+        "unit": "% khả năng",
+        "color": "#2f6fb0",
+        "baseline": "Thứ Bảy 60%",
+        "delta": "Hôm nay khô ráo",
+        "tone": "good",
+        "spark": [
+          0,
+          0,
+          5,
+          5,
+          10,
+          10,
+          10,
+          10,
+          10
+        ]
+      },
+      {
+        "icon": "wind",
+        "label": "Chất lượng không khí",
+        "value": "Tốt",
+        "unit": "",
+        "color": "#1f8f5f",
+        "baseline": "không khí sạch hôm nay",
+        "delta": "Thứ Bảy nhiều bụi",
+        "tone": "good",
+        "spark": [
+          28,
+          30,
+          31,
+          33,
+          32,
+          31,
+          32,
+          32,
+          32
+        ]
+      },
+      {
+        "icon": "wheat",
+        "label": "Phấn hoa",
+        "value": "Cao",
+        "unit": "",
+        "color": "#c88a05",
+        "baseline": "bụi",
+        "delta": "Để ống hít gần tầm tay",
+        "tone": "warn",
+        "spark": [
+          3,
+          3,
+          4,
+          4,
+          4,
+          5,
+          5,
+          5,
+          5
+        ],
+        "explain": "pollen"
+      },
+      {
+        "icon": "plane",
+        "label": "Tiếng ồn máy bay",
+        "value": "68",
+        "unit": "dB",
+        "color": "#56706e",
+        "baseline": "đường bay",
+        "delta": "Yên tĩnh 11 giờ đêm–6 giờ sáng",
+        "tone": "good",
+        "spark": [
+          50,
+          62,
+          66,
+          68,
+          67,
+          68,
+          66,
+          68,
+          68
+        ],
+        "explain": "plane noise"
+      },
+      {
+        "icon": "flame",
+        "label": "Nguy cơ nắng nóng",
+        "value": "Trung bình",
+        "unit": "",
+        "color": "#d9443f",
+        "baseline": "Cao vào Thứ Năm",
+        "delta": "Đã có kế hoạch",
+        "tone": "warn",
+        "spark": [
+          1,
+          1,
+          1,
+          2,
+          2,
+          2,
+          2,
+          3,
+          3
+        ]
+      },
+      {
+        "icon": "sunrise",
+        "label": "Ánh sáng ban ngày",
+        "value": "13h",
+        "unit": "",
+        "color": "#e2a32c",
+        "baseline": "hoàng hôn 7:14 tối",
+        "delta": "Ngày dài hơn",
+        "tone": "good",
+        "spark": [
+          12.8,
+          12.8,
+          12.9,
+          12.9,
+          12.9,
+          13,
+          13,
+          13,
+          13.03
+        ]
+      },
+      {
+        "icon": "waves",
+        "label": "Gió biển",
+        "value": "Không có",
+        "unit": "",
+        "color": "#2f6fb0",
+        "baseline": "đến Thứ Sáu",
+        "delta": "Đêm ấm",
+        "tone": "warn",
+        "spark": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "icon": "plug-zap",
+        "label": "Nguy cơ mất điện",
+        "value": "Thấp",
+        "unit": "",
+        "color": "#8f6fd0",
+        "baseline": "Trung bình vào Thứ Năm",
+        "delta": "Thuốc trong tủ lạnh vẫn ổn",
+        "tone": "good",
+        "spark": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          2,
+          2,
+          2,
+          2
+        ]
+      }
+    ],
+    "alertsHeading": {
+      "title": "Điều đáng biết khi sống một mình",
+      "meta": "Sống một mình · sắp xếp theo mức khẩn cấp",
+      "icon": "eye"
+    },
+    "alerts": [
+      {
+        "severity": "act",
+        "icon": "shield",
+        "title": "Kẻ giả danh bảo trì máy lạnh ở khu phố của bà",
+        "text": "Kẻ giả danh bảo trì máy lạnh, 3 báo cáo từ Thứ Hai. Trợ lý đã nhắc bà không mở cửa cho người lạ bất ngờ đến. Bà có thể gọi Hùng chỉ bằng một lần chạm nếu có ai khiến bà lo lắng.",
+        "source": "Cảnh sát + hàng xóm · 2 ngày"
+      },
+      {
+        "severity": "act",
+        "icon": "sun",
+        "title": "Nắng nóng Thứ Năm, 38°",
+        "text": "Dự báo trong nhà lên 34° khi máy lạnh hỏng. Đã đặt xe đưa đến phòng mát của majlis cộng đồng lúc 11:00, thêm các lần hỏi thăm lúc 12:00 và 15:00.",
+        "source": "National Centre of Meteorology · hôm nay"
+      },
+      {
+        "severity": "aware",
+        "icon": "people",
+        "title": "Người giữ chìa khóa đi vắng 4–11 tháng 11",
+        "text": "Thắm đi vắng, nên Hùng là người giữ chìa khóa duy nhất. Nên có hộp khóa để nhân viên cấp cứu vào nhà.",
+        "source": "Vòng tròn thân thiết · 1 ngày"
+      },
+      {
+        "severity": "aware",
+        "icon": "target",
+        "title": "Thi công vỉa hè trước nhà thuốc",
+        "text": "Mặt đường gồ ghề đến 6 tháng 11. Lộ trình đi bộ của bà nay đi qua Street 18.",
+        "source": "Chính quyền thành phố · 6 tháng 10"
+      },
+      {
+        "severity": "aware",
+        "icon": "moon",
+        "title": "Đèn đường hỏng trên Street 18",
+        "text": "Đã báo cho chính quyền thành phố. Lần hỏi thăm buổi tối được dời sớm hơn để bà không phải đi bộ về nhà trong bóng tối.",
+        "source": "Trợ lý · Chủ Nhật"
+      },
+      {
+        "severity": "aware",
+        "icon": "eye",
+        "title": "Lát lại lối đi ở Al Bateen Park",
+        "text": "Nhóm đi bộ sẽ họp ở đường Corniche đến hết tháng 11.",
+        "source": "Cư dân · tháng 9"
+      },
+      {
+        "severity": "help",
+        "icon": "plus",
+        "title": "Tiêm cúm và COVID miễn phí",
+        "text": "Tiêm không cần hẹn tại nhà thuốc của bà từ Thứ Năm đến Thứ Bảy. Bà đến hạn tiêm mũi COVID nhắc lại (mũi gần nhất cách đây 7 tháng).",
+        "source": "Nhà thuốc · hôm nay"
+      }
+    ],
+    "newsHeading": {
+      "title": "Tin tức quan trọng với bà",
+      "meta": "Lọc dành cho người 78 tuổi sống một mình ở Al Bateen",
+      "icon": "news"
+    },
+    "newsCategories": [
+      "All",
+      "Health",
+      "Safety",
+      "Weather",
+      "Community",
+      "Transport"
+    ],
+    "news": [
+      {
+        "category": "Health",
+        "source": "Department of Health",
+        "age": "2 giờ",
+        "headline": "Cảnh báo nắng nóng ở Abu Dhabi, Thứ Năm và Thứ Sáu",
+        "body": "Người lớn tuổi mắc bệnh tim nên giữ mát, uống nước và liên lạc với gia đình hai lần mỗi ngày.",
+        "shownBecause": "Hiển thị vì: bệnh tim, máy lạnh trong nhà bị hỏng"
+      },
+      {
+        "category": "Safety",
+        "source": "Abu Dhabi Police",
+        "age": "5 giờ",
+        "headline": "Kẻ giả danh bảo trì máy lạnh nhắm vào cư dân lớn tuổi",
+        "body": "Chúng đòi đặt cọc tiền mặt và thông tin ngân hàng trước khi làm bất cứ việc gì. Cảnh sát khuyến cáo không mở cửa.",
+        "shownBecause": "Hiển thị vì: sống một mình, 3 báo cáo trên phố của bà"
+      },
+      {
+        "category": "Weather",
+        "source": "National Centre of Meteorology",
+        "age": "6 giờ",
+        "headline": "Gió shamal tối Thứ Sáu, bụi và gió giật tới 45 km/h",
+        "body": "Nhiệt độ giảm 12° trong vòng một giờ. Hãy cố định đồ đạc ngoài trời.",
+        "shownBecause": "Hiển thị vì: bàn ghế sân vườn, cây cạnh phòng ngủ"
+      },
+      {
+        "category": "Community",
+        "source": "Abu Dhabi City Municipality",
+        "age": "1 ngày",
+        "headline": "Buổi sáng dành cho người cao tuổi tại majlis cộng đồng, Thứ Ba 3 tháng 11",
+        "body": "Cà phê Ả Rập, khám sức khỏe miễn phí và dịch vụ đưa đón.",
+        "shownBecause": "Hiển thị vì: tiếp xúc xã hội thấp hơn mức bình thường của bà"
+      },
+      {
+        "category": "Transport",
+        "source": "Integrated Transport Centre",
+        "age": "1 ngày",
+        "headline": "Đường Corniche đóng vào Thứ Bảy vì sự kiện thể thao",
+        "body": "Taxi quen của bà sẽ đi lâu hơn; trợ lý đặt xe sớm hơn 20 phút.",
+        "shownBecause": "Hiển thị vì: buổi đọc Quran Thứ Sáu tại majlis dành cho phụ nữ"
+      },
+      {
+        "category": "Health",
+        "source": "Nhà thuốc",
+        "age": "1 ngày",
+        "headline": "Có tiêm cúm và COVID không cần hẹn",
+        "body": "Từ Thứ Năm đến Thứ Bảy, người trên 65 tuổi không cần đặt lịch.",
+        "shownBecause": "Hiển thị vì: đến hạn tiêm COVID nhắc lại"
+      },
+      {
+        "category": "Safety",
+        "source": "Chính quyền thành phố",
+        "age": "2 ngày",
+        "headline": "Dự kiến có bụi vào Thứ Bảy cùng gió shamal",
+        "body": "Hãy đóng cửa sổ và để thuốc hỗ trợ hô hấp ở gần.",
+        "shownBecause": "Hiển thị vì: thỉnh thoảng bị hen"
+      },
+      {
+        "category": "Community",
+        "source": "Thư viện",
+        "age": "2 ngày",
+        "headline": "Phòng mát mở cửa 9–8 giờ Thứ Năm, giữ chỗ cho người trên 75 tuổi",
+        "body": "Nước uống miễn phí, Wi-Fi và phòng yên tĩnh để chợp mắt.",
+        "shownBecause": "Hiển thị vì: kế hoạch ứng phó nắng nóng"
+      }
+    ],
+    "thursday": {
+      "outdoor": [
+        22,
+        24,
+        27,
+        30,
+        33,
+        35,
+        37,
+        38,
+        38,
+        37,
+        36,
+        34,
+        32,
+        30,
+        28,
+        27,
+        26
+      ],
+      "indoor": [
+        26,
+        26.5,
+        27,
+        27.8,
+        28.8,
+        30,
+        31,
+        32,
+        33,
+        33.8,
+        34,
+        33.8,
+        33.2,
+        32.5,
+        31.5,
+        30.8,
+        30
+      ],
+      "coolRoom": {
+        "from": 5,
+        "to": 10,
+        "label": "tại phòng mát majlis cộng đồng"
+      },
+      "plan": [
+        {
+          "at": 3,
+          "label": "uống nước"
+        },
+        {
+          "at": 6,
+          "label": "hỏi thăm"
+        },
+        {
+          "at": 9,
+          "label": "hỏi thăm"
+        },
+        {
+          "at": 12,
+          "label": "hỏi thăm"
+        }
+      ],
+      "legend": [
+        {
+          "color": "#e07a3f",
+          "label": "Ngoài trời"
+        },
+        {
+          "color": "#d9443f",
+          "label": "Trong nhà bà (máy lạnh hỏng)"
+        },
+        {
+          "color": "rgba(143,111,208,.2)",
+          "label": "Kế hoạch của trợ lý"
+        }
+      ]
+    },
+    "air": [
+      {
+        "day": "T4",
+        "quality": "Tốt · 32",
+        "pm25": "9",
+        "pollen": "Cao",
+        "smoke": "Không",
+        "advice": "—",
+        "tone": "good"
+      },
+      {
+        "day": "T5",
+        "quality": "Trung bình · 48",
+        "pm25": "14",
+        "pollen": "Cao",
+        "smoke": "Không",
+        "advice": "Ở trong nhà vào giữa trưa",
+        "tone": "warn"
+      },
+      {
+        "day": "T6",
+        "quality": "Trung bình · 51",
+        "pm25": "16",
+        "pollen": "Cực cao",
+        "smoke": "Không",
+        "advice": "Cảnh báo hen với gió shamal",
+        "tone": "bad"
+      },
+      {
+        "day": "T7",
+        "quality": "Kém · 88",
+        "pm25": "31",
+        "pollen": "Vừa",
+        "smoke": "Có thể",
+        "advice": "Đóng cửa sổ",
+        "tone": "bad"
+      },
+      {
+        "day": "CN",
+        "quality": "Trung bình · 45",
+        "pm25": "12",
+        "pollen": "Vừa",
+        "smoke": "Thấp",
+        "advice": "—",
+        "tone": "warn"
+      },
+      {
+        "day": "T2",
+        "quality": "Tốt · 28",
+        "pm25": "7",
+        "pollen": "Thấp",
+        "smoke": "Không",
+        "advice": "—",
+        "tone": "good"
+      },
+      {
+        "day": "T3",
+        "quality": "Tốt · 30",
+        "pm25": "8",
+        "pollen": "Vừa",
+        "smoke": "Không",
+        "advice": "—",
+        "tone": "good"
+      }
+    ],
+    "airNote": "Thứ Bảy có thể có bụi cùng gió shamal. Lời nhắc dùng ống hít của bà được bật cho những ngày đó."
+  }
+}

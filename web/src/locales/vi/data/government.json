@@ -1,0 +1,1048 @@
+{
+  "government": {
+    "context": {
+      "initials": "DH",
+      "color": "#6d4fc0",
+      "sub": "Department of Health · chương trình sàng lọc · 17 khu vực · 90 ngày qua",
+      "facts": [
+        {
+          "live": true,
+          "label": "Cập nhật",
+          "value": "15:00"
+        },
+        {
+          "live": false,
+          "label": "Chương trình",
+          "value": "6"
+        },
+        {
+          "live": false,
+          "label": "Khu vực dưới 70%",
+          "value": "4"
+        },
+        {
+          "live": false,
+          "label": "Nhóm dưới 10",
+          "value": "được ẩn"
+        }
+      ]
+    },
+    "wellbeing": [
+      {
+        "label": "Tuổi thọ khỏe mạnh",
+        "value": "66.8",
+        "unit": "năm",
+        "delta": "+0.4 so với 2024",
+        "note": "mục tiêu 68 vào năm 2030",
+        "tone": "good",
+        "spark": [
+          65.9,
+          66,
+          66.2,
+          66.3,
+          66.5,
+          66.6,
+          66.8
+        ]
+      },
+      {
+        "label": "Sức khỏe tinh thần tốt",
+        "value": "71",
+        "unit": "%",
+        "delta": "+2 điểm %",
+        "note": "điểm WHO-5 từ 13 trở lên · mục tiêu 75%",
+        "tone": "good",
+        "spark": [
+          66,
+          67,
+          68,
+          68,
+          69,
+          70,
+          71
+        ]
+      },
+      {
+        "label": "Vận động 150 phút mỗi tuần",
+        "value": "38",
+        "unit": "%",
+        "delta": "+3 điểm %",
+        "note": "người trưởng thành · mục tiêu 50%",
+        "tone": "good",
+        "spark": [
+          31,
+          32,
+          33,
+          35,
+          35,
+          36,
+          38
+        ]
+      },
+      {
+        "label": "Béo phì",
+        "value": "27",
+        "unit": "%",
+        "delta": "−1 điểm %",
+        "note": "người trưởng thành · càng thấp càng tốt",
+        "tone": "good",
+        "spark": [
+          29,
+          29,
+          28,
+          28,
+          28,
+          27,
+          27
+        ]
+      },
+      {
+        "label": "Tiểu đường",
+        "value": "16",
+        "unit": "%",
+        "delta": "+1 điểm %",
+        "note": "người trưởng thành · tăng do phát hiện được nhiều hơn",
+        "tone": "warn",
+        "spark": [
+          14,
+          14,
+          15,
+          15,
+          15,
+          16,
+          16
+        ]
+      },
+      {
+        "label": "Huyết áp được kiểm soát",
+        "value": "52",
+        "unit": "%",
+        "delta": "+4 điểm %",
+        "note": "trong số người đang điều trị · mục tiêu 70%",
+        "tone": "warn",
+        "spark": [
+          44,
+          45,
+          47,
+          48,
+          49,
+          51,
+          52
+        ]
+      },
+      {
+        "label": "Tử vong sớm do bệnh mạn tính",
+        "value": "14.1",
+        "unit": "%",
+        "delta": "−0.6 điểm %",
+        "note": "xác suất tử vong ở độ tuổi 30–70 · càng thấp càng tốt",
+        "tone": "good",
+        "spark": [
+          15.2,
+          15,
+          14.8,
+          14.6,
+          14.4,
+          14.3,
+          14.1
+        ]
+      },
+      {
+        "label": "Nhập viện có thể tránh được",
+        "value": "9.4",
+        "unit": "trên 1,000",
+        "delta": "−0.8",
+        "note": "người trưởng thành · càng thấp càng tốt",
+        "tone": "good",
+        "spark": [
+          11,
+          10.8,
+          10.4,
+          10.1,
+          9.9,
+          9.6,
+          9.4
+        ]
+      }
+    ],
+    "recovery": {
+      "headlines": [
+        {
+          "value": "72%",
+          "label": "hồi phục sau 90 ngày"
+        },
+        {
+          "value": "81%",
+          "label": "về nhà và tự lập sau xuất viện 30 ngày"
+        }
+      ],
+      "rows": [
+        {
+          "label": "Đột quỵ",
+          "note": "tự lập sau 90 ngày",
+          "value": 64,
+          "target": 70
+        },
+        {
+          "label": "Nhồi máu cơ tim",
+          "note": "trở lại sinh hoạt bình thường sau 90 ngày",
+          "value": 78,
+          "target": 80
+        },
+        {
+          "label": "Gãy xương hông",
+          "note": "đi lại không cần trợ giúp sau 90 ngày",
+          "value": 58,
+          "target": 65
+        },
+        {
+          "label": "Suy tim",
+          "note": "không tái nhập viện trong 30 ngày",
+          "value": 82,
+          "target": 85
+        },
+        {
+          "label": "Viêm phổi, 65+",
+          "note": "ở nhà, không tái nhập viện trong 30 ngày",
+          "value": 87,
+          "target": 85
+        }
+      ],
+      "note": "Đường kẻ = mục tiêu. Tính từ các cuộc gọi theo dõi và dữ liệu tại nhà mà bệnh nhân chọn chia sẻ. Số liệu minh họa."
+    },
+    "kpis": [
+      {
+        "label": "Kết quả cần xử lý",
+        "value": "2,738",
+        "unit": "90 ngày",
+        "color": "#c88a05",
+        "baseline": "18,170 người lớn được sàng lọc",
+        "delta": "+6% so với quý trước",
+        "tone": "good",
+        "spark": [
+          1880,
+          1990,
+          2090,
+          2190,
+          2290,
+          2400,
+          2500,
+          2620,
+          2738
+        ]
+      },
+      {
+        "label": "Được báo trong 1 ngày",
+        "value": "96",
+        "unit": "%",
+        "color": "#1fb39c",
+        "baseline": "qua ứng dụng, giọng nói hoặc SMS",
+        "delta": "+3 điểm %",
+        "tone": "good",
+        "spark": [
+          88,
+          89,
+          91,
+          92,
+          93,
+          94,
+          95,
+          95,
+          96
+        ]
+      },
+      {
+        "label": "Được chăm sóc kịp thời",
+        "value": "77",
+        "unit": "%",
+        "color": "#d9443f",
+        "baseline": "mục tiêu 85%",
+        "delta": "+5 điểm %",
+        "tone": "warn",
+        "spark": [
+          68,
+          69,
+          71,
+          72,
+          73,
+          74,
+          75,
+          76,
+          77
+        ]
+      },
+      {
+        "label": "Số ngày đến khi điều trị",
+        "value": "20",
+        "unit": "trung vị",
+        "color": "#0b7f71",
+        "baseline": "mục tiêu 30",
+        "delta": "−6 ngày",
+        "tone": "good",
+        "spark": [
+          29,
+          28,
+          27,
+          26,
+          24,
+          23,
+          22,
+          21,
+          20
+        ]
+      },
+      {
+        "label": "Còn tồn quá mục tiêu",
+        "value": "636",
+        "unit": "",
+        "color": "#d9443f",
+        "baseline": "4 khu vực dưới 70%",
+        "delta": "−38 so với quý trước",
+        "tone": "warn",
+        "spark": [
+          700,
+          690,
+          676,
+          664,
+          655,
+          648,
+          642,
+          640,
+          636
+        ]
+      },
+      {
+        "label": "Được kiểm soát sau 3 tháng",
+        "value": "59",
+        "unit": "%",
+        "color": "#1f8f5f",
+        "baseline": "tiểu đường và huyết áp",
+        "delta": "+4 điểm %",
+        "tone": "good",
+        "spark": [
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          58,
+          59
+        ]
+      }
+    ],
+    "areas": [
+      {
+        "name": "Al Bateen",
+        "col": 0,
+        "row": 0,
+        "screened": 820,
+        "actionable": 104,
+        "reached": 90,
+        "coverage": 79,
+        "days": 15,
+        "language": "Tiếng Ả Rập"
+      },
+      {
+        "name": "Al Khalidiya",
+        "col": 1,
+        "row": 0,
+        "screened": 1240,
+        "actionable": 168,
+        "reached": 88,
+        "coverage": 77,
+        "days": 16,
+        "language": "Tiếng Ả Rập"
+      },
+      {
+        "name": "Al Zahiyah",
+        "col": 2,
+        "row": 0,
+        "screened": 960,
+        "actionable": 142,
+        "reached": 81,
+        "coverage": 70,
+        "days": 19,
+        "language": "Tiếng Malayalam"
+      },
+      {
+        "name": "Al Reem",
+        "col": 3,
+        "row": 0,
+        "screened": 1380,
+        "actionable": 176,
+        "reached": 86,
+        "coverage": 72,
+        "days": 17,
+        "language": "Tiếng Anh"
+      },
+      {
+        "name": "Saadiyat",
+        "col": 4,
+        "row": 0,
+        "screened": 410,
+        "actionable": 48,
+        "reached": 89,
+        "coverage": 74,
+        "days": 15,
+        "language": "Tiếng Anh"
+      },
+      {
+        "name": "Al Mushrif",
+        "col": 0,
+        "row": 1,
+        "screened": 880,
+        "actionable": 124,
+        "reached": 85,
+        "coverage": 76,
+        "days": 18,
+        "language": "Tiếng Ả Rập"
+      },
+      {
+        "name": "Al Nahyan",
+        "col": 1,
+        "row": 1,
+        "screened": 910,
+        "actionable": 138,
+        "reached": 80,
+        "coverage": 69,
+        "days": 21,
+        "language": "Tiếng Urdu"
+      },
+      {
+        "name": "Al Muroor",
+        "col": 2,
+        "row": 1,
+        "screened": 760,
+        "actionable": 118,
+        "reached": 78,
+        "coverage": 66,
+        "days": 22,
+        "language": "Tiếng Hindi"
+      },
+      {
+        "name": "Khalifa City",
+        "col": 3,
+        "row": 1,
+        "screened": 1520,
+        "actionable": 212,
+        "reached": 84,
+        "coverage": 73,
+        "days": 19,
+        "language": "Tiếng Ả Rập"
+      },
+      {
+        "name": "MBZ City",
+        "col": 4,
+        "row": 1,
+        "screened": 1310,
+        "actionable": 186,
+        "reached": 80,
+        "coverage": 70,
+        "days": 20,
+        "language": "Tiếng Hindi"
+      },
+      {
+        "name": "Mussafah",
+        "col": 0,
+        "row": 2,
+        "screened": 2280,
+        "actionable": 412,
+        "reached": 58,
+        "coverage": 52,
+        "days": 34,
+        "language": "Tiếng Bengal"
+      },
+      {
+        "name": "Baniyas",
+        "col": 1,
+        "row": 2,
+        "screened": 1180,
+        "actionable": 190,
+        "reached": 72,
+        "coverage": 64,
+        "days": 26,
+        "language": "Tiếng Urdu"
+      },
+      {
+        "name": "Al Shamkha",
+        "col": 2,
+        "row": 2,
+        "screened": 1040,
+        "actionable": 156,
+        "reached": 79,
+        "coverage": 68,
+        "days": 21,
+        "language": "Tiếng Ả Rập"
+      },
+      {
+        "name": "Al Wathba",
+        "col": 3,
+        "row": 2,
+        "screened": 460,
+        "actionable": 82,
+        "reached": 70,
+        "coverage": 58,
+        "days": 27,
+        "language": "Tiếng Ả Rập"
+      },
+      {
+        "name": "Al Dhafra",
+        "col": 0,
+        "row": 3,
+        "screened": 620,
+        "actionable": 104,
+        "reached": 63,
+        "coverage": 54,
+        "days": 31,
+        "language": "Tiếng Ả Rập"
+      },
+      {
+        "name": "Al Ain city",
+        "col": 3,
+        "row": 3,
+        "screened": 1880,
+        "actionable": 286,
+        "reached": 81,
+        "coverage": 71,
+        "days": 20,
+        "language": "Tiếng Ả Rập"
+      },
+      {
+        "name": "Al Ain outskirts",
+        "col": 4,
+        "row": 3,
+        "screened": 520,
+        "actionable": 92,
+        "reached": 68,
+        "coverage": 57,
+        "days": 28,
+        "language": "Tiếng Ả Rập"
+      }
+    ],
+    "districtKicker": "Abu Dhabi · 17 khu vực",
+    "screening": {
+      "pill": "Vượt công suất",
+      "weeks": [
+        {
+          "label": "W36",
+          "value": 176
+        },
+        {
+          "label": "W37",
+          "value": 182
+        },
+        {
+          "label": "W38",
+          "value": 190
+        },
+        {
+          "label": "W39",
+          "value": 201
+        },
+        {
+          "label": "W40",
+          "value": 214
+        },
+        {
+          "label": "W41",
+          "value": 226
+        },
+        {
+          "label": "W42",
+          "value": 238
+        }
+      ],
+      "slots": {
+        "value": 210,
+        "label": "210 suất",
+        "max": 250
+      },
+      "stats": [
+        {
+          "label": "Lời mời đã gửi",
+          "value": "4,120",
+          "note": "bằng 7 ngôn ngữ"
+        },
+        {
+          "label": "Qua cuộc gọi thoại",
+          "value": "38%",
+          "note": "không cần điện thoại thông minh"
+        },
+        {
+          "label": "Ngày phòng khám lưu động",
+          "value": "3",
+          "note": "đã đề nghị 4",
+          "tone": "warn"
+        }
+      ],
+      "campaigns": [
+        {
+          "title": "Sàng lọc tại nơi làm việc, Mussafah",
+          "detail": "Mời 1,800 người · có kết quả sau 5 ngày",
+          "pill": {
+            "tone": "good",
+            "text": "Đang chạy"
+          }
+        },
+        {
+          "title": "Phòng khám lưu động, Al Dhafra",
+          "detail": "Madinat Zayed và Ghayathi · tháng 11",
+          "pill": {
+            "tone": "warn",
+            "text": "Chờ duyệt"
+          }
+        },
+        {
+          "title": "Kiểm tra tiểu đường trước Ramadan",
+          "detail": "1,210 người đang dùng thuốc tiểu đường · từ tháng 1",
+          "pill": {
+            "tone": "plain",
+            "text": "Đã lên kế hoạch"
+          }
+        }
+      ],
+      "approveToast": "Đã duyệt · thêm 4 ngày phòng khám lưu động vào tháng 11"
+    },
+    "facilities": {
+      "average": 75,
+      "rows": [
+        {
+          "name": "Mussafah Family Health Centre",
+          "shortName": "Mussafah FHC",
+          "kind": "fhc",
+          "area": "Mussafah",
+          "capacity": 104,
+          "effectiveness": 62,
+          "inCare": 58,
+          "days": 31,
+          "readmitted": null,
+          "open": 151,
+          "outcome": 48,
+          "outcomeKind": "controlled"
+        },
+        {
+          "name": "Madinat Zayed Health Centre",
+          "shortName": "Madinat Zayed HC",
+          "kind": "fhc",
+          "area": "Al Dhafra",
+          "capacity": 71,
+          "effectiveness": 66,
+          "inCare": 63,
+          "days": 34,
+          "readmitted": null,
+          "open": 29,
+          "outcome": 52,
+          "outcomeKind": "controlled"
+        },
+        {
+          "name": "Mainland Regional Hospital",
+          "shortName": "Mainland Regional",
+          "kind": "hosp",
+          "area": "Baniyas",
+          "capacity": 94,
+          "effectiveness": 71,
+          "inCare": 66,
+          "days": 27,
+          "readmitted": 11.4,
+          "open": 46,
+          "outcome": 58,
+          "outcomeKind": "recovered"
+        },
+        {
+          "name": "Capital General Hospital",
+          "shortName": "Capital General",
+          "kind": "hosp",
+          "area": "Al Zahiyah",
+          "capacity": 82,
+          "effectiveness": 76,
+          "inCare": 74,
+          "days": 22,
+          "readmitted": 9.8,
+          "open": 37,
+          "outcome": 63,
+          "outcomeKind": "recovered"
+        },
+        {
+          "name": "Al Ain Family Health Centre",
+          "shortName": "Al Ain FHC",
+          "kind": "fhc",
+          "area": "Al Ain city",
+          "capacity": 96,
+          "effectiveness": 76,
+          "inCare": 79,
+          "days": 19,
+          "readmitted": null,
+          "open": 41,
+          "outcome": 61,
+          "outcomeKind": "controlled"
+        },
+        {
+          "name": "Al Khalidiya Family Health Centre",
+          "shortName": "Al Khalidiya FHC",
+          "kind": "fhc",
+          "area": "Al Khalidiya",
+          "capacity": 78,
+          "effectiveness": 81,
+          "inCare": 86,
+          "days": 15,
+          "readmitted": null,
+          "open": 12,
+          "outcome": 66,
+          "outcomeKind": "controlled"
+        },
+        {
+          "name": "Al Bateen Family Health Centre",
+          "shortName": "Al Bateen FHC",
+          "kind": "fhc",
+          "area": "Al Bateen",
+          "capacity": 66,
+          "effectiveness": 83,
+          "inCare": 88,
+          "days": 14,
+          "readmitted": null,
+          "open": 9,
+          "outcome": 68,
+          "outcomeKind": "controlled"
+        },
+        {
+          "name": "Corniche Stroke Centre",
+          "shortName": "Corniche Stroke Centre",
+          "kind": "hosp",
+          "area": "Al Bateen",
+          "capacity": 87,
+          "effectiveness": 85,
+          "inCare": 91,
+          "days": 9,
+          "readmitted": 6.1,
+          "open": 4,
+          "outcome": 71,
+          "outcomeKind": "recovered"
+        }
+      ],
+      "note": "Hiệu quả = trung bình của tỷ lệ được chăm sóc kịp thời, kết quả sau 3 tháng, và số ca tái nhập viện tránh được (bệnh viện) hoặc kết quả được xác nhận trong 7 ngày (trung tâm sức khỏe gia đình). Cơ sở và số liệu hư cấu.",
+      "tableNote": "Thấp nhất xếp trước · 8 cơ sở lớn nhất trong 34 cơ sở · 90 ngày qua. Mọi cơ sở đều được đo theo cùng quy tắc vòng khép kín: có người phụ trách, có hạn chót và có bằng chứng điều trị đã bắt đầu. Kết quả sau 3 tháng: hồi phục sau nằm viện, hoặc tiểu đường và huyết áp được kiểm soát đối với trung tâm sức khỏe gia đình. Cơ sở và số liệu hư cấu."
+    },
+    "balance": {
+      "items": [
+        {
+          "icon": "siren",
+          "tone": "bad",
+          "title": "Mussafah Family Health Centre",
+          "detail": "Công suất sử dụng 104% và kém hiệu quả nhất (62). Kết quả bị ứ lại khi phòng khám quá tải."
+        },
+        {
+          "icon": "right",
+          "tone": "good",
+          "title": "Al Bateen Family Health Centre",
+          "detail": "Công suất sử dụng 66%, hiệu quả 83. Còn chỗ cho khoảng 40 lượt khám mỗi tuần."
+        }
+      ],
+      "overflowToast": "Đã duyệt · chuyển bớt lượt khám buổi tối từ Mussafah sang Al Bateen trong 8 tuần"
+    },
+    "stalled": [
+      {
+        "name": "Minh I.",
+        "age": 38,
+        "area": "Mussafah",
+        "result": "HbA1c 8.9%",
+        "openDays": 41,
+        "why": "Chưa liên lạc được: chỉ có SMS, làm ca đêm",
+        "language": "Tiếng Bengal",
+        "next": "Gọi thoại sau 21:00"
+      },
+      {
+        "name": "Quân S.",
+        "age": 55,
+        "area": "Al Dhafra",
+        "result": "BP 172/108",
+        "openDays": 33,
+        "why": "Phòng khám chuyên khoa cách 210 km",
+        "language": "Tiếng Ả Rập",
+        "next": "Khám lần đầu qua telehealth"
+      },
+      {
+        "name": "Tâm R.",
+        "age": 52,
+        "area": "Baniyas",
+        "result": "HbA1c 8.1%",
+        "openDays": 22,
+        "why": "Từ chối: phòng khám quá xa",
+        "language": "Tiếng Urdu",
+        "next": "Chuyển tuyến lại gần nhà hơn"
+      },
+      {
+        "name": "Ánh R.",
+        "age": 44,
+        "area": "Khalifa City",
+        "result": "FIT dương tính",
+        "openDays": 19,
+        "why": "Hết lịch phiên dịch",
+        "language": "Tiếng Tagalog",
+        "next": "Bác sĩ gọi kèm phiên dịch"
+      },
+      {
+        "name": "Thành K.",
+        "age": 49,
+        "area": "Mussafah",
+        "result": "HbA1c 7.0%",
+        "openDays": 15,
+        "why": "Đổi công ty bảo hiểm",
+        "language": "Tiếng Malayalam",
+        "next": "Xác nhận bảo hiểm, giữ nguyên bác sĩ"
+      },
+      {
+        "name": "Thu D.",
+        "age": 63,
+        "area": "Al Mushrif",
+        "result": "LDL 5.3",
+        "openDays": 12,
+        "why": "Không trả lời 3 cuộc gọi",
+        "language": "Tiếng Ả Rập",
+        "next": "Điều dưỡng thăm tại nhà"
+      },
+      {
+        "name": "Hải M.",
+        "age": 57,
+        "area": "Al Muroor",
+        "result": "BP 166/104",
+        "openDays": 9,
+        "why": "Đổi nơi khám, chưa có người phụ trách",
+        "language": "Tiếng Malayalam",
+        "next": "Phân công bác sĩ"
+      }
+    ],
+    "funnel": [
+      {
+        "label": "Kết quả cần xử lý",
+        "value": 2738,
+        "color": "#5a7fe0"
+      },
+      {
+        "label": "Được báo trong 1 ngày",
+        "value": 2628,
+        "color": "#2f6fb0"
+      },
+      {
+        "label": "Đã hiểu",
+        "value": 2492,
+        "color": "#1fb39c"
+      },
+      {
+        "label": "Bác sĩ xác nhận",
+        "value": 2409,
+        "color": "#0b7f71"
+      },
+      {
+        "label": "Đã chuyển tuyến và đặt lịch",
+        "value": 2300,
+        "color": "#c88a05"
+      },
+      {
+        "label": "Đã đi khám lần đầu",
+        "value": 2184,
+        "color": "#e07a3f"
+      },
+      {
+        "label": "Bắt đầu điều trị kịp thời",
+        "value": 2101,
+        "color": "#8f6fd0"
+      },
+      {
+        "label": "Đóng hồ sơ có bằng chứng",
+        "value": 2069,
+        "color": "#6d4fc0"
+      }
+    ],
+    "funnelMinis": [
+      {
+        "label": "Được báo",
+        "value": "0.6 ngày",
+        "note": "trung vị"
+      },
+      {
+        "label": "Xác nhận",
+        "value": "4 ngày",
+        "note": "trung vị"
+      },
+      {
+        "label": "Điều trị",
+        "value": "20 ngày",
+        "note": "trung vị"
+      }
+    ],
+    "referrals": [
+      {
+        "name": "Giáo dục về tiểu đường",
+        "slots": 60,
+        "need": 64
+      },
+      {
+        "name": "Sàng lọc mắt",
+        "slots": 48,
+        "need": 58
+      },
+      {
+        "name": "Nội soi đại tràng",
+        "slots": 18,
+        "need": 26
+      },
+      {
+        "name": "Có hỗ trợ phiên dịch",
+        "slots": 14,
+        "need": 27
+      },
+      {
+        "name": "Soi cổ tử cung",
+        "slots": 12,
+        "need": 15
+      },
+      {
+        "name": "Chuyên gia dinh dưỡng",
+        "slots": 40,
+        "need": 31
+      },
+      {
+        "name": "Tim mạch (huyết áp)",
+        "slots": 30,
+        "need": 22
+      },
+      {
+        "name": "Gọi tái chụp nhũ ảnh",
+        "slots": 24,
+        "need": 18
+      },
+      {
+        "name": "Phòng khám thận",
+        "slots": 16,
+        "need": 8
+      }
+    ],
+    "byLanguage": {
+      "rows": [
+        {
+          "name": "Tiếng Ả Rập",
+          "percent": 86
+        },
+        {
+          "name": "Tiếng Anh",
+          "percent": 87
+        },
+        {
+          "name": "Tiếng Hindi",
+          "percent": 76
+        },
+        {
+          "name": "Tiếng Malayalam",
+          "percent": 79
+        },
+        {
+          "name": "Tiếng Urdu",
+          "percent": 71
+        },
+        {
+          "name": "Tiếng Tagalog",
+          "percent": 68
+        },
+        {
+          "name": "Tiếng Bengal",
+          "percent": 61
+        }
+      ],
+      "note": "Noa nói đầy đủ tiếng Ả Rập, tiếng Anh, tiếng Hindi và tiếng Urdu; tiếng Malayalam, tiếng Tagalog và tiếng Bengal đang ở bản thử nghiệm beta."
+    },
+    "byContact": {
+      "rows": [
+        {
+          "name": "Ứng dụng Noa",
+          "percent": 89
+        },
+        {
+          "name": "Cuộc gọi thoại",
+          "percent": 83
+        },
+        {
+          "name": "Điều dưỡng thăm khám",
+          "percent": 80
+        },
+        {
+          "name": "Chỉ SMS",
+          "percent": 62
+        }
+      ],
+      "note": "Chỉ dùng SMS sẽ bỏ sót những người làm ca đêm. Cuộc gọi thoại bằng ngôn ngữ của họ thu hẹp phần lớn khoảng cách đó."
+    },
+    "programmes": [
+      {
+        "programme": "Tiểu đường (HbA1c)",
+        "tests": "6,920",
+        "inCare": "82%",
+        "outcome": "HbA1c dưới 7%: 58%"
+      },
+      {
+        "programme": "Tăng huyết áp",
+        "tests": "7,410",
+        "inCare": "78%",
+        "outcome": "Dưới 140/90: 64%"
+      },
+      {
+        "programme": "Cholesterol",
+        "tests": "5,880",
+        "inCare": "74%",
+        "outcome": "LDL đạt mục tiêu: 49%"
+      },
+      {
+        "programme": "Ung thư đại trực tràng (FIT)",
+        "tests": "2,140",
+        "inCare": "69%",
+        "outcome": "Nội soi đại tràng trong 30 ngày: 69%"
+      },
+      {
+        "programme": "Vú (chụp nhũ ảnh)",
+        "tests": "1,380",
+        "inCare": "88%",
+        "outcome": "Được đánh giá trong 14 ngày: 88%"
+      },
+      {
+        "programme": "Cổ tử cung",
+        "tests": "1,120",
+        "inCare": "71%",
+        "outcome": "Soi cổ tử cung trong 30 ngày: 71%"
+      }
+    ],
+    "signalsSummary": [
+      {
+        "icon": "target",
+        "tone": "bad",
+        "title": "Kết quả ở Mussafah chưa đến được với dịch vụ chăm sóc",
+        "detail": "58% kịp thời · ca đêm, chỉ liên lạc qua SMS, 6 ngôn ngữ",
+        "pill": {
+          "tone": "bad",
+          "text": "Hành động"
+        }
+      },
+      {
+        "icon": "clinic",
+        "tone": "warn",
+        "title": "Sàng lọc mắt gần đạt công suất",
+        "detail": "3 trung tâm · các tối Thứ Năm kín lịch đến tháng 12",
+        "pill": {
+          "tone": "warn",
+          "text": "Tuần này"
+        }
+      },
+      {
+        "icon": "people",
+        "tone": "warn",
+        "title": "Thời gian phiên dịch cho nội soi đại tràng",
+        "detail": "Người nói tiếng Tagalog và tiếng Bengal phải chờ lâu hơn 9 ngày",
+        "pill": {
+          "tone": "warn",
+          "text": "Xem xét"
+        }
+      }
+    ],
+    "footnote": "Nhân viên Department of Health chỉ thấy số liệu tổng hợp, đã ẩn danh, với các nhóm dưới 10 được ẩn đi. Bác sĩ chỉ thấy bệnh nhân có tên khi người đó đồng ý chia sẻ. Mọi người và số liệu đều là hư cấu, chỉ để minh họa."
+  }
+}

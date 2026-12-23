@@ -3,6 +3,7 @@ import LanguageDetector from 'i18next-browser-languagedetector'
 import { initReactI18next } from 'react-i18next'
 import en from '../locales/en'
 import ar from '../locales/ar'
+import vi from '../locales/vi'
 
 /**
  * i18next with one JSON file per namespace and language: `src/locales/{lng}/{ns}.json`, gathered per language by
@@ -13,13 +14,14 @@ import ar from '../locales/ar'
  * (`i18n.changeLanguage`) re-renders every `useTranslation()` user and re-runs every `useRepo` load.
  * Arabic is right to left: `<html lang dir>` follows the language.
  */
-export const LANGUAGES = ['en', 'ar'] as const
+export const LANGUAGES = ['en', 'ar', 'vi'] as const
 export type Language = (typeof LANGUAGES)[number]
 
 /** Per language: its own name, the short badge on the switcher, the `Intl` locale, the `<html lang>` tag and the text direction. */
 export const LANGUAGE_INFO: Record<Language, { name: string; short: string; intl: string; html: string; dir: 'ltr' | 'rtl' }> = {
   en: { name: 'English', short: 'EN', intl: 'en-GB', html: 'en', dir: 'ltr' },
   ar: { name: 'العربية', short: 'ع', intl: 'ar-AE-u-nu-latn', html: 'ar', dir: 'rtl' },
+  vi: { name: 'Tiếng Việt', short: 'VI', intl: 'vi-VN', html: 'vi', dir: 'ltr' },
 }
 
 export const NAMESPACES = [
@@ -27,7 +29,7 @@ export const NAMESPACES = [
 ] as const
 
 // Explicit imports (not import.meta.glob) so this module also loads outside Vite, e.g. in Playwright's e2e helpers.
-const resources = { en, ar }
+const resources = { en, ar, vi }
 
 void i18n
   .use(LanguageDetector)
@@ -50,6 +52,12 @@ export const currentLanguage = (): Language => {
   const lng = i18n.resolvedLanguage
   return (LANGUAGES as readonly string[]).includes(lng ?? '') ? (lng as Language) : 'en'
 }
+
+/**
+ * The language for core-api and the test-case engine, which speak only English and Arabic: Arabic stays Arabic,
+ * every other UI language (Vietnamese) asks for English.
+ */
+export const backendLanguage = (lng: string = currentLanguage()): 'en' | 'ar' => (lng.startsWith('ar') ? 'ar' : 'en')
 
 /** The `Intl` locale for dates, numbers and lists in the language in use (or in `lng`, an i18next language). */
 export const intlLocale = (lng?: string): string => {

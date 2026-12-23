@@ -1,0 +1,253 @@
+{
+  "signals": {
+    "kpis": [
+      {
+        "label": "Khu vực dưới 70%",
+        "value": "4",
+        "unit": "trên 17",
+        "color": "#d9443f",
+        "baseline": "Mussafah thấp nhất",
+        "delta": "−1 so với quý trước",
+        "tone": "good",
+        "spark": [
+          6,
+          6,
+          5,
+          5,
+          5,
+          5,
+          4,
+          4,
+          4
+        ]
+      },
+      {
+        "label": "Quá mục tiêu chưa xử lý",
+        "value": "636",
+        "unit": "",
+        "color": "#d9443f",
+        "baseline": "theo lý do, bên phải",
+        "delta": "−38 so với quý trước",
+        "tone": "warn",
+        "spark": [
+          700,
+          690,
+          676,
+          664,
+          655,
+          648,
+          642,
+          640,
+          636
+        ]
+      },
+      {
+        "label": "Cần thông dịch viên",
+        "value": "96",
+        "unit": "ca",
+        "color": "#c88a05",
+        "baseline": "Tagalog, Bengal",
+        "delta": "+11",
+        "tone": "warn",
+        "spark": [
+          61,
+          66,
+          70,
+          74,
+          79,
+          83,
+          88,
+          92,
+          96
+        ]
+      },
+      {
+        "label": "Quyết định đã duyệt",
+        "value": "3",
+        "unit": "quý này",
+        "color": "#1f8f5f",
+        "baseline": "suất buổi tối, khám từ xa",
+        "delta": "+2",
+        "tone": "good",
+        "spark": [
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          2,
+          2,
+          3
+        ]
+      }
+    ],
+    "signals": [
+      {
+        "title": "Người làm ca đêm không nhận được SMS",
+        "areas": "Mussafah, Baniyas",
+        "type": "Tiếp cận",
+        "affected": "312 kết quả",
+        "since": "5 tuần",
+        "status": "Đang diễn ra",
+        "tone": "bad"
+      },
+      {
+        "title": "Thời gian thông dịch cho nội soi đại tràng",
+        "areas": "Tất cả khu vực",
+        "type": "Công bằng",
+        "affected": "41 người",
+        "since": "3 tuần",
+        "status": "Đang diễn ra",
+        "tone": "bad"
+      },
+      {
+        "title": "Khám mắt gần hết chỗ",
+        "areas": "Khalifa City, thành phố Al Ain, Al Mushrif",
+        "type": "Công suất",
+        "affected": "58 ca chuyển tuyến mỗi tuần",
+        "since": "2 tuần",
+        "status": "Đang theo dõi",
+        "tone": "warn"
+      },
+      {
+        "title": "Phải đi xa đến phòng khám chuyên khoa",
+        "areas": "Al Dhafra, vùng ngoại ô Al Ain",
+        "type": "Khả năng tiếp cận",
+        "affected": "63 người",
+        "since": "Kéo dài",
+        "status": "Có kế hoạch",
+        "tone": "warn"
+      },
+      {
+        "title": "Mất giấy chuyển tuyến khi đổi nơi cung cấp dịch vụ",
+        "areas": "Al Muroor, Al Nahyan",
+        "type": "Người phụ trách",
+        "affected": "8 ca",
+        "since": "4 tuần",
+        "status": "Đã sửa quy tắc",
+        "tone": "plain"
+      },
+      {
+        "title": "Ramadan từ giữa tháng Hai",
+        "areas": "Tất cả khu vực",
+        "type": "Lịch",
+        "affected": "1,210 người dùng thuốc đái tháo đường",
+        "since": "trong 3 tháng nữa",
+        "status": "Đã lên kế hoạch",
+        "tone": "plain"
+      },
+      {
+        "title": "Đợt sàng lọc tại nơi làm việc",
+        "areas": "Mussafah",
+        "type": "Chương trình",
+        "affected": "1,800 người được mời",
+        "since": "1 tuần",
+        "status": "Đang chạy",
+        "tone": "good"
+      }
+    ],
+    "weekly": [
+      [
+        34,
+        22,
+        12
+      ],
+      [
+        33,
+        23,
+        12
+      ],
+      [
+        31,
+        24,
+        11
+      ],
+      [
+        30,
+        26,
+        11
+      ],
+      [
+        29,
+        27,
+        10
+      ],
+      [
+        27,
+        28,
+        10
+      ],
+      [
+        25,
+        28,
+        9
+      ],
+      [
+        23,
+        27,
+        9
+      ]
+    ],
+    "weeklyLabels": {
+      "notReached": "Chưa tiếp cận được",
+      "waiting": "Chờ suất khám",
+      "declined": "Từ chối hoặc chưa có người phụ trách"
+    },
+    "feed": [
+      {
+        "source": "DỮ LIỆU XÉT NGHIỆM · Các phòng xét nghiệm Abu Dhabi",
+        "age": "Hôm nay",
+        "headline": "Số lượng HbA1c tăng 22% sau đợt sàng lọc tại nơi làm việc ở Mussafah",
+        "body": "Noa đã lên lịch cuộc gọi thoại sau 21:00 bằng tiếng Bengal, Urdu, Hindi và Malayalam."
+      },
+      {
+        "source": "CÔNG SUẤT · Các trung tâm sức khỏe gia đình",
+        "age": "2 ngày",
+        "headline": "Khám mắt gần hết chỗ tại 3 trung tâm",
+        "body": "Đề xuất thêm 4 suất tối Thứ Năm. Đang chờ phê duyệt."
+      },
+      {
+        "source": "CÔNG BẰNG · Phân tích chương trình",
+        "age": "5 ngày",
+        "headline": "Người nói tiếng Tagalog chờ nội soi đại tràng lâu hơn 9 ngày",
+        "body": "Nút thắt là thời gian thông dịch viên, không phải suất làm thủ thuật."
+      },
+      {
+        "source": "LỊCH · Nhóm chương trình",
+        "age": "1 tuần",
+        "headline": "Dự kiến Ramadan bắt đầu từ giữa tháng Hai",
+        "body": "Cuộc trò chuyện về kế hoạch nhịn ăn sẽ được nhắc cho 1,210 người dùng thuốc đái tháo đường từ đầu tháng Một."
+      },
+      {
+        "source": "CHẤT LƯỢNG · Chăm sóc ban đầu",
+        "age": "1 tuần",
+        "headline": "Khám mắt hằng năm cho người đái tháo đường đạt 64%",
+        "body": "Thấp hơn chuẩn 70% ở 9 trong 17 khu vực."
+      }
+    ],
+    "decisions": [
+      {
+        "title": "Cuộc gọi thoại buổi tối bằng 4 ngôn ngữ",
+        "detail": "Mussafah và Baniyas · 8 tuần"
+      },
+      {
+        "title": "4 suất khám mắt buổi tối Thứ Năm",
+        "detail": "3 trung tâm · từ 23 Oct"
+      },
+      {
+        "title": "2 danh sách nội soi đại tràng có thông dịch viên hỗ trợ",
+        "detail": "Bệnh viện đối tác · tháng Mười Một"
+      },
+      {
+        "title": "Khám lần đầu từ xa cho Al Dhafra",
+        "detail": "Chuyển tuyến chuyên khoa · quy tắc thí điểm"
+      },
+      {
+        "title": "Ngày phòng khám lưu động tại Al Wathba",
+        "detail": "2 ngày trong tháng Mười Một · tiếng Ả Rập và Urdu"
+      }
+    ],
+    "footnote": "Các đề xuất đến từ quy tắc chương trình và dữ liệu ca của Noa. Mọi thay đổi đều do con người phê duyệt. Số liệu minh họa."
+  }
+}

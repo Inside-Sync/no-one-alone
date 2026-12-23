@@ -1,0 +1,305 @@
+{
+  "careCircle": [
+    {
+      "id": "david",
+      "initials": "H",
+      "color": "#2f6fb0",
+      "name": "Hùng · em trai của bà",
+      "note": "Cách 450 m · người được gọi đầu tiên",
+      "role": {
+        "tone": "good",
+        "text": "Sẵn sàng"
+      },
+      "technicalName": "Hùng · em trai",
+      "technicalNote": "450 m · gọi đầu tiên",
+      "icon": "user-round"
+    },
+    {
+      "id": "james",
+      "initials": "K",
+      "color": "#e07a3f",
+      "name": "Khang · bạn",
+      "note": "Al Ain · con trai của bà",
+      "role": {
+        "tone": "brand",
+        "text": "Thứ hai"
+      },
+      "technicalName": "Khang · bạn",
+      "technicalNote": "Al Ain · con trai của bà",
+      "icon": "user-round"
+    },
+    {
+      "id": "sarah",
+      "initials": "L",
+      "color": "#c2417a",
+      "name": "Lan · con gái",
+      "note": "London · nhận cập nhật",
+      "role": {
+        "tone": "plain",
+        "text": "Cập nhật"
+      },
+      "technicalName": "Lan · con gái",
+      "technicalNote": "London · chỉ nhận cập nhật",
+      "icon": "user-round"
+    },
+    {
+      "id": "priya",
+      "initials": "Q",
+      "color": "#8a6bd1",
+      "name": "Quỳnh · điều dưỡng cộng đồng",
+      "note": "Các ngày trong tuần",
+      "role": {
+        "tone": "plain",
+        "text": "Dự phòng"
+      },
+      "technicalName": "Quỳnh Sharma",
+      "technicalNote": "Điều dưỡng cộng đồng · các ngày trong tuần",
+      "icon": "stethoscope"
+    },
+    {
+      "id": "aisha",
+      "initials": "T",
+      "color": "#c2611f",
+      "name": "Thắm · hàng xóm",
+      "note": "Cách hai nhà · có chìa khóa",
+      "role": {
+        "tone": "plain",
+        "text": "Dự phòng"
+      },
+      "technicalName": "Thắm · hàng xóm",
+      "technicalNote": "Cách hai nhà · giữ chìa khóa",
+      "icon": "home"
+    }
+  ],
+  "circleOrbit": [
+    {
+      "id": "david",
+      "name": "Hùng",
+      "sub": "Em trai · 450 m",
+      "initials": "H",
+      "ring": 0,
+      "angle": 0.5,
+      "colors": [
+        "#cfe0fb",
+        "#2f6fb0",
+        "#173a66"
+      ]
+    },
+    {
+      "id": "nurse",
+      "name": "Quỳnh",
+      "sub": "Điều dưỡng cộng đồng",
+      "initials": "Q",
+      "ring": 0,
+      "angle": 3.6,
+      "colors": [
+        "#ddd0ff",
+        "#8a6bd1",
+        "#45308a"
+      ]
+    },
+    {
+      "id": "james",
+      "name": "Khang",
+      "sub": "Con trai · Al Ain (bạn)",
+      "initials": "K",
+      "ring": 1,
+      "angle": 1.4,
+      "colors": [
+        "#ffd2b0",
+        "#e07a3f",
+        "#8f3e14"
+      ]
+    },
+    {
+      "id": "sarah",
+      "name": "Lan",
+      "sub": "Con gái · London",
+      "initials": "L",
+      "ring": 1,
+      "angle": 4.4,
+      "colors": [
+        "#ffd0e4",
+        "#c2417a",
+        "#6e1d43"
+      ]
+    },
+    {
+      "id": "hosp",
+      "name": "Corniche Stroke Centre",
+      "sub": "Al Bateen · 3.4 km",
+      "initials": "+",
+      "ring": 2,
+      "angle": 2.5,
+      "colors": [
+        "#ffffff",
+        "#eef5f4",
+        "#a9bdba"
+      ],
+      "ink": "#e0413d"
+    }
+  ],
+  "orbitRings": [
+    {
+      "radius": 78,
+      "y": -2,
+      "speed": 0.18
+    },
+    {
+      "radius": 126,
+      "y": 2,
+      "speed": 0.1
+    },
+    {
+      "radius": 172,
+      "y": 8,
+      "speed": 0.055,
+      "dashed": true
+    }
+  ],
+  "orbitScene": {
+    "nodes": [
+      {
+        "id": "david",
+        "name": "Hùng",
+        "sub": "Em trai · 450 m",
+        "initials": "H",
+        "ring": 0,
+        "angle": 0.5,
+        "colors": [
+          "#cfe0fb",
+          "#2f6fb0",
+          "#173a66"
+        ]
+      },
+      {
+        "id": "nurse",
+        "name": "Quỳnh",
+        "sub": "Điều dưỡng cộng đồng",
+        "initials": "Q",
+        "ring": 0,
+        "angle": 3.6,
+        "colors": [
+          "#ddd0ff",
+          "#8a6bd1",
+          "#45308a"
+        ]
+      },
+      {
+        "id": "james",
+        "name": "Khang",
+        "sub": "Con trai · Al Ain (bạn)",
+        "initials": "K",
+        "ring": 1,
+        "angle": 1.4,
+        "colors": [
+          "#ffd2b0",
+          "#e07a3f",
+          "#8f3e14"
+        ]
+      },
+      {
+        "id": "sarah",
+        "name": "Lan",
+        "sub": "Con gái · London",
+        "initials": "L",
+        "ring": 1,
+        "angle": 4.4,
+        "colors": [
+          "#ffd0e4",
+          "#c2417a",
+          "#6e1d43"
+        ]
+      },
+      {
+        "id": "hosp",
+        "name": "Corniche Stroke Centre",
+        "sub": "Al Bateen · 3.4 km",
+        "initials": "+",
+        "ring": 2,
+        "angle": 2.5,
+        "colors": [
+          "#ffffff",
+          "#eef5f4",
+          "#a9bdba"
+        ],
+        "ink": "#e0413d"
+      }
+    ],
+    "rings": [
+      {
+        "radius": 78,
+        "y": -2,
+        "speed": 0.18
+      },
+      {
+        "radius": 126,
+        "y": 2,
+        "speed": 0.1
+      },
+      {
+        "radius": 172,
+        "y": 8,
+        "speed": 0.055,
+        "dashed": true
+      }
+    ],
+    "centre": {
+      "initials": "M",
+      "label": "Mai, 78",
+      "name": "Mai",
+      "calmSub": "An toàn ở nhà",
+      "alertSub": "Cần giúp đỡ ngay"
+    }
+  },
+  "sharePeople": [
+    {
+      "id": "james",
+      "name": "Khang",
+      "role": "Con trai · Al Ain",
+      "color": "#e07a3f",
+      "initials": "K",
+      "emergency": true
+    },
+    {
+      "id": "sarah",
+      "name": "Lan",
+      "role": "Con gái · London",
+      "color": "#c2417a",
+      "initials": "L",
+      "emergency": false
+    },
+    {
+      "id": "david",
+      "name": "Hùng",
+      "role": "Em trai · 450 m",
+      "color": "#2f6fb0",
+      "initials": "H",
+      "emergency": true
+    },
+    {
+      "id": "priya",
+      "name": "Quỳnh",
+      "role": "Điều dưỡng cộng đồng",
+      "color": "#8a6bd1",
+      "initials": "Q",
+      "emergency": false
+    },
+    {
+      "id": "gp",
+      "name": "BS. Bùi Phương",
+      "role": "Bác sĩ gia đình của bà",
+      "color": "#0b7f71",
+      "initials": "GP",
+      "emergency": false
+    },
+    {
+      "id": "hosp",
+      "name": "Bệnh viện",
+      "role": "Chỉ khi khẩn cấp",
+      "color": "#2563a8",
+      "initials": "H",
+      "emergency": false
+    }
+  ]
+}

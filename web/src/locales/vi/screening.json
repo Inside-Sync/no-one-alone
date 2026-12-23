@@ -1,0 +1,142 @@
+{
+  "loop": {
+    "cases": {
+      "title": "Cần một người xử lý ngay",
+      "meta": "Sắp xếp theo hạn · Noa lo các bước thường lệ",
+      "head": [
+        "Bệnh nhân",
+        "Kết quả",
+        "Bước",
+        "Vì sao ở đây",
+        "Hạn"
+      ],
+      "actionHead": "Hành động",
+      "fine": "Ca chỉ xuất hiện ở đây khi Noa không thể đẩy tiếp: không có phản hồi, giấy giới thiệu bị từ chối, thiếu người phụ trách hoặc kết quả mà bác sĩ phải thông báo trước.",
+      "done": "Xong",
+      "dueDone": "xong"
+    },
+    "due": {
+      "in": "còn {{t}}",
+      "late": "trễ {{t}}",
+      "dh": "{{d}} ngày {{h}} giờ",
+      "hm": "{{h}} giờ {{m}} phút",
+      "ms": "{{m}} phút {{s}} giây"
+    },
+    "caseMeta": "{{age}} · {{code}}",
+    "feed": {
+      "title": "Từ bệnh nhân và phòng xét nghiệm",
+      "meta": "Bản tin mô phỏng",
+      "you": "BẠN",
+      "yourAction": "{{action}} · {{name}}"
+    },
+    "steps": {
+      "title": "Mỗi ca đang ở đâu",
+      "meta": "Các ca · thời gian chờ lâu nhất so với hạn",
+      "open": "Mở kết quả cần xem xét"
+    },
+    "slots": {
+      "title": "Khung giờ khám tuần này",
+      "meta": "Đã đặt trên số có sẵn",
+      "count": "{{booked}} / {{total}}",
+      "approve": "Phê duyệt",
+      "approved": "✓ Đã phê duyệt",
+      "toast": "Đã phê duyệt · Noa cập nhật các lựa chọn đặt lịch"
+    },
+    "foot": "Người phụ trách và thời hạn do quy tắc chương trình đặt ra. Noa thông báo, giải thích và đặt lịch; Noa không bao giờ chẩn đoán, giới thiệu hay đóng một ca. Bệnh nhân là giả định."
+  },
+  "review": {
+    "list": {
+      "title": "Đang chờ bác sĩ xem xét",
+      "meta": "{{n}} kết quả",
+      "fine": "Hạn xác nhận: 7 ngày kể từ khi có kết quả. Các ca quá hạn sẽ chuyển cho điều phối viên."
+    },
+    "nameAge": "{{name}}, {{age}}",
+    "confirmed": "Đã xác nhận",
+    "summary": {
+      "title": "Tóm tắt Noa đã chuẩn bị",
+      "titleOther": "Tóm tắt",
+      "metaFull": "{{name}}, {{age}}",
+      "suggests": "Noa gợi ý · bác sĩ quyết định",
+      "confirm": "Xác nhận và gửi kế hoạch",
+      "draft": "Lưu bản nháp",
+      "draftToast": "Đã lưu bản nháp. Chưa gửi gì.",
+      "sentToast": "Đã gửi kế hoạch. Các giấy giới thiệu đã đến phòng khám và Khang đã được báo bằng tiếng Ả Rập."
+    },
+    "why": {
+      "title": "Vì sao cách này nhanh hơn",
+      "items": [
+        "Ông đã hiểu kết quả trước buổi khám.",
+        "Câu hỏi và hồ sơ của ông nằm trên một trang.",
+        "Xét nghiệm và giấy giới thiệu được điền sẵn theo lộ trình.",
+        "Một cú nhấp gửi giấy giới thiệu và báo cho ông bằng tiếng Ả Rập.",
+        "Không có gì được gửi cho đến khi bác sĩ quyết định."
+      ]
+    },
+    "back": "Quay lại Tổng quan"
+  },
+  "referrals": {
+    "list": {
+      "title": "Hộp thư giới thiệu",
+      "meta": "Từ các bác sĩ, qua A2A",
+      "fine": "Giấy giới thiệu không được chấp nhận trong 2 ngày làm việc sẽ quay về điều phối viên kèm lý do.",
+      "line": "{{to}} · từ {{from}}",
+      "accepted": "Đã chấp nhận",
+      "declined": "Đã từ chối"
+    },
+    "detail": {
+      "meta": "FHIR ServiceRequest · demo",
+      "to": "Đến",
+      "from": "Từ",
+      "why": "Lý do",
+      "understood": "Đã hiểu",
+      "preferences": "Nguyện vọng",
+      "consent": "Đồng ý",
+      "suggests": "Noa gợi ý",
+      "accept": "Chấp nhận và đặt lịch",
+      "decline": "Từ chối kèm lý do",
+      "acceptedNote": "Đã chấp nhận. Bạn phụ trách bước tiếp theo. Noa báo cho bệnh nhân và đặt khung giờ.",
+      "declinedNote": "Đã từ chối kèm lý do. Quay về điều phối viên ngay hôm nay.",
+      "acceptedToast": "Đã chấp nhận · đã bắt đầu tính hạn đặt lịch",
+      "declinedToast": "Đã từ chối · điều phối viên nhận ca hôm nay"
+    },
+    "noa": {
+      "tag": "Mới · từ Noa",
+      "meta": "FHIR ServiceRequest · từ Noa lúc {{time}}",
+      "understood": "Bước tiếp theo ✓ · mức khẩn ✓ · lý do ✓",
+      "notUnderstood": "Chưa được xác nhận",
+      "booked": "Noa đã đặt lịch",
+      "bookedNone": "Chưa đặt gì.",
+      "decide": "Bạn quyết định",
+      "decideNone": "Bác sĩ không cần quyết định gì.",
+      "results": "Kết quả xét nghiệm tại nhà",
+      "resultsNone": "Không có xét nghiệm tại nhà nào được thực hiện.",
+      "note": "Ghi chú giới thiệu",
+      "level": {
+        "good": "Bình thường",
+        "warn": "Ranh giới",
+        "bad": "Đã gắn cờ",
+        "plain": "Đã ghi nhận"
+      },
+      "source": {
+        "live": "Do AI trực tiếp viết",
+        "prepared": "Văn bản soạn sẵn",
+        "guardrail": "Rào chắn an toàn: văn bản soạn sẵn",
+        "fixed": "Kịch bản cố định"
+      },
+      "acceptedToast": "Đã chấp nhận · {{name}} và gia đình đã được báo",
+      "declinedToast": "Đã từ chối · gia đình đã được báo lý do",
+      "acceptedAt": "{{doctor}} đã chấp nhận lúc {{time}} · {{name}} và gia đình đã được báo",
+      "declinedAt": "{{doctor}} đã từ chối lúc {{time}}: {{reason}} · gia đình đã được báo lý do",
+      "reasonTitle": "Vì sao từ chối?",
+      "reason": {
+        "specialist": "Cần bác sĩ chuyên khoa khác",
+        "seen": "Vừa được khám gần đây",
+        "tests": "Cần làm thêm xét nghiệm trước",
+        "other": "Lý do khác"
+      },
+      "otherPlaceholder": "Nhập lý do",
+      "confirm": "Xác nhận từ chối",
+      "cancel": "Hủy"
+    }
+  }
+}

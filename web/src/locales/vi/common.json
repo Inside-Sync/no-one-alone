@@ -1,0 +1,836 @@
+{
+  "explain": {
+    "heart rate": "Số lần tim đập mỗi phút. Nhịp tim của bà cao hơn mức bình thường một chút, điều này có thể xảy ra khi thời tiết nóng.",
+    "blood pressure": "Lực máu đẩy lên thành động mạch của bà. Chỉ số tâm thu đã nhích lên trong 6 tuần, làm tăng nguy cơ đột quỵ. Uống thuốc buổi tối mỗi ngày là cách đơn giản nhất để khắc phục.",
+    "calm score": "Còn gọi là biến thiên nhịp tim. Càng cao nghĩa là cơ thể bà đang thư giãn và hồi phục; càng thấp nghĩa là cơ thể chịu nhiều căng thẳng hơn do nóng, ngủ kém hoặc bệnh.",
+    "sleep": "Thời gian thực sự ngủ. Bà đang ngủ ít hơn thường lệ và thức giấc nhiều hơn vào ban đêm.",
+    "steps": "Số bước chân do đồng hồ và điện thoại của bà ghi nhận.",
+    "walking speed": "Tốc độ bà đi bộ trên mặt phẳng. Tốc độ chậm dần qua nhiều tuần là một trong những dấu hiệu sớm rõ nhất của nguy cơ té ngã cao hơn.",
+    "tablets": "Hộp thuốc thông minh ghi lại thời điểm bà uống từng liều.",
+    "calls answered": "Số cuộc gọi hỏi thăm hằng ngày mà bà đã nghe máy.",
+    "speaking pace": "Đo trong cuộc trò chuyện hằng ngày. Những thay đổi nhỏ có thể là dấu hiệu sớm của mệt mỏi, tâm trạng đi xuống hoặc thay đổi trí nhớ.",
+    "time with people": "Các cuộc gọi, lượt thăm và chuyến đi chơi cùng người khác.",
+    "home temperature": "Lấy từ cảm biến ở phòng khách của bà. Trên 28° cơ thể phải làm việc nhiều hơn, nhất là khi có bệnh tim.",
+    "weight": "Lấy từ cân trong phòng tắm của bà. Tăng đột ngột 2 kg trong 3 ngày có thể là dấu hiệu tích tụ dịch.",
+    "pollen": "Bụi và cát. Vào những ngày gió bão, bụi có thể gây hen suyễn, kể cả ở người hiếm khi bị.",
+    "sun strength": "Chỉ số UV. 11 là mức cực đoan: da có thể bị cháy nắng chỉ sau chưa đầy 10 phút.",
+    "plane noise": "Al Bateen nằm cạnh sân bay hàng không điều hành. Các chuyến bay dừng vào ban đêm nên giấc ngủ của bà không bị ảnh hưởng.",
+    "pre-arrival packets": "Gói FHIR R4 (Patient, Condition, MedicationStatement, AllergyIntolerance, Observation) được gửi đến khoa cấp cứu khi nâng mức xử trí, kèm sự đồng ý đã lưu hồ sơ.",
+    "door to ct": "Số phút trung vị từ lúc đến khoa cấp cứu đến lần chụp CT đầu tiên khi nghi đột quỵ, so sánh ca đến có gói thông tin với mốc lịch sử.",
+    "notice before arrival": "Khoảng thời gian trung vị giữa lúc nhận gói thông tin và lúc xe cứu thương đến khu phân loại."
+  },
+  "explainFallback": {
+    "hospital": "Chỉ số cuốn chiếu được tính từ dữ liệu bệnh nhân đã đăng ký và dữ liệu trích xuất từ hệ thống thông tin khoa cấp cứu; làm mới mỗi 15 phút.",
+    "individual": "So với mức bình thường của chính Mai trong 30 ngày qua, nên phản ánh đúng điều bình thường với bà.",
+    "government": "Tổng hợp từ người trưởng thành được sàng lọc ở 17 khu vực của Abu Dhabi. Các nhóm dưới 10 người được ẩn đi."
+  },
+  "chatIntro": "Hôm nay Mẹ ổn định. Có một việc cần xử lý: huyết áp của mẹ đã nhích lên trong 6 tuần, và Thứ Năm sẽ nóng 38 °C.",
+  "chatQa": [
+    [
+      "Hôm nay giọng mẹ nghe thế nào?",
+      "Rõ ràng và vui vẻ lúc 13:02. Tốc độ nói 132 từ/phút, chậm hơn một chút so với mức thường lệ 141, và mẹ hỏi lại \"sao ạ?\" hai lần, nên phụ đề vẫn được bật."
+    ],
+    [
+      "Vì sao nguy cơ đột quỵ cao?",
+      "Bốn yếu tố: huyết áp buổi sáng tăng 14 mmHg, bỏ lỡ 3 liều buổi tối, hai người thân bị đột quỵ trước tuổi 70, và hai cảnh báo nhịp tim không đều trong tuần này. Đây là mức nguy cơ, không phải chẩn đoán."
+    ],
+    [
+      "Còn đợt nóng Thứ Năm thì sao?",
+      "Tôi sẽ thêm một cuộc hỏi thăm giữa trưa, nhắc mẹ uống nước mỗi 2 giờ và đề nghị đưa mẹ đến phòng mát của majlis cộng đồng. Thắm nhà bên có thể sang xem mẹ lúc 15:00."
+    ],
+    [
+      "Tuần này tôi nên làm gì?",
+      "Duyệt việc hộp thuốc cho Hùng và đặt lịch khám bác sĩ gia đình cho mẹ. Cả hai đều chỉ cần một lần chạm. Tôi cũng có thể soạn tin nhắn cho Lan."
+    ]
+  ],
+  "sosScript": {
+    "intro": "Gọi xe cứu thương. Hãy đọc to nội dung này.",
+    "address": "Villa 12, Street 18, Al Bateen, Abu Dhabi",
+    "rows": [
+      [
+        "Địa chỉ",
+        "Villa 12, Street 18, Al Bateen, Abu Dhabi"
+      ],
+      [
+        "Bệnh nhân",
+        "Trần Mai, 78 tuổi, sống một mình"
+      ],
+      [
+        "Triệu chứng",
+        "Nói ngọng từ 02:04, nhịp tim 142"
+      ],
+      [
+        "Lần cuối khỏe",
+        "01:22"
+      ],
+      [
+        "Thuốc",
+        "Amlodipine, aspirin, atorvastatin · dị ứng penicillin"
+      ],
+      [
+        "Ra vào nhà",
+        "Em trai đến lúc 02:11 mang theo chìa khóa · hàng xóm Thắm giữ một chìa dự phòng"
+      ]
+    ],
+    "note": "Trợ lý soạn sẵn nội dung này. Người thật sẽ là người gọi."
+  },
+  "packetNote": "Chỉ được gửi dưới dạng gói FHIR đến khoa cấp cứu tiếp nhận khi có tình huống khẩn cấp, kèm sự đồng ý đã lưu hồ sơ.",
+  "notifications": [
+    [
+      "triangle-alert",
+      "Cần bạn đồng ý: hộp thuốc hằng tuần do Hùng chuẩn bị",
+      "Hôm qua 21:40",
+      "warn"
+    ],
+    [
+      "flame",
+      "Cảnh báo nắng nóng Thứ Năm · kế hoạch đã sẵn sàng",
+      "2 giờ trước",
+      "warn"
+    ],
+    [
+      "shield",
+      "Có báo cáo về các vụ giả danh bảo trì máy lạnh ở khu phố của bà",
+      "5 giờ trước",
+      "bad"
+    ],
+    [
+      "circle-check",
+      "Bác sĩ Bùi Phương đã đọc báo cáo huyết áp",
+      "Hôm qua 16:42",
+      "good"
+    ],
+    [
+      "smile",
+      "Mai đã có cuộc trò chuyện vui vẻ lúc 13:02",
+      "2 giờ trước",
+      "good"
+    ]
+  ],
+  "condActions": [
+    [
+      "Hỏi bà về việc này",
+      "Đã thêm vào cuộc trò chuyện tiếp theo của bà",
+      "Đã thêm"
+    ],
+    [
+      "Trao đổi với bác sĩ Bùi Phương",
+      "Đã thêm vào chương trình buổi khám bác sĩ gia đình",
+      "Đã thêm"
+    ]
+  ],
+  "onceLabels": {
+    "Approve": "✓ Đã duyệt",
+    "Ask Hamad to set up a pill box": "✓ Đã nhờ Hùng",
+    "Send BP report to Dr Fatima Al Ali": "✓ Đã gửi",
+    "Call Mum": "Đang gọi…",
+    "Review": "✓ Đã xem xét",
+    "Page stroke team": "✓ Đã gọi nhóm đột quỵ",
+    "Divert": "✓ Đã gửi yêu cầu chuyển hướng"
+  },
+  "drawerActions": {
+    "row": [
+      [
+        "Hỏi bà về việc này",
+        "Đã thêm vào cuộc trò chuyện tiếp theo của bà",
+        "Đã thêm"
+      ],
+      [
+        "Chia sẻ với gia đình",
+        "Đã chia sẻ",
+        "Đã chia sẻ"
+      ]
+    ],
+    "alert": [
+      [
+        "Báo cho Mai bằng giọng nói",
+        "Mai sẽ nghe thông tin này trong cuộc gọi tiếp theo",
+        "Sẽ báo cho bà"
+      ],
+      [
+        "Chia sẻ với Hùng",
+        "Đã gửi cho Hùng",
+        "Đã gửi"
+      ],
+      [
+        "Đánh dấu đã xử lý",
+        "Đã đánh dấu là đã xử lý",
+        "Đã xử lý"
+      ]
+    ],
+    "news": [
+      [
+        "Đọc cho Mai nghe",
+        "Bà sẽ nghe bản tóm tắt ngắn lúc 18:00",
+        "Đã xếp hàng"
+      ],
+      [
+        "Chia sẻ với gia đình",
+        "Đã chia sẻ với vòng tròn chăm sóc",
+        "Đã chia sẻ"
+      ]
+    ]
+  },
+  "pageLoading": "Đang tải…",
+  "pageError": {
+    "text": "Chúng tôi chưa thể tải trang này.",
+    "retry": "Thử lại",
+    "toast": "Chưa thể tải nội dung đó · vui lòng thử lại"
+  },
+  "saveFailed": "Không lưu được thay đổi đó · đã hoàn tác",
+  "keptPrivate": {
+    "title": "Được giữ riêng tư",
+    "body": "Mai đã chọn không chia sẻ nội dung này với {{viewerName}}. Đó là quyết định của bà, và bà có thể đổi bất cứ lúc nào.",
+    "action": {
+      "label": "Nhẹ nhàng hỏi Mai",
+      "toast": "Mai sẽ nhận được một lời đề nghị nhẹ nhàng để bà đồng ý hoặc từ chối",
+      "done": "Đã gửi đề nghị"
+    },
+    "bodyPaused": "Mai đã chọn không chia sẻ nội dung này với {{viewerName}} lúc này. Bà đã tạm dừng chia sẻ đến 9 giờ sáng ngày mai. Cảnh báo an toàn vẫn đến với bạn."
+  },
+  "noa": "Noa",
+  "hearingMode": "Chế độ nghe",
+  "you": "bạn",
+  "nav": {
+    "bellToast": "Hôm nay có 3 cập nhật: 2 thường lệ, 1 cần bạn duyệt",
+    "notifications": "Thông báo",
+    "demo": "Demo cảnh báo ban đêm",
+    "language": "Ngôn ngữ",
+    "signedInAs": "Đã đăng nhập với tên {{name}}",
+    "sections": "Các mục",
+    "chooseView": "Chọn chế độ xem",
+    "brandBy": "bởi InsideSync",
+    "whose": "Chế độ xem của ai",
+    "whoSelf": "Mai (ứng dụng của chính bà)",
+    "whoFamily": "Gia đình & người chăm sóc",
+    "search": {
+      "placeholder": "Tìm người, khu vực…",
+      "label": "Tìm kiếm",
+      "results": "Kết quả tìm kiếm",
+      "person": "Người",
+      "patient": "Hồ sơ bệnh nhân · {{why}}",
+      "suburb": "Khu vực · Abu Dhabi"
+    },
+    "languageEn": "Tiếng Anh",
+    "languageAr": "Tiếng Ả Rập",
+    "languageVi": "Tiếng Việt",
+    "brand": "No One Alone",
+    "selfName": "Trần Mai",
+    "selfInitials": "MH",
+    "liveBadge": "TRỰC TIẾP",
+    "replayBadge": "PHÁT LẠI",
+    "themeDark": "Chế độ tối",
+    "themeLight": "Chế độ sáng",
+    "tour": "Trường hợp của Mai",
+    "benchmark": "Đánh giá chuẩn",
+    "benchmarkLabel": "Chạy đánh giá chuẩn",
+    "benchmarkTitle": "Đánh giá chuẩn",
+    "benchmarkClose": "Đóng đánh giá chuẩn",
+    "benchmarkLoading": "Đang tải đánh giá chuẩn…"
+  },
+  "views": {
+    "buttons": {
+      "individual": "Cá nhân",
+      "hospital": "Bệnh viện",
+      "government": "Chính phủ"
+    },
+    "banners": {
+      "individual": "Chế độ cá nhân · Mai và gia đình bà",
+      "hospital": "Bệnh viện và phòng khám · Corniche Stroke Centre và các trung tâm sức khỏe gia đình",
+      "government": "Chế độ chính phủ · Department of Health, Abu Dhabi"
+    },
+    "users": {
+      "individual": {
+        "name": "Nguyễn Khang",
+        "toast": "Đã đăng nhập với tên Khang"
+      },
+      "hospital": {
+        "name": "BS. Hồ Quân",
+        "toast": "Đã đăng nhập với tên BS. Hồ Quân · bác sĩ cấp cứu"
+      },
+      "government": {
+        "name": "Quản lý chương trình",
+        "toast": "Đã đăng nhập với vai trò quản lý chương trình · Department of Health (demo)"
+      }
+    }
+  },
+  "tabs": {
+    "family": {
+      "health": "Sức khỏe",
+      "record": "Hồ sơ chăm sóc",
+      "treatment": "Điều trị",
+      "live": "Cảnh báo ban đêm (phát lại)"
+    },
+    "self": {
+      "me": "Một ngày của tôi",
+      "health": "Sức khỏe của tôi",
+      "record": "Hồ sơ chăm sóc của tôi",
+      "treatment": "Điều trị của tôi",
+      "around": "Quanh tôi",
+      "lineage": "Sức khỏe gia đình",
+      "device": "Điện thoại của tôi"
+    },
+    "hospital": {
+      "overview": "Tổng quan",
+      "patients": "Hồ sơ bệnh nhân",
+      "referrals": "Chuyển tuyến",
+      "ed": "Ca cấp cứu đến"
+    },
+    "government": {
+      "population": "Sức khỏe cộng đồng",
+      "signals": "Tín hiệu chương trình"
+    }
+  },
+  "pageTitles": {
+    "me": "Xin chào, Mai",
+    "health": "Sức khỏe · Trần Mai",
+    "record": "Hồ sơ chăm sóc của tôi",
+    "treatment": "Điều trị của tôi",
+    "around": "Quanh bà · Trần Mai",
+    "lineage": "Health Lineage · gia đình Nguyễn và Trần",
+    "device": "Điện thoại của Mai",
+    "live": "Cảnh báo ban đêm · phát lại ngày 15 tháng 10",
+    "overview": "Tổng quan · Corniche Stroke Centre",
+    "patients": "Hồ sơ bệnh nhân",
+    "referrals": "Hộp thư chuyển tuyến · phòng khám tiểu đường, mắt và nội soi đại tràng",
+    "ed": "Ca cấp cứu đến · Corniche Stroke Centre",
+    "review": "Kết quả cần xem xét · BS. Tạ Ngọc",
+    "population": "Sức khỏe cộng đồng · Abu Dhabi",
+    "signals": "Tín hiệu chương trình · Abu Dhabi"
+  },
+  "context": {
+    "selfBanner": "Chế độ xem của chính Mai · bà kiểm soát thông tin của mình",
+    "familyBanner": "Chế độ gia đình & người chăm sóc · {{viewerName}} chỉ thấy những gì Mai chia sẻ",
+    "sees": "{{viewerName}} thấy <b>{{seen}} trên {{total}}</b> mục Mai chia sẻ",
+    "pausedBold": "Mai đã tạm dừng chia sẻ đến 9 giờ sáng ngày mai.",
+    "pausedRest": "Bạn vẫn nhận được cảnh báo an toàn ngay lập tức."
+  },
+  "lock": {
+    "paused": "Mai đã tạm dừng chia sẻ đến ngày mai",
+    "keeps": "Mai giữ riêng tư mục {{name}} của bà",
+    "checking": "Đang kiểm tra những gì Mai chia sẻ"
+  },
+  "drawer": {
+    "close": "Đóng",
+    "compared": "So với",
+    "change": "Thay đổi"
+  },
+  "notFound": {
+    "title": "Không tìm thấy trang",
+    "text": "Trang này không tồn tại.",
+    "link": "Về trang chủ"
+  },
+  "suppression": {
+    "token": "<10",
+    "label": "Dưới 10, được ẩn để bảo vệ quyền riêng tư",
+    "note": "Các nhóm dưới 10 được ẩn để bảo vệ quyền riêng tư. Dấu \"<10\" không có nghĩa là số không."
+  },
+  "charts": {
+    "zoomIn": "Phóng to",
+    "zoomOut": "Thu nhỏ",
+    "timeline": "Dòng thời gian",
+    "table": "Bảng",
+    "heatmap": "Bản đồ nhiệt sinh hoạt hằng ngày, {{days}} ngày theo {{hours}} giờ",
+    "heatmapUnusual": "; đã đánh dấu {{count}} giờ bất thường",
+    "notYet": "Chưa có",
+    "cell": "{{day}} {{hour}}:00 · {{pct}}% so với đỉnh",
+    "radarOverall": "Tổng thể {{score}} trên 100: ",
+    "sparkline": "Xu hướng từ {{from}} đến {{to}}",
+    "ringLabel": "{{label}}: {{value}} trên {{max}}{{unit}}",
+    "ringOf": "trên {{max}}{{unit}}",
+    "lineSeries": "{{name}} từ {{from}} đến {{to}}",
+    "projected": " (phần nét đứt là dự báo)",
+    "threshold": "; ngưỡng {{label}}",
+    "district": "Bản đồ cột 3D của 17 khu vực Abu Dhabi",
+    "north": "B"
+  },
+  "avatarNames": [
+    [
+      "margaret",
+      "margaret"
+    ],
+    [
+      "david",
+      "david"
+    ],
+    [
+      "aisha",
+      "aisha"
+    ],
+    [
+      "james",
+      "james"
+    ],
+    [
+      "sarah",
+      "sarah"
+    ],
+    [
+      "priya",
+      "priya"
+    ],
+    [
+      "moza",
+      "margaret"
+    ],
+    [
+      "khalid",
+      "james"
+    ],
+    [
+      "alia",
+      "sarah"
+    ],
+    [
+      "hamad",
+      "david"
+    ],
+    [
+      "fatima",
+      "dr-patel"
+    ]
+  ],
+  "pageTitlesFamily": {
+    "record": "Hồ sơ chăm sóc · Trần Mai",
+    "treatment": "Điều trị · Trần Mai"
+  },
+  "pageContext": {
+    "self": {
+      "me": {
+        "initials": "MH",
+        "color": "#0b7f71",
+        "sub": "Không gian riêng của bạn · chỉ mình bạn thấy trang này",
+        "facts": [
+          [
+            "Bạn đang chia sẻ với",
+            "6 người"
+          ],
+          [
+            "Camera",
+            "không có"
+          ],
+          [
+            "Vị trí",
+            "tắt"
+          ]
+        ]
+      },
+      "health": {
+        "initials": "MH",
+        "color": "#0b7f71",
+        "sub": "Al Bateen · Abu Dhabi Island · Thứ Tư 28 tháng 10, 15:10 GST",
+        "facts": [
+          [
+            "Nữ",
+            "78"
+          ],
+          [
+            "Sinh",
+            "3 tháng 3 năm 1948"
+          ],
+          [
+            "Bệnh lý",
+            "8"
+          ],
+          [
+            "Dị ứng",
+            "penicillin"
+          ],
+          [
+            "Chế độ",
+            "nghe"
+          ],
+          [
+            "Nhóm chăm sóc",
+            "5 người"
+          ]
+        ]
+      },
+      "record": {
+        "initials": "MH",
+        "color": "#0b7f71",
+        "sub": "Hồ sơ của bạn từ Corniche Stroke Centre, bác sĩ gia đình và các thiết bị của bạn",
+        "facts": [
+          [
+            "Hình thức chăm sóc",
+            "theo dõi ngoại trú"
+          ],
+          [
+            "Bác sĩ phụ trách",
+            "BS. Đặng Thùy"
+          ],
+          [
+            "Bác sĩ gia đình",
+            "BS. Bùi Phương"
+          ]
+        ]
+      },
+      "treatment": {
+        "initials": "MH",
+        "color": "#0b7f71",
+        "sub": "Hồ sơ của bạn từ Corniche Stroke Centre, bác sĩ gia đình và các thiết bị của bạn",
+        "facts": [
+          [
+            "Hình thức chăm sóc",
+            "theo dõi ngoại trú"
+          ],
+          [
+            "Bác sĩ phụ trách",
+            "BS. Đặng Thùy"
+          ],
+          [
+            "Bác sĩ gia đình",
+            "BS. Bùi Phương"
+          ]
+        ]
+      },
+      "around": {
+        "initials": "MH",
+        "color": "#0b7f71",
+        "sub": "Al Bateen · Abu Dhabi Island · Thứ Tư 28 tháng 10, 15:10 GST",
+        "facts": [
+          [
+            "Nữ",
+            "78"
+          ],
+          [
+            "Sinh",
+            "3 tháng 3 năm 1948"
+          ],
+          [
+            "Bệnh lý",
+            "8"
+          ],
+          [
+            "Dị ứng",
+            "penicillin"
+          ],
+          [
+            "Chế độ",
+            "nghe"
+          ],
+          [
+            "Nhóm chăm sóc",
+            "5 người"
+          ]
+        ]
+      },
+      "lineage": {
+        "initials": "HL",
+        "color": "#8f6fd0",
+        "sub": "4 thế hệ · 11 người · Family Connect",
+        "facts": [
+          [
+            "Đã đồng ý",
+            "9 trên 11"
+          ],
+          [
+            "Bệnh lý",
+            "7"
+          ],
+          [
+            "Kế hoạch của bạn",
+            "2 việc đến hạn"
+          ]
+        ]
+      },
+      "device": {
+        "initials": "MH",
+        "color": "#0b7f71",
+        "sub": "Al Bateen · Abu Dhabi Island · Thứ Tư 28 tháng 10, 15:10 GST",
+        "facts": [
+          [
+            "Nữ",
+            "78"
+          ],
+          [
+            "Sinh",
+            "3 tháng 3 năm 1948"
+          ],
+          [
+            "Bệnh lý",
+            "8"
+          ],
+          [
+            "Dị ứng",
+            "penicillin"
+          ],
+          [
+            "Chế độ",
+            "nghe"
+          ],
+          [
+            "Nhóm chăm sóc",
+            "5 người"
+          ]
+        ]
+      },
+      "live": {
+        "initials": "MH",
+        "color": "#c0392b",
+        "sub": "Cách Noa phản ứng trong đêm bà bị đột quỵ · phát lại minh họa",
+        "facts": [
+          [
+            "Bắt đầu",
+            "01:22"
+          ],
+          [
+            "Xe cứu thương",
+            "do Noa gọi"
+          ],
+          [
+            "Bệnh viện",
+            "hồ sơ đã gửi trước"
+          ]
+        ]
+      }
+    },
+    "family": {
+      "health": {
+        "initials": "MH",
+        "color": "#0b7f71",
+        "sub": "Al Bateen · Abu Dhabi Island · Thứ Tư 28 tháng 10, 15:10 GST",
+        "facts": [
+          [
+            "Nữ",
+            "78"
+          ],
+          [
+            "Sinh",
+            "3 tháng 3 năm 1948"
+          ],
+          [
+            "Bệnh lý",
+            "8"
+          ],
+          [
+            "Dị ứng",
+            "penicillin"
+          ],
+          [
+            "Chế độ",
+            "nghe"
+          ],
+          [
+            "Nhóm chăm sóc",
+            "5 người"
+          ]
+        ]
+      },
+      "record": {
+        "initials": "MH",
+        "color": "#0b7f71",
+        "sub": "Những gì Mai chia sẻ từ hồ sơ của bà",
+        "facts": [
+          [
+            "Hình thức chăm sóc",
+            "theo dõi ngoại trú"
+          ],
+          [
+            "Bác sĩ phụ trách",
+            "BS. Đặng Thùy"
+          ],
+          [
+            "Bác sĩ gia đình",
+            "BS. Bùi Phương"
+          ]
+        ]
+      },
+      "treatment": {
+        "initials": "MH",
+        "color": "#0b7f71",
+        "sub": "Những gì Mai chia sẻ từ hồ sơ của bà",
+        "facts": [
+          [
+            "Hình thức chăm sóc",
+            "theo dõi ngoại trú"
+          ],
+          [
+            "Bác sĩ phụ trách",
+            "BS. Đặng Thùy"
+          ],
+          [
+            "Bác sĩ gia đình",
+            "BS. Bùi Phương"
+          ]
+        ]
+      },
+      "live": {
+        "initials": "MH",
+        "color": "#c0392b",
+        "sub": "Cách Noa phản ứng trong đêm bà bị đột quỵ · phát lại minh họa",
+        "facts": [
+          [
+            "Bắt đầu",
+            "01:22"
+          ],
+          [
+            "Xe cứu thương",
+            "do Noa gọi"
+          ],
+          [
+            "Bệnh viện",
+            "hồ sơ đã gửi trước"
+          ]
+        ]
+      }
+    },
+    "hospital": {
+      "overview": {
+        "initials": "CS",
+        "color": "#2563a8",
+        "sub": "Hôm nay 15:10 · công suất, các khoa, bác sĩ đang trực và kết quả điều trị",
+        "facts": [
+          [
+            "Giường",
+            "156 trên 180"
+          ],
+          [
+            "Tại khoa cấp cứu",
+            "26"
+          ],
+          [
+            "Bác sĩ đang trực",
+            "39"
+          ],
+          [
+            "Hồi phục sau 90 ngày",
+            "71%"
+          ]
+        ]
+      },
+      "patients": {
+        "initials": "OH",
+        "color": "#2563a8",
+        "sub": "Bệnh nhân do nhóm này chăm sóc · mở hồ sơ để xem sàng lọc, kết quả, điều trị và theo dõi",
+        "facts": [
+          [
+            "Đồng bộ",
+            "2 phút trước"
+          ],
+          [
+            "Bệnh nhân",
+            "8"
+          ],
+          [
+            "Cần xử lý",
+            "4"
+          ],
+          [
+            "Chia sẻ dữ liệu tại nhà",
+            "7 trên 8"
+          ]
+        ]
+      },
+      "referrals": {
+        "initials": "RX",
+        "color": "#2563a8",
+        "sub": "Phòng khám chuyên khoa · hồ sơ chuyển tuyến kèm hiểu biết và mong muốn của bệnh nhân",
+        "facts": [
+          [
+            "Mới",
+            "3"
+          ],
+          [
+            "Bàn giao",
+            "1"
+          ],
+          [
+            "Tiếp nhận trong",
+            "2 ngày làm việc"
+          ]
+        ]
+      },
+      "ed": {
+        "initials": "CS",
+        "color": "#2563a8",
+        "sub": "Khoa cấp cứu · đơn vị đột quỵ · địa bàn 1,846 cư dân lớn tuổi đã đăng ký",
+        "facts": [
+          [
+            "Trực tiếp",
+            "15:10"
+          ],
+          [
+            "Khoa cấp cứu",
+            "38/42"
+          ],
+          [
+            "Đơn vị đột quỵ",
+            "11/12"
+          ],
+          [
+            "Đợt nắng nóng",
+            "Thứ Năm"
+          ]
+        ]
+      },
+      "review": {
+        "initials": "AH",
+        "color": "#2563a8",
+        "sub": "Bác sĩ gia đình · Trung tâm sức khỏe gia đình Al Ain",
+        "facts": [
+          [
+            "Cần xem xét",
+            "3"
+          ],
+          [
+            "Cũ nhất",
+            "4 ngày"
+          ],
+          [
+            "Hạn chót",
+            "7 ngày"
+          ]
+        ]
+      }
+    },
+    "government": {
+      "population": {
+        "initials": "DH",
+        "color": "#6d4fc0",
+        "sub": "Department of Health · chương trình sàng lọc · 17 khu vực · 90 ngày qua",
+        "facts": [
+          [
+            "Cập nhật",
+            "15:00"
+          ],
+          [
+            "Chương trình",
+            "6"
+          ],
+          [
+            "Khu vực dưới 70%",
+            "4"
+          ],
+          [
+            "Nhóm dưới 10",
+            "được ẩn"
+          ]
+        ]
+      },
+      "signals": {
+        "initials": "DH",
+        "color": "#6d4fc0",
+        "sub": "Department of Health · chương trình sàng lọc · 17 khu vực · 90 ngày qua",
+        "facts": [
+          [
+            "Cập nhật",
+            "15:00"
+          ],
+          [
+            "Chương trình",
+            "6"
+          ],
+          [
+            "Khu vực dưới 70%",
+            "4"
+          ],
+          [
+            "Nhóm dưới 10",
+            "được ẩn"
+          ]
+        ]
+      }
+    }
+  }
+}

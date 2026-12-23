@@ -1,0 +1,327 @@
+{
+  "hospital": {
+    "context": {
+      "initials": "CS",
+      "color": "#2563a8",
+      "sub": "Khoa cấp cứu · đơn vị đột quỵ · khu vực phụ trách 1,846 cư dân cao tuổi đã đăng ký",
+      "facts": [
+        {
+          "live": true,
+          "label": "Trực tiếp",
+          "value": "15:10"
+        },
+        {
+          "live": false,
+          "label": "Cấp cứu",
+          "value": "38/42"
+        },
+        {
+          "live": false,
+          "label": "Đơn vị đột quỵ",
+          "value": "11/12"
+        },
+        {
+          "live": false,
+          "label": "Đợt nắng nóng",
+          "value": "Thứ Năm"
+        }
+      ]
+    },
+    "edKpis": [
+      {
+        "label": "Hồ sơ báo trước",
+        "value": "6",
+        "unit": "hôm nay",
+        "color": "#2563a8",
+        "baseline": "41 trong tháng này",
+        "delta": "+12% tháng",
+        "tone": "good",
+        "spark": [
+          2,
+          3,
+          3,
+          4,
+          4,
+          5,
+          5,
+          6,
+          6
+        ],
+        "explain": "pre-arrival packets"
+      },
+      {
+        "label": "Thời gian báo trước khi đến",
+        "value": "14",
+        "unit": "phút (trung vị)",
+        "color": "#2563a8",
+        "baseline": "p90 22 phút",
+        "delta": "+3 phút",
+        "tone": "good",
+        "spark": [
+          9,
+          10,
+          11,
+          11,
+          12,
+          13,
+          13,
+          14,
+          14
+        ],
+        "explain": "notice before arrival"
+      },
+      {
+        "label": "Từ cửa vào đến chụp CT (đột quỵ)",
+        "value": "19",
+        "unit": "phút (trung vị)",
+        "color": "#1f8f5f",
+        "baseline": "trước đây 26",
+        "delta": "−7 phút",
+        "tone": "good",
+        "spark": [
+          27,
+          26,
+          25,
+          24,
+          23,
+          22,
+          21,
+          20,
+          19
+        ],
+        "explain": "door to ct"
+      },
+      {
+        "label": "Người từ 75 tuổi trở lên đang ở cấp cứu",
+        "value": "4",
+        "unit": "bệnh nhân",
+        "color": "#c88a05",
+        "baseline": "2 có hồ sơ báo trước",
+        "delta": "",
+        "tone": "good",
+        "spark": [
+          2,
+          3,
+          3,
+          4,
+          5,
+          4,
+          4,
+          4,
+          4
+        ]
+      },
+      {
+        "label": "Xe cấp cứu đang đến",
+        "value": "3",
+        "unit": "60 phút tới",
+        "color": "#d9443f",
+        "baseline": "1 ca nghi đột quỵ",
+        "delta": "",
+        "tone": "warn",
+        "spark": [
+          1,
+          2,
+          1,
+          2,
+          3,
+          2,
+          2,
+          3,
+          3
+        ]
+      },
+      {
+        "label": "Biết tiền sử dị ứng khi đến nơi",
+        "value": "100",
+        "unit": "%",
+        "color": "#1f8f5f",
+        "baseline": "bệnh nhân có hồ sơ báo trước",
+        "delta": "so với 62% khi không có",
+        "tone": "good",
+        "spark": [
+          60,
+          70,
+          80,
+          90,
+          95,
+          100,
+          100,
+          100,
+          100
+        ]
+      }
+    ],
+    "inbox": [
+      {
+        "name": "Sâm K., 82",
+        "summary": "Đau ngực · đến lúc 23:40",
+        "pill": {
+          "tone": "plain",
+          "text": "Đã khám"
+        }
+      },
+      {
+        "name": "Hằng M., 88",
+        "summary": "Ngã, đau hông · đến lúc 21:15",
+        "pill": {
+          "tone": "plain",
+          "text": "Đã khám"
+        }
+      }
+    ],
+    "inboxArchivedNote": "Đã xử lý. Hồ sơ đã được lưu trữ.",
+    "incoming": [
+      {
+        "eta": "22 phút",
+        "patient": "Badriya K., 91 · đã đăng ký",
+        "presenting": "Khó thở, SpO₂ 89%",
+        "triage": "Loại 2",
+        "triageTone": "warn",
+        "packet": true,
+        "bed": "Hồi sức 4"
+      },
+      {
+        "eta": "31 phút",
+        "patient": "Nam giới không rõ danh tính, khoảng 60 tuổi",
+        "presenting": "Đau ngực",
+        "triage": "Loại 2",
+        "triageTone": "warn",
+        "packet": false,
+        "bed": "Cấp cứu 6"
+      },
+      {
+        "eta": "48 phút",
+        "patient": "Nữ giới không rõ danh tính, khoảng 40 tuổi",
+        "presenting": "Đau bụng",
+        "triage": "Loại 3",
+        "triageTone": "plain",
+        "packet": false,
+        "bed": "Cấp cứu 9"
+      }
+    ],
+    "incomingDemo": {
+      "eta": "14 phút",
+      "patient": "Mai H., 78 · đã đăng ký",
+      "presenting": "Nghi đột quỵ · lần cuối bình thường 01:22",
+      "triage": "Loại 2",
+      "triageTone": "bad",
+      "packet": true,
+      "bed": "Hồi sức 2"
+    },
+    "inboxDemo": {
+      "name": "Mai H., 78",
+      "summary": "Nghi đột quỵ · dự kiến đến sau 14 phút",
+      "summaryArriving": "Nghi đột quỵ · sắp đến nơi"
+    },
+    "packet": [
+      [
+        "Bệnh nhân",
+        "Nữ, 78 tuổi · Ngày sinh 03/03/1948 · 162 cm, 61 kg · O+"
+      ],
+      [
+        "Tình trạng",
+        "Nghi đột quỵ · dự kiến đến sau 14 phút"
+      ],
+      [
+        "Lần cuối bình thường",
+        "01:22, theo chuyển động từ thiết bị đeo"
+      ],
+      [
+        "Chỉ số sinh tồn",
+        "Nhịp tim 142 · HA 168/96 lúc 02:06"
+      ],
+      [
+        "Tiền sử",
+        "Tăng huyết áp · gia đình có người bị đột quỵ sớm"
+      ],
+      [
+        "Thuốc đang dùng",
+        "Amlodipine 5 mg, aspirin 100 mg, atorvastatin 20 mg"
+      ],
+      [
+        "Dị ứng",
+        "Penicillin"
+      ],
+      [
+        "Chức năng",
+        "Sống một mình, tự lập · trí nhớ nền bình thường"
+      ],
+      [
+        "Giao tiếp",
+        "Nghe kém: hãy viết câu hỏi ra giấy"
+      ],
+      [
+        "Tại hiện trường",
+        "Trần Hùng (anh/em trai)"
+      ]
+    ],
+    "examplePacket": {
+      "patient": "Badriya K., 91 (ví dụ)",
+      "rows": [
+        [
+          "Tình trạng",
+          "Khó thở, SpO₂ 89% · dự kiến đến sau 22 phút"
+        ],
+        [
+          "Tiền sử",
+          "COPD, suy tim"
+        ],
+        [
+          "Thuốc đang dùng",
+          "Tiotropium, furosemide 40 mg"
+        ],
+        [
+          "Ghi chú",
+          "Chạy bản demo cảnh báo ban đêm để xem hồ sơ của Mai được gửi đến."
+        ]
+      ]
+    },
+    "pathway": [
+      {
+        "text": "Đã nhận hồ sơ",
+        "note": "02:07",
+        "doneFromStep": 7
+      },
+      {
+        "text": "Đã xác nhận lần cuối bình thường (01:22)",
+        "note": "thiết bị đeo",
+        "doneFromStep": 7
+      },
+      {
+        "text": "Đã kiểm tra dị ứng: penicillin",
+        "note": "tự động",
+        "doneFromStep": 7
+      },
+      {
+        "text": "Thuốc chống đông: không (chỉ dùng aspirin)",
+        "note": "tự động",
+        "doneFromStep": 7
+      },
+      {
+        "text": "Đã đặt trước máy CT 2",
+        "note": "02:12",
+        "doneFromStep": 8
+      },
+      {
+        "text": "Đã gọi đội đột quỵ",
+        "note": "02:13",
+        "doneFromStep": 8
+      },
+      {
+        "text": "Thính lực: hãy viết câu hỏi ra giấy",
+        "note": "ghi chú",
+        "doneFromStep": 7
+      },
+      {
+        "text": "Liên lạc gia đình: Hùng có mặt tại hiện trường",
+        "note": "02:11",
+        "doneFromStep": 8
+      }
+    ],
+    "pathwayWindow": {
+      "demo": "Cửa sổ điều trị đóng lúc 06:25 · còn 4 giờ 18 phút",
+      "idle": "Chọn một hồ sơ đột quỵ"
+    }
+  }
+}

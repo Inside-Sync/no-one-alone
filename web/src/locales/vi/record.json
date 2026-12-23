@@ -1,0 +1,123 @@
+{
+  "stepper": {
+    "aria": "Các bước của hồ sơ chăm sóc",
+    "title_self": "Hồ sơ chăm sóc của tôi",
+    "title_family": "Hồ sơ chăm sóc của Mai",
+    "steps": {
+      "sum": "Tóm tắt",
+      "his": "Tiền sử",
+      "scr": "Sàng lọc",
+      "res": "Kết quả",
+      "tx": "Điều trị",
+      "fu": "Theo dõi"
+    }
+  },
+  "nav": {
+    "back": "Quay lại: {{label}}",
+    "next": "Tiếp: {{label}}"
+  },
+  "entry": {
+    "related": "Related",
+    "position": "{{n}} / {{total}}",
+    "last": "Hôm nay",
+    "navAria": "Các mục khác",
+    "startCase": "Toàn bộ ca bệnh, từ đầu đến cuối",
+    "caseTitle": "Toàn bộ ca bệnh, từ đầu đến cuối",
+    "close": "Đóng"
+  },
+  "stages": {
+    "his": "Tiền sử",
+    "bef": "Trước đó",
+    "sym": "Triệu chứng",
+    "res": "Kết quả",
+    "tx": "Điều trị",
+    "rec": "Hồi phục"
+  },
+  "home": {
+    "treatmentPlan": "Kế hoạch điều trị",
+    "followUp": "Theo dõi"
+  },
+  "journey": {
+    "title": "Điều gì đã xảy ra, từng bước",
+    "meta": "Từ dấu hiệu cảnh báo đến hồi phục",
+    "stage": "{{n}} · {{name}}",
+    "names": {
+      "before": "Trước đó",
+      "symptoms": "Triệu chứng",
+      "results": "Kết quả",
+      "treatment": "Điều trị",
+      "recovery": "Hồi phục"
+    }
+  },
+  "enc": {
+    "title": "Các lần khám, 2023–2026",
+    "ariaLabel": "46 lần khám từ 2023 đến 2026 gồm bác sĩ gia đình, chuyên khoa, xét nghiệm, cấp cứu và thính học",
+    "now": "now",
+    "types": {
+      "GP": "Bác sĩ gia đình",
+      "Specialist": "Chuyên khoa",
+      "Pathology": "Xét nghiệm",
+      "Emergency": "Cấp cứu",
+      "Hearing": "Thính học"
+    }
+  },
+  "medicines": {
+    "title": "Thuốc",
+    "head": [
+      "Thuốc",
+      "30 ngày",
+      "Gần nhất"
+    ],
+    "allergy": "Dị ứng"
+  },
+  "labs": {
+    "title": "Xu hướng xét nghiệm",
+    "meta": "4 kết quả gần nhất · vùng tham chiếu được tô bóng"
+  },
+  "history": {
+    "episodesTitle_self": "Quá trình chăm sóc trước đây của bạn",
+    "episodesTitle_family": "Quá trình chăm sóc trước đây của Mai",
+    "episodesMeta": "{{count}} đợt khám",
+    "access": "Quyền truy cập",
+    "open": "Mở mục đầy đủ",
+    "holdersTitle_self": "Ai đang giữ hồ sơ của bạn",
+    "holdersTitle_family": "Ai đang giữ hồ sơ của Mai",
+    "malaffi": "Malaffi là một kết nối dự kiến trong bản mẫu này.",
+    "familyTitle_self": "Sức khỏe gia đình bạn",
+    "familyTitle_family": "Sức khỏe gia đình của Mai",
+    "familyMeta": "Từ Health Lineage · mỗi người thân tự quyết định",
+    "familyHead": [
+      "Người thân",
+      "Bệnh lý và tuổi khởi phát",
+      "Đồng ý"
+    ]
+  },
+  "screening": {
+    "title_self": "Các lần kiểm tra của bạn trước cơn đột quỵ",
+    "title_family": "Các lần kiểm tra của Mai trước cơn đột quỵ",
+    "head": [
+      "Khi nào",
+      "Kiểm tra",
+      "Kết quả",
+      "Điều gì xảy ra tiếp theo"
+    ],
+    "signsTitle": "Điều gì đã xảy ra với những dấu hiệu này"
+  },
+  "results": {
+    "title": "Kết quả xét nghiệm tại bệnh viện",
+    "head": [
+      "Xét nghiệm",
+      "Cho thấy gì",
+      "Khi nào"
+    ]
+  },
+  "followUp": {
+    "readingsTitle_self": "Chỉ số của bạn từ khi về nhà",
+    "readingsTitle_family": "Chỉ số của Mai từ khi bà về nhà",
+    "afterTitle_self": "Sau cơn đột quỵ của bạn",
+    "afterTitle_family": "Sau cơn đột quỵ của Mai",
+    "afterMeta": "Theo dõi 30 ngày",
+    "done": "Xong",
+    "planned": "Đã lên kế hoạch"
+  }
+}

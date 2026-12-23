@@ -1,0 +1,312 @@
+{
+  "overview": {
+    "kpis": [
+      {
+        "label": "Bệnh nhân hôm nay",
+        "value": "396",
+        "unit": "",
+        "color": "#2563a8",
+        "baseline": "156 nội trú · 26 cấp cứu · 214 phòng khám",
+        "delta": "+4% tuần",
+        "tone": "good",
+        "spark": [
+          352,
+          360,
+          371,
+          368,
+          380,
+          388,
+          396
+        ]
+      },
+      {
+        "label": "Giường đang sử dụng",
+        "value": "87",
+        "unit": "%",
+        "color": "#c88a05",
+        "baseline": "156 trên 180 giường",
+        "delta": "+3 điểm",
+        "tone": "warn",
+        "spark": [
+          80,
+          82,
+          83,
+          84,
+          85,
+          86,
+          87
+        ]
+      },
+      {
+        "label": "Bác sĩ đang trực",
+        "value": "39",
+        "unit": "",
+        "color": "#5a7fe0",
+        "baseline": "mỗi bác sĩ 10.2 bệnh nhân",
+        "delta": "ổn định",
+        "tone": "good",
+        "spark": [
+          38,
+          39,
+          40,
+          39,
+          38,
+          39,
+          39
+        ]
+      },
+      {
+        "label": "Được điều trị kịp thời",
+        "value": "86",
+        "unit": "%",
+        "color": "#0b7f71",
+        "baseline": "mọi bệnh lý · mục tiêu 85%",
+        "delta": "+2 điểm",
+        "tone": "good",
+        "spark": [
+          80,
+          81,
+          82,
+          83,
+          84,
+          85,
+          86
+        ]
+      },
+      {
+        "label": "Hồi phục sau 90 ngày",
+        "value": "71",
+        "unit": "%",
+        "color": "#1f9d57",
+        "baseline": "sau khi nằm viện",
+        "delta": "+3 điểm",
+        "tone": "good",
+        "spark": [
+          64,
+          65,
+          67,
+          68,
+          69,
+          70,
+          71
+        ]
+      },
+      {
+        "label": "Tái nhập viện trong 30 ngày",
+        "value": "6.1",
+        "unit": "%",
+        "color": "#2f6fb0",
+        "baseline": "mục tiêu dưới 8%",
+        "delta": "−1.2 điểm",
+        "tone": "good",
+        "spark": [
+          8.1,
+          7.6,
+          7.2,
+          6.9,
+          6.6,
+          6.3,
+          6.1
+        ]
+      }
+    ],
+    "capacity": {
+      "used": 156,
+      "total": 180,
+      "lines": [
+        {
+          "label": "Giường nội trú",
+          "used": 156,
+          "total": 180
+        },
+        {
+          "label": "Cấp cứu",
+          "used": 26,
+          "total": 30
+        },
+        {
+          "label": "Phòng khám ngoại trú",
+          "used": 214,
+          "total": 236
+        },
+        {
+          "label": "Dự báo Thứ Năm (nắng nóng)",
+          "used": 169,
+          "total": 180
+        }
+      ]
+    },
+    "effectiveness": {
+      "average": 75,
+      "ofFacilities": 8,
+      "measures": [
+        {
+          "label": "Được chăm sóc kịp thời",
+          "value": 91
+        },
+        {
+          "label": "Hồi phục sau 90 ngày",
+          "value": 71
+        },
+        {
+          "label": "Không tái nhập viện trong 30 ngày",
+          "value": 93.9
+        }
+      ]
+    },
+    "departments": [
+      {
+        "name": "Cấp cứu",
+        "capacity": "30 buồng",
+        "used": 26,
+        "total": 30,
+        "doctor": "BS. Hồ Quân",
+        "onShift": 4,
+        "flow": "4 người chờ hơn 4 giờ"
+      },
+      {
+        "name": "Đơn vị đột quỵ",
+        "capacity": "12 giường",
+        "used": 11,
+        "total": 12,
+        "doctor": "BS. Đặng Thùy",
+        "onShift": 2,
+        "flow": "còn 1 giường trống"
+      },
+      {
+        "name": "Tim mạch",
+        "capacity": "28 giường",
+        "used": 25,
+        "total": 28,
+        "doctor": "BS. Lê Đạt",
+        "onShift": 3,
+        "flow": "—"
+      },
+      {
+        "name": "Nội khoa",
+        "capacity": "60 giường",
+        "used": 54,
+        "total": 60,
+        "doctor": "BS. Phan Hà",
+        "onShift": 5,
+        "flow": "3 người chờ giường"
+      },
+      {
+        "name": "Lão khoa",
+        "capacity": "24 giường",
+        "used": 22,
+        "total": 24,
+        "doctor": "BS. Lâm Dũng",
+        "onShift": 2,
+        "flow": "2 người sẵn sàng xuất viện"
+      },
+      {
+        "name": "Chấn thương chỉnh hình",
+        "capacity": "30 giường",
+        "used": 23,
+        "total": 30,
+        "doctor": "BS. Cao Khoa",
+        "onShift": 3,
+        "flow": "—"
+      },
+      {
+        "name": "Phục hồi chức năng",
+        "capacity": "26 giường",
+        "used": 21,
+        "total": 26,
+        "doctor": "BS. Huỳnh Hạnh",
+        "onShift": 2,
+        "flow": "—"
+      },
+      {
+        "name": "Phòng khám ngoại trú",
+        "capacity": "236 suất hôm nay",
+        "used": 214,
+        "total": 236,
+        "doctor": "BS. Tạ Ngọc",
+        "onShift": 18,
+        "flow": "còn 22 suất trống"
+      }
+    ],
+    "conditions": [
+      {
+        "name": "Đột quỵ",
+        "patients": 142,
+        "inTime": {
+          "pct": 88,
+          "note": "Tiêu huyết khối trong 60 phút"
+        },
+        "recovered": {
+          "pct": 71,
+          "note": "tự lập được"
+        },
+        "readmitted": "5.6%"
+      },
+      {
+        "name": "Nhồi máu cơ tim",
+        "patients": 118,
+        "inTime": {
+          "pct": 90,
+          "note": "Thông động mạch trong 90 phút"
+        },
+        "recovered": {
+          "pct": 80,
+          "note": "trở lại sinh hoạt bình thường"
+        },
+        "readmitted": "6.8%"
+      },
+      {
+        "name": "Gãy xương hông",
+        "patients": 64,
+        "inTime": {
+          "pct": 84,
+          "note": "Phẫu thuật trong 36 giờ"
+        },
+        "recovered": {
+          "pct": 61,
+          "note": "đi lại không cần trợ giúp"
+        },
+        "readmitted": "7.8%"
+      },
+      {
+        "name": "Suy tim",
+        "patients": 96,
+        "inTime": {
+          "pct": 79,
+          "note": "Tái khám trong 14 ngày"
+        },
+        "recovered": {
+          "pct": 84,
+          "note": "không tái nhập viện"
+        },
+        "readmitted": "9.4%"
+      },
+      {
+        "name": "Viêm phổi",
+        "patients": 131,
+        "inTime": {
+          "pct": 92,
+          "note": "Dùng kháng sinh trong 4 giờ"
+        },
+        "recovered": {
+          "pct": 88,
+          "note": "về nhà"
+        },
+        "readmitted": "5.3%"
+      },
+      {
+        "name": "Đái tháo đường mới (ngoại trú)",
+        "patients": 214,
+        "inTime": {
+          "pct": 81,
+          "note": "Điều trị trong 30 ngày"
+        },
+        "recovered": {
+          "pct": 64,
+          "note": "đã kiểm soát"
+        },
+        "readmitted": null
+      }
+    ]
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "capacity": {
+    "title": "Công suất và hiệu quả",
+    "meta": "Corniche Stroke Centre · hiện tại",
+    "label": "Công suất",
+    "inUse": "{{used}} trên {{total}} giường đang sử dụng",
+    "meter": "Thước đo công suất: {{pct}}% đang sử dụng",
+    "zones": {
+      "under": "Thấp",
+      "right": "Vừa phải",
+      "over": "Quá tải"
+    },
+    "bands": {
+      "under": "Dưới công suất",
+      "right": "Vừa phải",
+      "over": "Quá công suất"
+    },
+    "note": "Dưới công suất: dưới 70% giường đang dùng. Vừa phải: 70–89%. Quá công suất: từ 90% trở lên. Đợt nắng nóng thứ Năm dự kiến sẽ đẩy số giường vượt công suất."
+  },
+  "effectiveness": {
+    "label": "Hiệu quả tổng thể",
+    "context": "trên thang 100 · trung bình Abu Dhabi {{average}} · cao nhất trong {{n}} cơ sở lớn nhất",
+    "note": "Hiệu quả là trung bình của ba chỉ số này. Sở Y tế dùng cùng một điểm số cho mọi cơ sở."
+  },
+  "departments": {
+    "title": "Các khoa và công suất",
+    "meta": "Hiện tại · 15:10",
+    "head": [
+      "Khoa",
+      "Công suất",
+      "Đang dùng",
+      "Bác sĩ phụ trách",
+      "Bác sĩ trong ca",
+      "Bệnh nhân trên mỗi bác sĩ",
+      "Lưu lượng",
+      "Tình trạng công suất"
+    ],
+    "status": {
+      "under": "Thấp",
+      "right": "Vừa phải",
+      "over": "Quá tải"
+    },
+    "note": "Bệnh nhân trên mỗi bác sĩ = số bệnh nhân hiện có trong khoa ÷ số bác sĩ trong ca. Phòng khám ngoại trú tính số lượt khám hôm nay."
+  },
+  "conditions": {
+    "title": "Theo bệnh lý",
+    "meta": "Cùng quy tắc Sở sử dụng",
+    "head": [
+      "Bệnh lý",
+      "Bệnh nhân",
+      "Điều trị kịp thời",
+      "Hồi phục sau 90 ngày",
+      "Nhập viện lại trong 30 ngày"
+    ],
+    "note": "Mức hồi phục được tính từ các cuộc gọi theo dõi và dữ liệu tại nhà mà bệnh nhân chọn chia sẻ. Số liệu giả định."
+  },
+  "sections": {
+    "today": "Hôm nay",
+    "outcomes": "Điều trị và hồi phục · 90 ngày qua",
+    "loops": "Các vòng chăm sóc đang mở"
+  }
+}

@@ -6,16 +6,16 @@ afterEach(async () => {
   await act(() => i18n.changeLanguage('en'))
 })
 
-test('two languages: English and Arabic', () => {
-  expect(LANGUAGES).toEqual(['en', 'ar'])
+test('three languages: English, Arabic and Vietnamese', () => {
+  expect(LANGUAGES).toEqual(['en', 'ar', 'vi'])
 })
 
-test('the switch is a two-state group, EN and the Arabic letter, with the language in use pressed', () => {
+test('the switch is a group of EN, the Arabic letter and VI, with the language in use pressed', () => {
   render(<LocaleSwitch />)
   const group = screen.getByRole('group', { name: i18n.t('nav.language') })
   const buttons = Array.from(group.querySelectorAll('button'))
-  expect(buttons.map((b) => b.textContent)).toEqual(['EN', 'ع'])
-  expect(buttons.map((b) => b.getAttribute('aria-pressed'))).toEqual(['true', 'false'])
+  expect(buttons.map((b) => b.textContent)).toEqual(['EN', 'ع', 'VI'])
+  expect(buttons.map((b) => b.getAttribute('aria-pressed'))).toEqual(['true', 'false', 'false'])
 })
 
 test('choosing Arabic sets lang and dir on the document and uses Latin digits; choosing EN restores them', async () => {
@@ -30,4 +30,13 @@ test('choosing Arabic sets lang and dir on the document and uses Latin digits; c
   await act(async () => { fireEvent.click(document.getElementById('locale-en')!) })
   expect(document.documentElement).toHaveAttribute('lang', 'en')
   expect(document.documentElement).toHaveAttribute('dir', 'ltr')
+})
+
+test('choosing Vietnamese sets lang=vi, keeps ltr and formats with the vi-VN locale', async () => {
+  render(<LocaleSwitch />)
+  await act(async () => { fireEvent.click(document.getElementById('locale-vi')!) })
+  expect(document.documentElement).toHaveAttribute('lang', 'vi')
+  expect(document.documentElement).toHaveAttribute('dir', 'ltr')
+  expect(document.getElementById('locale-vi')).toHaveAttribute('aria-pressed', 'true')
+  expect(intlLocale()).toBe('vi-VN')
 })

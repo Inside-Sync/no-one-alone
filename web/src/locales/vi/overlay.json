@@ -1,0 +1,85 @@
+{
+  "you": "bạn",
+  "youParen": " (bạn)",
+  "youSuffix": " · bạn",
+  "relation": {
+    "self": "bản thân",
+    "son": "con trai",
+    "daughter": "con gái",
+    "brother": "anh/em trai",
+    "sister": "chị/em gái",
+    "father": "bố",
+    "mother": "mẹ",
+    "husband": "chồng",
+    "wife": "vợ",
+    "neighbour": "hàng xóm",
+    "friend": "bạn",
+    "grandson": "cháu trai",
+    "granddaughter": "cháu gái",
+    "nephew": "cháu trai",
+    "niece": "cháu gái"
+  },
+  "person": {
+    "restingHrBase": "nền {{n}}",
+    "female": "Nữ",
+    "male": "Nam"
+  },
+  "circle": {
+    "noteNearby": "cách {{place}} · {{order}}",
+    "firstToCall": "gọi đầu tiên",
+    "nextToCall": "gọi tiếp theo",
+    "noteCalls": "{{place}} · gọi {{num}} nếu cần",
+    "noteUpdates": "{{place}} · nhận cập nhật",
+    "onCall": "Trực",
+    "backup": "Dự phòng",
+    "calls": "Gọi {{num}}",
+    "updates": "Cập nhật"
+  },
+  "lineage": {
+    "generation": {
+      "grandparents": "Ông bà",
+      "parents": "Bố mẹ",
+      "self": "Thế hệ của {{name}}",
+      "children": "Con cái",
+      "grandchildren": "Cháu",
+      "ancestors": "Tổ tiên",
+      "descendants": "Hậu duệ"
+    },
+    "herself": "chính bà",
+    "selfRow": "bản thân",
+    "strength": {
+      "strong": "Mạnh",
+      "moderate": "Trung bình",
+      "weak": "Yếu"
+    },
+    "dueNow": "Đến hạn",
+    "book": "Đặt lịch",
+    "deceased": "†",
+    "deceasedAge": "†{{n}}",
+    "parentOf": {
+      "father": "Bố của {{name}}",
+      "mother": "Mẹ của {{name}}"
+    },
+    "toViewer": {
+      "grandfather": "ông",
+      "grandmother": "bà",
+      "father": "bố",
+      "mother": "mẹ",
+      "uncle": "chú/bác",
+      "aunt": "cô/dì",
+      "brother": "anh/em trai",
+      "sister": "chị/em gái",
+      "son": "con trai",
+      "daughter": "con gái"
+    }
+  },
+  "distance": {
+    "m": "{{n}} m",
+    "km": "{{n}} km"
+  },
+  "place": {
+    "Al Bateen": "Al Bateen",
+    "Al Ain": "Al Ain",
+    "London": "London"
+  }
+}

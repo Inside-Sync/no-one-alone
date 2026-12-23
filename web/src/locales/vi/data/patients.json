@@ -1,0 +1,3040 @@
+{
+  "patients": {
+    "kpis": [
+      {
+        "label": "Bệnh nhân của tôi",
+        "value": "8",
+        "unit": "",
+        "color": "#2563a8",
+        "baseline": "đang chia sẻ dữ liệu tại nhà: 7",
+        "delta": "+2 tuần",
+        "tone": "good",
+        "spark": [
+          4,
+          5,
+          5,
+          6,
+          6,
+          7,
+          7,
+          8,
+          8
+        ]
+      },
+      {
+        "label": "Cần xử lý hôm nay",
+        "value": "4",
+        "unit": "",
+        "color": "#d9443f",
+        "baseline": "do Noa đánh dấu",
+        "delta": "",
+        "tone": "good",
+        "spark": [
+          6,
+          5,
+          6,
+          5,
+          4,
+          5,
+          4,
+          4,
+          4
+        ]
+      },
+      {
+        "label": "Sau xuất viện",
+        "value": "3",
+        "unit": "",
+        "color": "#2563a8",
+        "baseline": "theo dõi 30 ngày",
+        "delta": "",
+        "tone": "good",
+        "spark": [
+          2,
+          2,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3
+        ]
+      },
+      {
+        "label": "Tái nhập viện trong 30 ngày",
+        "value": "0",
+        "unit": "",
+        "color": "#1f8f5f",
+        "baseline": "nhóm này, 90 ngày qua: 6.1%",
+        "delta": "−1.2 điểm",
+        "tone": "good",
+        "spark": [
+          7.8,
+          7.6,
+          7.4,
+          7.1,
+          6.9,
+          6.6,
+          6.4,
+          6.2,
+          6.1
+        ]
+      }
+    ],
+    "patients": [
+      {
+        "id": "moza",
+        "name": "Trần Mai",
+        "age": 78,
+        "sex": "f",
+        "area": "Al Bateen",
+        "lang": "Tiếng Ả Rập",
+        "callIn": true,
+        "kind": "dis",
+        "why": "Đột quỵ, đã điều trị · xuất viện ngày 17 Oct",
+        "day": "Ngày thứ 11 sau xuất viện",
+        "status": {
+          "label": "Xem lại HA",
+          "tone": "warn"
+        },
+        "action": true,
+        "last": "12 phút trước",
+        "owner": "BS. Hồ Quân",
+        "mrn": "0048213",
+        "setting": {
+          "label": "Đã xuất viện · tái khám ngoại trú",
+          "tone": "good"
+        },
+        "dept": "Đơn vị đột quỵ",
+        "doc": "BS. Đặng Thùy",
+        "shares": [
+          "Huyết áp",
+          "Nhịp tim",
+          "Số bước",
+          "Thuốc",
+          "Bài tập nói",
+          "Hỏi thăm"
+        ],
+        "vitals": [
+          {
+            "label": "HA buổi sáng",
+            "values": [
+              138,
+              141,
+              136,
+              144,
+              146,
+              142,
+              148,
+              145,
+              149,
+              144,
+              146,
+              147
+            ],
+            "unit": "mmHg",
+            "target": 130,
+            "dir": -1,
+            "note": "mục tiêu dưới 130"
+          },
+          {
+            "label": "Nhịp tim",
+            "values": [
+              74,
+              72,
+              76,
+              71,
+              73,
+              70,
+              72,
+              74,
+              71,
+              70,
+              72,
+              71
+            ],
+            "unit": "bpm",
+            "target": null,
+            "dir": 0,
+            "note": "nhịp đều"
+          },
+          {
+            "label": "Số bước",
+            "values": [
+              900,
+              1200,
+              1500,
+              1400,
+              1800,
+              2100,
+              2000,
+              2300,
+              2600,
+              2500,
+              2900,
+              3100
+            ],
+            "unit": "/ngày",
+            "target": 3000,
+            "dir": 1,
+            "note": "mục tiêu 3,000"
+          },
+          {
+            "label": "Đã uống apixaban",
+            "values": [
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100
+            ],
+            "unit": "%",
+            "target": 100,
+            "dir": 1,
+            "note": "22 trên 22 liều"
+          }
+        ],
+        "flags": [
+          {
+            "tone": "warn",
+            "title": "Huyết áp buổi sáng cao hơn mục tiêu trong 5 ngày",
+            "detail": "Trung bình 146 · mục tiêu dưới 130 · đã uống đủ thuốc buổi tối",
+            "entry": "s2"
+          },
+          {
+            "tone": "good",
+            "title": "Đi bộ nhiều hơn mỗi tuần",
+            "detail": "Hôm qua 3,100 bước, tăng từ 900 vào ngày 1",
+            "entry": "f2"
+          },
+          {
+            "tone": "good",
+            "title": "Không có dấu hiệu cảnh báo đột quỵ mới",
+            "detail": "Kiểm tra giọng nói 0.91 · thường là 0.94",
+            "entry": "f1"
+          }
+        ],
+        "tasks": [
+          {
+            "title": "Xem lại liều perindopril",
+            "detail": "Đến hạn hôm nay · BS. Hồ Quân",
+            "done": false,
+            "entry": "f3"
+          },
+          {
+            "title": "Trị liệu ngôn ngữ, buổi 2",
+            "detail": "Thứ Năm 29 Oct · đã đặt lịch",
+            "done": true,
+            "entry": "f1"
+          },
+          {
+            "title": "Xét nghiệm máu kiểm tra thận khi dùng apixaban",
+            "detail": "Đã làm 23 Oct · ổn định",
+            "done": true,
+            "entry": "f2"
+          },
+          {
+            "title": "Tái khám tại phòng khám đột quỵ",
+            "detail": "Thứ Hai 30 Nov · đã đặt lịch",
+            "done": true,
+            "entry": "t4"
+          }
+        ],
+        "timeline": [
+          {
+            "when": "Hôm nay 08:10",
+            "text": "Noa hỏi thăm bằng giọng nói: \"Tôi thấy khỏe hơn, không đau đầu.\"",
+            "entry": "f1"
+          },
+          {
+            "when": "Hôm qua",
+            "text": "Vật lý trị liệu tại nhà: tự đi được với gậy, lên xuống cầu thang có tay vịn",
+            "entry": "f1"
+          },
+          {
+            "when": "23 Oct",
+            "text": "Khám với bác sĩ gia đình BS. Bùi Phương · xét nghiệm thận ổn định",
+            "entry": "f2"
+          },
+          {
+            "when": "22 Oct",
+            "text": "Trị liệu ngôn ngữ buổi 1 trên 6 · nói ngọng nhẹ đang cải thiện",
+            "entry": "f1"
+          },
+          {
+            "when": "17 Oct",
+            "text": "Xuất viện · ngừng aspirin, bắt đầu apixaban",
+            "entry": "t3"
+          }
+        ],
+        "episodes": [
+          {
+            "when": "15–17 Oct 2026",
+            "where": "Corniche Stroke Centre",
+            "kind": "Nội trú",
+            "title": "Đột quỵ thiếu máu cục bộ, điều trị tiêu huyết khối; rung nhĩ mới phát hiện",
+            "access": "own",
+            "note": "NIHSS 6 → 1 · bắt đầu apixaban, ngừng aspirin · về nhà vào ngày thứ 3",
+            "entry": "t4"
+          },
+          {
+            "when": "12 Oct 2026",
+            "where": "Al Bateen Family Health Centre",
+            "kind": "Ngoại trú",
+            "title": "Báo cáo huyết áp từ các chỉ số đo tại nhà; đã đặt lịch tái khám ngày 21 Oct",
+            "access": "hie",
+            "note": "Trung bình buổi sáng 146 · tiếp tục amlodipine 5 mg",
+            "entry": "s4"
+          },
+          {
+            "when": "14 Mar 2025",
+            "where": "Capital General Hospital",
+            "kind": "Cấp cứu",
+            "title": "Ngã tại nhà, gãy cổ tay trái",
+            "access": "hie",
+            "note": "Bó bột 6 tuần · được khuyên đo mật độ xương, chưa thực hiện",
+            "entry": "h4"
+          },
+          {
+            "when": "Aug 2024",
+            "where": "Capital General Hospital",
+            "kind": "Nội trú · 2 ngày",
+            "title": "Mất nước trong đợt nắng nóng",
+            "access": "notes",
+            "note": "Truyền dịch · tạm ngừng amlodipine 3 ngày · chỉ chia sẻ thư xuất viện",
+            "entry": "h3"
+          },
+          {
+            "when": "2023",
+            "where": "Al Bateen Family Health Centre",
+            "kind": "Ngoại trú",
+            "title": "Chẩn đoán huyết áp cao",
+            "access": "hie",
+            "note": "Bắt đầu amlodipine 5 mg · mục tiêu dưới 140/90",
+            "entry": "h2"
+          },
+          {
+            "when": "2021",
+            "where": "Corniche Eye Clinic",
+            "kind": "Ngoại trú",
+            "title": "Phẫu thuật đục thủy tinh thể, mắt phải",
+            "access": "request",
+            "note": "Phòng khám này chưa kết nối với Malaffi",
+            "entry": "h1"
+          }
+        ],
+        "family": [
+          {
+            "who": "Bố · Trần Sơn, †72",
+            "conditions": "Huyết áp cao lúc 55 tuổi · đột quỵ lúc 68 tuổi",
+            "consent": "Do gia đình ghi nhận",
+            "state": "shared"
+          },
+          {
+            "who": "Mẹ · Trần Sương, †80",
+            "conditions": "Tăng nhãn áp lúc 60 tuổi · giảm thính lực lúc 74 tuổi · sa sút trí tuệ lúc 77 tuổi",
+            "consent": "Do gia đình ghi nhận",
+            "state": "shared"
+          },
+          {
+            "who": "Anh/em trai · Trần Hùng, 74",
+            "conditions": "Huyết áp cao lúc 52 tuổi · đột quỵ lúc 69 tuổi",
+            "consent": "Do Hùng chia sẻ",
+            "state": "shared"
+          },
+          {
+            "who": "Con trai · Nguyễn Khang, 46",
+            "conditions": "Đái tháo đường típ 2 lúc 46 tuổi",
+            "consent": "Do Khang chia sẻ",
+            "state": "shared"
+          },
+          {
+            "who": "Con gái · Nguyễn Lan, 49",
+            "conditions": "—",
+            "consent": "",
+            "state": "ask"
+          }
+        ],
+        "noaUse": [
+          "Bố và anh/em trai của bà đều bị đột quỵ ở tuổi cuối 60, nên nguy cơ đột quỵ của bà được đánh giá cao hơn.",
+          "Huyết áp cao từ năm 2023 và đang tăng, nên việc đo tại nhà được chuyển sang mỗi sáng và mỗi tối.",
+          "Cảnh báo nhịp tim không đều cùng tiền sử đột quỵ trong gia đình cần dẫn đến xét nghiệm tim trong vòng 3 ngày. Quy tắc này hiện đã được áp dụng.",
+          "Gãy cổ tay năm 2025 khi 77 tuổi, nên việc kiểm tra nguy cơ ngã và xương được thêm vào kế hoạch theo dõi của bà."
+        ],
+        "screening": [],
+        "results": [],
+        "treatment": []
+      },
+      {
+        "id": "joseph",
+        "name": "Dương Phúc",
+        "age": 58,
+        "sex": "m",
+        "area": "Al Reem",
+        "lang": "Tiếng Tagalog",
+        "callIn": true,
+        "kind": "scr",
+        "why": "Huyết áp cao · 2 loại thuốc từ 3 Nov",
+        "day": "Tuần thứ 2 điều trị",
+        "status": {
+          "label": "Đã báo cấp trên",
+          "tone": "bad"
+        },
+        "action": true,
+        "last": "1 giờ trước",
+        "owner": "Nurse Quỳnh",
+        "mrn": "0051177",
+        "setting": {
+          "label": "Ngoại trú",
+          "tone": "plain"
+        },
+        "dept": "Y học gia đình",
+        "doc": "BS. Tạ Ngọc",
+        "shares": [
+          "Huyết áp",
+          "Thuốc",
+          "Hỏi thăm"
+        ],
+        "vitals": [
+          {
+            "label": "HA buổi sáng",
+            "values": [
+              184,
+              176,
+              170,
+              166,
+              158,
+              150,
+              146,
+              142,
+              138,
+              136,
+              132,
+              128
+            ],
+            "unit": "mmHg",
+            "target": 140,
+            "dir": -1,
+            "note": "mục tiêu dưới 140"
+          },
+          {
+            "label": "HA khi đứng",
+            "values": [
+              128,
+              127,
+              126,
+              124,
+              123,
+              121,
+              120,
+              118,
+              116,
+              114,
+              110,
+              108
+            ],
+            "unit": "mmHg",
+            "target": null,
+            "dir": 0,
+            "note": "tụt khi đứng dậy"
+          },
+          {
+            "label": "Đã uống thuốc",
+            "values": [
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100,
+              100
+            ],
+            "unit": "%",
+            "target": 100,
+            "dir": 1,
+            "note": "đủ mọi liều"
+          },
+          {
+            "label": "Chóng mặt",
+            "values": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              1,
+              1,
+              2,
+              2
+            ],
+            "unit": "/ngày",
+            "target": 0,
+            "dir": -1,
+            "note": "báo cáo bằng giọng nói"
+          }
+        ],
+        "flags": [
+          {
+            "tone": "bad",
+            "title": "Chóng mặt khi đứng dậy kể từ khi dùng thuốc thứ hai",
+            "detail": "Báo cáo bằng tiếng Tagalog · 2 lần hôm qua · không bị ngã"
+          },
+          {
+            "tone": "good",
+            "title": "Huyết áp giảm đúng như kế hoạch",
+            "detail": "184 → 128 trong 12 ngày"
+          }
+        ],
+        "tasks": [
+          {
+            "title": "Điều dưỡng gọi về tình trạng chóng mặt",
+            "detail": "Hôm nay 14:00 · Nurse Quỳnh",
+            "done": false
+          },
+          {
+            "title": "Xem lại liều amlodipine",
+            "detail": "Hôm nay · BS. Tạ Ngọc",
+            "done": false
+          },
+          {
+            "title": "Đo HA tại nhà hai lần mỗi ngày trong 1 tuần",
+            "detail": "Noa nhắc lúc 07:00 và 19:00",
+            "done": true
+          }
+        ],
+        "timeline": [
+          {
+            "when": "Hôm nay 09:40",
+            "text": "Noa hỏi thăm: \"Tôi bị chóng mặt khi đứng dậy.\" Đã báo cho điều dưỡng"
+          },
+          {
+            "when": "10 Nov",
+            "text": "Bắt đầu loại thuốc thứ hai"
+          },
+          {
+            "when": "3 Nov",
+            "text": "Kết quả khẩn, được khám ngay trong ngày"
+          }
+        ],
+        "episodes": [
+          {
+            "when": "Tuần 0",
+            "where": "Sàng lọc tại nơi làm việc, Mussafah",
+            "kind": "Sàng lọc",
+            "title": "Huyết áp 184/112",
+            "access": "hie",
+            "note": "Được thông báo ngay trong ngày bằng tiếng Tagalog"
+          },
+          {
+            "when": "2024",
+            "where": "Al Reem clinic",
+            "kind": "Ngoại trú",
+            "title": "Khám định kỳ hằng năm · huyết áp 142/90, được khuyên đo lại",
+            "access": "hie",
+            "note": "Không có ghi nhận đo lại"
+          }
+        ],
+        "family": [
+          {
+            "who": "Bố",
+            "conditions": "Huyết áp cao · đột quỵ lúc 63 tuổi",
+            "consent": "Do gia đình chia sẻ",
+            "state": "shared"
+          },
+          {
+            "who": "Mẹ",
+            "conditions": "Đái tháo đường típ 2",
+            "consent": "",
+            "state": "ask"
+          }
+        ],
+        "noaUse": [
+          "Bố bị đột quỵ sớm và lần đo lại bị bỏ lỡ năm 2024, nên kết quả của ông được đánh dấu khẩn."
+        ],
+        "screening": [
+          {
+            "when": "Tuần 0",
+            "what": "Sàng lọc huyết áp tại nơi làm việc",
+            "result": "184/112 mmHg",
+            "happened": "Được thông báo ngay trong ngày, bằng tiếng Tagalog"
+          },
+          {
+            "when": "Tuần 0",
+            "what": "Đo lại tại phòng khám",
+            "result": "178/108 mmHg",
+            "happened": "Bác sĩ đã xác nhận"
+          }
+        ],
+        "results": [
+          {
+            "test": "Huyết áp đo tại nhà",
+            "result": "138/86 mmHg, đang giảm",
+            "when": "tuần này",
+            "tone": "good"
+          },
+          {
+            "test": "Huyết áp khi đứng",
+            "result": "tụt 20 mmHg",
+            "when": "tuần này",
+            "tone": "warn"
+          },
+          {
+            "test": "Creatinine",
+            "result": "82 µmol/L",
+            "when": "tuần 0",
+            "tone": "good"
+          },
+          {
+            "test": "Kali",
+            "result": "4.1 mmol/L",
+            "when": "tuần 0",
+            "tone": "good"
+          }
+        ],
+        "treatment": [
+          {
+            "when": "Tuần 0",
+            "text": "Bắt đầu amlodipine 5 mg"
+          },
+          {
+            "when": "Tuần 1",
+            "text": "Thêm perindopril 4 mg"
+          },
+          {
+            "when": "Hôm nay",
+            "text": "Chóng mặt khi đứng · điều dưỡng gọi lúc 14:00 · xem lại liều thuốc"
+          }
+        ]
+      },
+      {
+        "id": "khalid",
+        "name": "Nguyễn Khang",
+        "age": 46,
+        "sex": "m",
+        "area": "Al Ain",
+        "lang": "Tiếng Ả Rập",
+        "callIn": true,
+        "kind": "scr",
+        "why": "Đái tháo đường típ 2 mới phát hiện · dùng metformin từ 13 Nov",
+        "day": "Ngày thứ 3 điều trị",
+        "status": {
+          "label": "Đúng tiến độ",
+          "tone": "good"
+        },
+        "action": false,
+        "last": "20 phút trước",
+        "owner": "BS. Tạ Ngọc",
+        "mrn": "0063390",
+        "setting": {
+          "label": "Ngoại trú",
+          "tone": "plain"
+        },
+        "dept": "Y học gia đình",
+        "doc": "BS. Tạ Ngọc",
+        "shares": [
+          "Thuốc",
+          "Số bước",
+          "Hỏi thăm",
+          "Cân nặng"
+        ],
+        "vitals": [
+          {
+            "label": "Đã uống metformin",
+            "values": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              100,
+              100,
+              100
+            ],
+            "unit": "%",
+            "target": 100,
+            "dir": 1,
+            "note": "3 trên 3 liều"
+          },
+          {
+            "label": "Số bước",
+            "values": [
+              4100,
+              3900,
+              5200,
+              4300,
+              6100,
+              5800,
+              4700,
+              7200,
+              6900,
+              7400,
+              6300,
+              7100
+            ],
+            "unit": "/ngày",
+            "target": 7000,
+            "dir": 1,
+            "note": "mục tiêu 7,000"
+          },
+          {
+            "label": "Cân nặng",
+            "values": [
+              99.8,
+              99.7,
+              99.7,
+              99.6,
+              99.6,
+              99.5,
+              99.6,
+              99.4,
+              99.4,
+              99.3,
+              99.3,
+              99.2
+            ],
+            "unit": "kg",
+            "target": 92,
+            "dir": -1,
+            "note": "mục tiêu 92 kg"
+          },
+          {
+            "label": "Khó chịu dạ dày",
+            "values": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              1,
+              0
+            ],
+            "unit": "",
+            "target": 0,
+            "dir": -1,
+            "note": "nhẹ, đang đỡ dần"
+          }
+        ],
+        "flags": [
+          {
+            "tone": "good",
+            "title": "Hiểu kết quả ngay lần đầu",
+            "detail": "Bước tiếp theo, mức độ khẩn và lý do đều đúng"
+          },
+          {
+            "tone": "plain",
+            "title": "Hỏi về việc nhịn ăn trong tháng Ramadan",
+            "detail": "Lên kế hoạch trao đổi trước 6 tuần"
+          }
+        ],
+        "tasks": [
+          {
+            "title": "Giáo dục về đái tháo đường, buổi 1 trên 4",
+            "detail": "Thứ Ba 18 Nov 18:30 · đã đặt lịch",
+            "done": true
+          },
+          {
+            "title": "Sàng lọc mắt",
+            "detail": "Thứ Năm 20 Nov 17:00 · đã đặt lịch",
+            "done": true
+          },
+          {
+            "title": "Xét nghiệm lại HbA1c",
+            "detail": "Feb 2027 · Noa đặt lịch",
+            "done": false
+          }
+        ],
+        "timeline": [
+          {
+            "when": "Hôm nay 20:14",
+            "text": "Đã uống metformin cùng bữa tối (ứng dụng)"
+          },
+          {
+            "when": "12 Nov",
+            "text": "BS. Ngọc xác nhận đái tháo đường típ 2 · đã gửi kế hoạch"
+          },
+          {
+            "when": "5 Nov",
+            "text": "Noa giải thích kết quả bằng tiếng Ả Rập · đã hiểu"
+          }
+        ],
+        "episodes": [
+          {
+            "when": "4 Nov 2026",
+            "where": "Al Ain lab",
+            "kind": "Sàng lọc",
+            "title": "HbA1c 7.4%",
+            "access": "hie",
+            "note": "Đo lại 7.3% vào 9 Nov"
+          },
+          {
+            "when": "2025",
+            "where": "Al Ain Family Health Centre",
+            "kind": "Ngoại trú",
+            "title": "Khám sức khỏe · BMI 31, huyết áp 138/86",
+            "access": "hie",
+            "note": "Được khuyên xét nghiệm đái tháo đường hằng năm"
+          }
+        ],
+        "family": [
+          {
+            "who": "Bố · Nguyễn Sang, †75",
+            "conditions": "Đái tháo đường típ 2 lúc 58 tuổi · huyết áp cao · rung nhĩ lúc 70 tuổi",
+            "consent": "Do gia đình ghi nhận",
+            "state": "shared"
+          },
+          {
+            "who": "Mẹ · Trần Mai, 78",
+            "conditions": "Huyết áp cao lúc 61 tuổi · đột quỵ lúc 78 tuổi",
+            "consent": "Do Mai chia sẻ",
+            "state": "shared"
+          },
+          {
+            "who": "Ông ngoại · Trần Sơn, †72",
+            "conditions": "Đột quỵ lúc 68 tuổi",
+            "consent": "Do gia đình ghi nhận",
+            "state": "shared"
+          }
+        ],
+        "noaUse": [
+          "Bố ông bị đái tháo đường típ 2, nên kế hoạch của ông chuyển sang xét nghiệm HbA1c hằng năm.",
+          "Ông ngoại và cậu của ông bị đột quỵ, nên huyết áp và cholesterol được kiểm tra mỗi lần khám."
+        ],
+        "screening": [
+          {
+            "when": "4 Nov",
+            "what": "HbA1c, theo kế hoạch sàng lọc dựa trên tiền sử gia đình",
+            "result": "7.4%",
+            "happened": "Được thông báo bằng giọng nói bằng tiếng Ả Rập vào ngày hôm sau; ông đã giải thích lại"
+          },
+          {
+            "when": "9 Nov",
+            "what": "Xét nghiệm lại HbA1c",
+            "result": "7.3%",
+            "happened": "Đã gửi cho bác sĩ của ông để xác nhận"
+          }
+        ],
+        "results": [],
+        "treatment": [
+          {
+            "when": "13 Nov",
+            "text": "Metformin 500 mg cùng bữa tối"
+          },
+          {
+            "when": "13 Nov",
+            "text": "Đã giới thiệu: giáo dục về đái tháo đường, sàng lọc mắt, chuyên gia dinh dưỡng"
+          },
+          {
+            "when": "Trước Ramadan",
+            "text": "Kế hoạch nhịn ăn cùng bác sĩ của ông"
+          }
+        ]
+      },
+      {
+        "id": "khamis",
+        "name": "Hoàng Khải",
+        "age": 82,
+        "sex": "m",
+        "area": "Al Mushrif",
+        "lang": "Tiếng Ả Rập",
+        "callIn": true,
+        "kind": "dis",
+        "why": "Gãy xương hông, đã phẫu thuật · xuất viện ngày 28 Sep",
+        "day": "Ngày thứ 21 sau xuất viện",
+        "status": {
+          "label": "Đang cải thiện",
+          "tone": "good"
+        },
+        "action": false,
+        "last": "3 giờ trước",
+        "owner": "BS. Hồ Quân",
+        "mrn": "0039824",
+        "setting": {
+          "label": "Đã xuất viện · tái khám ngoại trú",
+          "tone": "good"
+        },
+        "dept": "Chấn thương chỉnh hình",
+        "doc": "BS. Cao Khoa",
+        "shares": [
+          "Số bước",
+          "Độ vững khi đi",
+          "Té ngã",
+          "Hỏi thăm về cơn đau"
+        ],
+        "vitals": [
+          {
+            "label": "Số bước",
+            "values": [
+              200,
+              320,
+              450,
+              600,
+              700,
+              820,
+              950,
+              1100,
+              1250,
+              1400,
+              1500,
+              1650
+            ],
+            "unit": "/ngày",
+            "target": 1500,
+            "dir": 1,
+            "note": "mục tiêu 1,500"
+          },
+          {
+            "label": "Độ vững khi đi",
+            "values": [
+              38,
+              40,
+              43,
+              45,
+              47,
+              50,
+              52,
+              55,
+              57,
+              58,
+              60,
+              62
+            ],
+            "unit": "/100",
+            "target": 60,
+            "dir": 1,
+            "note": "ngưỡng an toàn từ 60 trở lên"
+          },
+          {
+            "label": "Đau",
+            "values": [
+              7,
+              6,
+              6,
+              5,
+              5,
+              4,
+              4,
+              3,
+              3,
+              3,
+              2,
+              2
+            ],
+            "unit": "/10",
+            "target": 3,
+            "dir": -1,
+            "note": "từ các lần hỏi thăm"
+          },
+          {
+            "label": "Té ngã",
+            "values": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "unit": "",
+            "target": 0,
+            "dir": -1,
+            "note": "không có kể từ khi xuất viện"
+          }
+        ],
+        "flags": [
+          {
+            "tone": "good",
+            "title": "Vững hơn mỗi tuần",
+            "detail": "Độ vững khi đi là 62, nay đã đạt ngưỡng an toàn"
+          },
+          {
+            "tone": "plain",
+            "title": "Sẵn sàng giảm xuống hỏi thăm mỗi tuần",
+            "detail": "Không té ngã trong 21 ngày"
+          }
+        ],
+        "tasks": [
+          {
+            "title": "Giảm xuống hỏi thăm mỗi tuần",
+            "detail": "Phê duyệt · Noa điều chỉnh lịch",
+            "done": false
+          },
+          {
+            "title": "Tái khám vật lý trị liệu",
+            "detail": "Thứ Hai 26 Oct · đã đặt lịch",
+            "done": true
+          }
+        ],
+        "timeline": [
+          {
+            "when": "Hôm nay",
+            "text": "Đi bộ đến majlis cùng con trai"
+          },
+          {
+            "when": "15 Oct",
+            "text": "Vật lý trị liệu: lên xuống cầu thang có tay vịn"
+          },
+          {
+            "when": "28 Sep",
+            "text": "Xuất viện về nhà"
+          }
+        ],
+        "episodes": [
+          {
+            "when": "26–28 Sep 2026",
+            "where": "Corniche Stroke Centre",
+            "kind": "Nội trú",
+            "title": "Đã phẫu thuật gãy xương hông",
+            "access": "own",
+            "note": "Về nhà với khung tập đi · vật lý trị liệu tại nhà"
+          },
+          {
+            "when": "2024",
+            "where": "Mainland Regional Hospital",
+            "kind": "Cấp cứu",
+            "title": "Ngã, bầm tím vùng hông",
+            "access": "notes",
+            "note": "Chỉ chia sẻ thư xuất viện"
+          }
+        ],
+        "family": [
+          {
+            "who": "Chị/em gái",
+            "conditions": "Loãng xương",
+            "consent": "Do gia đình chia sẻ",
+            "state": "shared"
+          }
+        ],
+        "noaUse": [
+          "Hai lần té ngã trong hai năm và chị/em gái bị loãng xương, nên sức khỏe xương được kiểm tra khi nhập viện."
+        ],
+        "screening": [
+          {
+            "when": "Khi nhập viện",
+            "what": "Sàng lọc nguy cơ té ngã",
+            "result": "Cao · 2 lần ngã trong 6 tháng",
+            "happened": "Giới thiệu đến phòng khám té ngã"
+          },
+          {
+            "when": "Khi nhập viện",
+            "what": "Sàng lọc sức khỏe xương",
+            "result": "Vitamin D 38 nmol/L (thấp)",
+            "happened": "Đã điều trị"
+          }
+        ],
+        "results": [
+          {
+            "test": "X-quang hông",
+            "result": "Gãy gần đầu trên xương đùi",
+            "when": "26 Sep",
+            "tone": "bad"
+          },
+          {
+            "test": "Hemoglobin",
+            "result": "108 g/L sau phẫu thuật",
+            "when": "27 Sep",
+            "tone": "warn"
+          },
+          {
+            "test": "Vitamin D",
+            "result": "38 nmol/L",
+            "when": "26 Sep",
+            "tone": "warn"
+          }
+        ],
+        "treatment": [
+          {
+            "when": "26 Sep",
+            "text": "Phẫu thuật cố định xương hông"
+          },
+          {
+            "when": "27 Sep",
+            "text": "Tập đi với khung, vật lý trị liệu hai lần mỗi ngày"
+          },
+          {
+            "when": "28 Sep",
+            "text": "Xuất viện · vitamin D và canxi"
+          }
+        ]
+      },
+      {
+        "id": "noura",
+        "name": "Phạm Nga",
+        "age": 60,
+        "sex": "f",
+        "area": "Al Khalidiya",
+        "lang": "Tiếng Ả Rập",
+        "callIn": true,
+        "kind": "scr",
+        "why": "Đái tháo đường típ 2 · điều trị từ 20 Oct",
+        "day": "Tuần thứ 4 điều trị",
+        "status": {
+          "label": "Tác dụng phụ",
+          "tone": "warn"
+        },
+        "action": true,
+        "last": "5 giờ trước",
+        "owner": "Nurse Quỳnh",
+        "mrn": "0058816",
+        "setting": {
+          "label": "Ngoại trú",
+          "tone": "plain"
+        },
+        "dept": "Trung tâm đái tháo đường",
+        "doc": "BS. Tạ Ngọc",
+        "shares": [
+          "Thuốc",
+          "Máy đo đường huyết",
+          "Hỏi thăm"
+        ],
+        "vitals": [
+          {
+            "label": "Đường huyết lúc đói",
+            "values": [
+              9.8,
+              9.4,
+              9.1,
+              8.8,
+              8.6,
+              8.2,
+              8,
+              7.8,
+              7.6,
+              7.5,
+              7.3,
+              7.2
+            ],
+            "unit": "mmol/L",
+            "target": 7,
+            "dir": -1,
+            "note": "mục tiêu 4–7"
+          },
+          {
+            "label": "Đã uống metformin",
+            "values": [
+              100,
+              100,
+              100,
+              86,
+              71,
+              71,
+              86,
+              100,
+              100,
+              86,
+              86,
+              100
+            ],
+            "unit": "%",
+            "target": 100,
+            "dir": 1,
+            "note": "bỏ lỡ 4 liều trong 2 tuần"
+          },
+          {
+            "label": "Khó chịu dạ dày",
+            "values": [
+              0,
+              1,
+              1,
+              2,
+              2,
+              1,
+              1,
+              1,
+              0,
+              1,
+              1,
+              1
+            ],
+            "unit": "/ngày",
+            "target": 0,
+            "dir": -1,
+            "note": "từ các lần hỏi thăm"
+          },
+          {
+            "label": "Số bước",
+            "values": [
+              3200,
+              3500,
+              3300,
+              3900,
+              4100,
+              3800,
+              4200,
+              4400,
+              4600,
+              4300,
+              4800,
+              5000
+            ],
+            "unit": "/ngày",
+            "target": 5000,
+            "dir": 1,
+            "note": "mục tiêu 5,000"
+          }
+        ],
+        "flags": [
+          {
+            "tone": "warn",
+            "title": "Bỏ lỡ liều thuốc vì khó chịu dạ dày",
+            "detail": "Bỏ lỡ 4 liều trong 2 tuần"
+          },
+          {
+            "tone": "good",
+            "title": "Đường huyết lúc đói đang giảm",
+            "detail": "9.8 → 7.2"
+          }
+        ],
+        "tasks": [
+          {
+            "title": "Điều dưỡng gọi về tác dụng phụ",
+            "detail": "Ngày mai 10:00 · Nurse Quỳnh",
+            "done": false
+          },
+          {
+            "title": "Cân nhắc metformin giải phóng chậm",
+            "detail": "BS. Ngọc · tại lần tái khám tới",
+            "done": false
+          }
+        ],
+        "timeline": [
+          {
+            "when": "Hôm qua",
+            "text": "Noa hỏi thăm: \"Có những ngày bụng tôi vẫn khó chịu.\""
+          },
+          {
+            "when": "20 Oct",
+            "text": "Bắt đầu điều trị"
+          }
+        ],
+        "episodes": [
+          {
+            "when": "2022",
+            "where": "Al Khalidiya Family Health Centre",
+            "kind": "Ngoại trú",
+            "title": "Tiền đái tháo đường · HbA1c 6.1%",
+            "access": "hie",
+            "note": "Tư vấn chế độ ăn · hẹn đo lại sau 1 năm, chưa thực hiện"
+          }
+        ],
+        "family": [
+          {
+            "who": "Mẹ",
+            "conditions": "Đái tháo đường típ 2 lúc 50 tuổi",
+            "consent": "Do gia đình chia sẻ",
+            "state": "shared"
+          }
+        ],
+        "noaUse": [
+          "Tiền đái tháo đường năm 2022 và không đo lại, nên kết quả mới được đối chiếu ngay với kết quả đó."
+        ],
+        "screening": [
+          {
+            "when": "Tuần 0",
+            "what": "HbA1c tại buổi sàng lọc cộng đồng",
+            "result": "8.2%",
+            "happened": "Được thông báo trong vòng một ngày"
+          },
+          {
+            "when": "Tuần 0",
+            "what": "Xét nghiệm lại HbA1c",
+            "result": "8.0%",
+            "happened": "Đã xác nhận"
+          }
+        ],
+        "results": [
+          {
+            "test": "HbA1c",
+            "result": "8.0%",
+            "when": "tuần 0",
+            "tone": "bad"
+          },
+          {
+            "test": "eGFR",
+            "result": "88 mL/min",
+            "when": "tuần 0",
+            "tone": "good"
+          },
+          {
+            "test": "Albumin niệu",
+            "result": "bình thường",
+            "when": "tuần 0",
+            "tone": "good"
+          }
+        ],
+        "treatment": [
+          {
+            "when": "Tuần 0",
+            "text": "Metformin 500 mg"
+          },
+          {
+            "when": "Tuần 2",
+            "text": "Tăng lên 1,000 mg"
+          },
+          {
+            "when": "Tuần 4",
+            "text": "Khó chịu dạ dày · đề xuất thuốc giải phóng chậm"
+          }
+        ]
+      },
+      {
+        "id": "robert",
+        "name": "Mạc Bình",
+        "age": 79,
+        "sex": "m",
+        "area": "Saadiyat",
+        "lang": "Tiếng Anh",
+        "callIn": false,
+        "kind": "dis",
+        "why": "Viêm phổi · xuất viện ngày 15 Oct",
+        "day": "Ngày thứ 30 sau xuất viện",
+        "status": {
+          "label": "Sẵn sàng kết thúc theo dõi",
+          "tone": "good"
+        },
+        "action": false,
+        "last": "1 ngày trước",
+        "owner": "BS. Hồ Quân",
+        "mrn": "0047102",
+        "setting": {
+          "label": "Đã xuất viện · tái khám ngoại trú",
+          "tone": "good"
+        },
+        "dept": "Nội khoa",
+        "doc": "BS. Phan Hà",
+        "shares": [
+          "Oxy trong máu",
+          "Nhiệt độ",
+          "Hỏi thăm"
+        ],
+        "vitals": [
+          {
+            "label": "Oxy trong máu",
+            "values": [
+              93,
+              94,
+              94,
+              95,
+              95,
+              96,
+              96,
+              96,
+              97,
+              97,
+              97,
+              97
+            ],
+            "unit": "%",
+            "target": 95,
+            "dir": 1,
+            "note": "bình thường"
+          },
+          {
+            "label": "Nhiệt độ",
+            "values": [
+              37.8,
+              37.6,
+              37.4,
+              37.2,
+              37,
+              36.9,
+              36.8,
+              36.8,
+              36.7,
+              36.8,
+              36.7,
+              36.7
+            ],
+            "unit": "°C",
+            "target": 37.5,
+            "dir": -1,
+            "note": "bình thường"
+          },
+          {
+            "label": "Nhịp thở mỗi phút",
+            "values": [
+              22,
+              21,
+              20,
+              19,
+              18,
+              17,
+              17,
+              16,
+              16,
+              16,
+              15,
+              15
+            ],
+            "unit": "/phút",
+            "target": 20,
+            "dir": -1,
+            "note": "bình thường"
+          },
+          {
+            "label": "Ho",
+            "values": [
+              3,
+              3,
+              2,
+              2,
+              2,
+              1,
+              1,
+              1,
+              1,
+              0,
+              0,
+              0
+            ],
+            "unit": "/10",
+            "target": 1,
+            "dir": -1,
+            "note": "đã hết"
+          }
+        ],
+        "flags": [
+          {
+            "tone": "good",
+            "title": "Mọi chỉ số bình thường trong 10 ngày",
+            "detail": "Đã hoàn tất đánh giá ngày thứ 30 bằng giọng nói"
+          }
+        ],
+        "tasks": [
+          {
+            "title": "Kết thúc theo dõi và gửi bản tóm tắt cho bác sĩ gia đình",
+            "detail": "Phê duyệt",
+            "done": false
+          }
+        ],
+        "timeline": [
+          {
+            "when": "Hôm nay",
+            "text": "Hỏi thăm ngày thứ 30: \"Tôi đã đi bộ lại rồi.\""
+          },
+          {
+            "when": "15 Oct",
+            "text": "Xuất viện"
+          }
+        ],
+        "episodes": [
+          {
+            "when": "10–15 Oct 2026",
+            "where": "Corniche Stroke Centre",
+            "kind": "Nội trú",
+            "title": "Viêm phổi",
+            "access": "own",
+            "note": "Kháng sinh · đã tiêm vaccine cúm"
+          },
+          {
+            "when": "2023",
+            "where": "Private clinic, Saadiyat",
+            "kind": "Ngoại trú",
+            "title": "Kiểm tra chức năng phổi",
+            "access": "request",
+            "note": "Phòng khám này chưa kết nối với Malaffi"
+          }
+        ],
+        "family": [],
+        "noaUse": [
+          "Mùa này ông chưa tiêm vaccine cúm, điều này được phát hiện từ hồ sơ ông chia sẻ và đã tiêm trước khi xuất viện."
+        ],
+        "screening": [
+          {
+            "when": "Khi nhập viện",
+            "what": "Kiểm tra vaccine cúm",
+            "result": "Mùa này chưa tiêm",
+            "happened": "Đã tiêm trước khi xuất viện"
+          }
+        ],
+        "results": [
+          {
+            "test": "X-quang ngực",
+            "result": "Viêm phổi, thùy dưới phổi phải",
+            "when": "10 Oct",
+            "tone": "bad"
+          },
+          {
+            "test": "CRP",
+            "result": "148 → 12 mg/L",
+            "when": "10–15 Oct",
+            "tone": "good"
+          },
+          {
+            "test": "Nồng độ oxy",
+            "result": "91% → 97%",
+            "when": "10–15 Oct",
+            "tone": "good"
+          }
+        ],
+        "treatment": [
+          {
+            "when": "10 Oct",
+            "text": "Kháng sinh truyền tĩnh mạch"
+          },
+          {
+            "when": "13 Oct",
+            "text": "Chuyển sang thuốc viên"
+          },
+          {
+            "when": "15 Oct",
+            "text": "Xuất viện · đã tiêm vaccine cúm"
+          }
+        ]
+      },
+      {
+        "id": "ahmed",
+        "name": "Đinh Tâm",
+        "age": 52,
+        "sex": "m",
+        "area": "Baniyas",
+        "lang": "Tiếng Urdu",
+        "callIn": true,
+        "kind": "scr",
+        "why": "Giấy giới thiệu khám đái tháo đường bị từ chối · giới thiệu lại",
+        "day": "Đang chờ lần khám đầu tiên",
+        "status": {
+          "label": "Cần xử lý",
+          "tone": "bad"
+        },
+        "action": true,
+        "last": "2 ngày trước",
+        "owner": "Điều phối viên chăm sóc",
+        "mrn": "0060255",
+        "setting": {
+          "label": "Ngoại trú",
+          "tone": "plain"
+        },
+        "dept": "Trung tâm đái tháo đường",
+        "doc": "Điều phối viên chăm sóc",
+        "shares": [
+          "Thuốc",
+          "Hỏi thăm"
+        ],
+        "vitals": [
+          {
+            "label": "Đã uống metformin",
+            "values": [
+              100,
+              100,
+              86,
+              71,
+              57,
+              57,
+              43,
+              57,
+              57,
+              43,
+              43,
+              43
+            ],
+            "unit": "%",
+            "target": 100,
+            "dir": 1,
+            "note": "bỏ lỡ 3 liều liên tiếp"
+          },
+          {
+            "label": "Số lần trả lời hỏi thăm",
+            "values": [
+              100,
+              100,
+              100,
+              86,
+              86,
+              71,
+              71,
+              57,
+              57,
+              57,
+              43,
+              43
+            ],
+            "unit": "%",
+            "target": null,
+            "dir": 1,
+            "note": "đang giảm"
+          },
+          {
+            "label": "Số bước",
+            "values": [
+              2400,
+              2200,
+              2100,
+              2300,
+              2000,
+              1900,
+              2100,
+              2000,
+              1800,
+              2000,
+              2100,
+              2100
+            ],
+            "unit": "/ngày",
+            "target": 5000,
+            "dir": 1,
+            "note": "lái xe cả ngày"
+          },
+          {
+            "label": "HbA1c gần nhất",
+            "values": [
+              8.1,
+              8.1,
+              8.1,
+              8.1,
+              8.1,
+              8.1,
+              8.1,
+              8.1,
+              8.1,
+              8.1,
+              8.1,
+              8.1
+            ],
+            "unit": "%",
+            "target": 7,
+            "dir": -1,
+            "note": "5 Nov · không có máy đo tại nhà"
+          }
+        ],
+        "flags": [
+          {
+            "tone": "bad",
+            "title": "Bỏ lỡ 3 liều liên tiếp",
+            "detail": "Làm tài xế đến 22:00"
+          },
+          {
+            "tone": "warn",
+            "title": "Phòng khám đầu tiên quá xa",
+            "detail": "Đã giới thiệu lại đến Baniyas, Thứ Năm 20:15"
+          }
+        ],
+        "tasks": [
+          {
+            "title": "Gọi bằng tiếng Urdu sau 21:00",
+            "detail": "Tối nay · Noa gọi, nếu không nghe máy thì điều dưỡng gọi",
+            "done": false
+          },
+          {
+            "title": "Xác nhận lịch hẹn tại Baniyas",
+            "detail": "Thứ Năm 20:15",
+            "done": false
+          }
+        ],
+        "timeline": [
+          {
+            "when": "2 ngày trước",
+            "text": "Bỏ lỡ liều thứ ba"
+          },
+          {
+            "when": "10 Nov",
+            "text": "Từ chối giấy giới thiệu đầu tiên: quá xa"
+          }
+        ],
+        "episodes": [
+          {
+            "when": "2025",
+            "where": "Mussafah Family Health Centre",
+            "kind": "Ngoại trú",
+            "title": "Khám sức khỏe tại nơi làm việc",
+            "access": "hie",
+            "note": "BMI 29 · không xét nghiệm máu"
+          }
+        ],
+        "family": [
+          {
+            "who": "Anh/em trai",
+            "conditions": "Đái tháo đường típ 2",
+            "consent": "",
+            "state": "ask"
+          }
+        ],
+        "noaUse": [
+          "Chưa có tiền sử gia đình được chia sẻ. Noa có thể hỏi ông bằng tiếng Urdu xem gia đình có ai bị đái tháo đường không."
+        ],
+        "screening": [
+          {
+            "when": "Tuần 0",
+            "what": "HbA1c tại buổi sàng lọc nơi làm việc",
+            "result": "8.1%",
+            "happened": "Được thông báo bằng tiếng Urdu"
+          }
+        ],
+        "results": [
+          {
+            "test": "HbA1c",
+            "result": "8.1%",
+            "when": "tuần 0",
+            "tone": "bad"
+          },
+          {
+            "test": "BMI",
+            "result": "29",
+            "when": "tuần 0",
+            "tone": "warn"
+          }
+        ],
+        "treatment": [
+          {
+            "when": "Tuần 1",
+            "text": "Giới thiệu đến phòng khám đái tháo đường"
+          },
+          {
+            "when": "Tuần 2",
+            "text": "Từ chối: phòng khám cách 40 phút, ông lái taxi đến 22:00"
+          },
+          {
+            "when": "Hôm nay",
+            "text": "Giới thiệu lại đến phòng khám buổi tối ở Baniyas"
+          }
+        ]
+      },
+      {
+        "id": "layla",
+        "name": "Lý Linh",
+        "age": 41,
+        "sex": "f",
+        "area": "Al Bateen",
+        "lang": "Tiếng Ả Rập",
+        "callIn": true,
+        "kind": "scr",
+        "why": "Kết quả mới · HbA1c 6.9%",
+        "day": "Đã thông báo hôm nay",
+        "status": {
+          "label": "Mới",
+          "tone": "plain"
+        },
+        "action": false,
+        "last": "hôm nay",
+        "owner": "Noa",
+        "mrn": "0066041",
+        "setting": {
+          "label": "Ngoại trú",
+          "tone": "plain"
+        },
+        "dept": "Y học gia đình",
+        "doc": "BS. Tạ Ngọc",
+        "shares": [
+          "Hỏi thăm"
+        ],
+        "vitals": [],
+        "flags": [
+          {
+            "tone": "plain",
+            "title": "Hôm nay đã giải thích kết quả bằng tiếng Ả Rập",
+            "detail": "Đã nhờ bà giải thích lại: bà đã hiểu"
+          }
+        ],
+        "tasks": [
+          {
+            "title": "Bác sĩ xác nhận",
+            "detail": "Trong vòng 7 ngày · BS. Ngọc",
+            "done": false
+          }
+        ],
+        "timeline": [
+          {
+            "when": "Hôm nay",
+            "text": "Đã giải thích kết quả · câu hỏi về kế hoạch mang thai được ghi lại cho bác sĩ"
+          }
+        ],
+        "episodes": [
+          {
+            "when": "2024",
+            "where": "Al Bateen Family Health Centre",
+            "kind": "Ngoại trú",
+            "title": "Đái tháo đường thai kỳ",
+            "access": "hie",
+            "note": "Được khuyên xét nghiệm HbA1c hằng năm"
+          }
+        ],
+        "family": [
+          {
+            "who": "Mẹ",
+            "conditions": "Đái tháo đường típ 2",
+            "consent": "Do gia đình chia sẻ",
+            "state": "shared"
+          }
+        ],
+        "noaUse": [
+          "Từng bị đái tháo đường trong một lần mang thai trước và mẹ bị đái tháo đường, nên kết quả 6.9% của bà được xem là ưu tiên cao."
+        ],
+        "screening": [
+          {
+            "when": "Hôm nay",
+            "what": "HbA1c tại buổi sàng lọc cộng đồng",
+            "result": "6.9%",
+            "happened": "Noa đã giải thích; câu hỏi của bà về kế hoạch mang thai được ghi lại cho bác sĩ"
+          }
+        ],
+        "results": [
+          {
+            "test": "HbA1c",
+            "result": "6.9%",
+            "when": "hôm nay",
+            "tone": "warn"
+          }
+        ],
+        "treatment": [
+          {
+            "when": "Tiếp theo",
+            "text": "Xét nghiệm lại HbA1c để xác nhận"
+          },
+          {
+            "when": "Tiếp theo",
+            "text": "Bác sĩ gọi về kế hoạch mang thai"
+          }
+        ]
+      }
+    ],
+    "moza": {
+      "oneLine": "Phụ nữ 78 tuổi sống một mình. Ngày thứ 11 sau đột quỵ thiếu máu cục bộ động mạch não giữa trái (M2) đã được tiêu huyết khối, kèm rung nhĩ kịch phát mới phát hiện, hiện đang dùng apixaban. NIHSS 1, mRS 1, đi lại bằng gậy. Huyết áp cao hơn mục tiêu nên hôm nay xem lại liều thuốc. Nguy cơ chính: đột quỵ tái phát, té ngã khi dùng thuốc chống đông, tâm trạng thấp.",
+      "stats": [
+        {
+          "label": "NIHSS",
+          "value": "1",
+          "note": "trước đó là 6"
+        },
+        {
+          "label": "mRS",
+          "value": "1",
+          "note": "không có khuyết tật đáng kể"
+        },
+        {
+          "label": "Huyết áp",
+          "value": "147/88",
+          "note": "mục tiêu dưới 130/80"
+        },
+        {
+          "label": "Nhịp tim",
+          "value": "71, đều",
+          "note": "rung nhĩ, đang dùng apixaban"
+        },
+        {
+          "label": "Apixaban",
+          "value": "22 trên 22",
+          "note": "liều đã uống"
+        },
+        {
+          "label": "Đi bộ",
+          "value": "3,100",
+          "note": "bước mỗi ngày, có dùng gậy"
+        }
+      ],
+      "diagnoses": [
+        {
+          "tone": "act",
+          "title": "Đột quỵ thiếu máu cục bộ, động mạch não giữa trái (M2) · 15 Oct 2026",
+          "detail": "Đã tiêu huyết khối · còn nói khó nhẹ",
+          "entry": "r2"
+        },
+        {
+          "tone": "act",
+          "title": "Rung nhĩ kịch phát · mới phát hiện 15 Oct 2026",
+          "detail": "CHA₂DS₂-VASc 6 · HAS-BLED 2 · đang dùng apixaban",
+          "entry": "r3"
+        },
+        {
+          "tone": "warn",
+          "title": "Huyết áp cao · từ năm 2023",
+          "detail": "Cao hơn mục tiêu",
+          "entry": "h2"
+        },
+        {
+          "tone": "warn",
+          "title": "LDL cholesterol cao",
+          "detail": "2.4 mmol/L · mục tiêu dưới 1.8",
+          "entry": "r5"
+        },
+        {
+          "tone": "act",
+          "title": "Tiền đái tháo đường",
+          "detail": "HbA1c 6.1% · 16 Oct",
+          "entry": "r5"
+        },
+        {
+          "tone": "act",
+          "title": "Bệnh thận mạn, giai đoạn 3a",
+          "detail": "eGFR 58 · ổn định",
+          "entry": "r5"
+        },
+        {
+          "tone": "act",
+          "title": "Giảm thính lực cả hai tai",
+          "detail": "Có máy trợ thính, không phải lúc nào cũng đeo"
+        }
+      ],
+      "past": [
+        {
+          "tone": "past",
+          "title": "Gãy cổ tay trái sau khi ngã · Mar 2025",
+          "entry": "h4"
+        },
+        {
+          "tone": "past",
+          "title": "Mất nước trong đợt nắng nóng · Aug 2024",
+          "entry": "h3"
+        },
+        {
+          "tone": "past",
+          "title": "Phẫu thuật đục thủy tinh thể, mắt phải · 2021",
+          "entry": "h1"
+        }
+      ],
+      "allergy": "Penicillin (phát ban, 1998)",
+      "treatment": [
+        {
+          "tone": "done",
+          "title": "Tenecteplase · 15 Oct 02:52",
+          "detail": "Từ lúc khởi phát đến lúc tiêm 90 phút · từ cửa vào đến lúc tiêm 28 phút",
+          "entry": "t1"
+        },
+        {
+          "tone": "done",
+          "title": "Đã qua sàng lọc nuốt · 15 Oct",
+          "entry": "t2"
+        },
+        {
+          "tone": "med",
+          "title": "Apixaban 5 mg hai lần mỗi ngày",
+          "detail": "Bắt đầu 17 Oct · thay thế aspirin",
+          "entry": "t3"
+        },
+        {
+          "tone": "med",
+          "title": "Perindopril 4 mg, buổi sáng",
+          "detail": "Bắt đầu 17 Oct",
+          "entry": "t3"
+        },
+        {
+          "tone": "med",
+          "title": "Amlodipine 5 mg, buổi tối",
+          "detail": "Từ năm 2023",
+          "entry": "h2"
+        },
+        {
+          "tone": "med",
+          "title": "Atorvastatin 40 mg, buổi tối",
+          "detail": "Tăng từ 20 mg",
+          "entry": "t3"
+        },
+        {
+          "tone": "med",
+          "title": "Vitamin D 1,000 IU, buổi sáng"
+        },
+        {
+          "tone": "stop",
+          "title": "Aspirin 100 mg",
+          "detail": "Đã ngừng 17 Oct",
+          "entry": "t3"
+        },
+        {
+          "tone": "done",
+          "title": "Vật lý trị liệu tại nhà · trị liệu ngôn ngữ buổi 1 trên 6",
+          "entry": "t4"
+        }
+      ],
+      "recovery": [
+        {
+          "tone": "good",
+          "title": "Điểm đột quỵ đang cải thiện",
+          "detail": "NIHSS 6 → 3 → 1",
+          "entry": "t4"
+        },
+        {
+          "tone": "good",
+          "title": "Đi bộ nhiều hơn",
+          "detail": "900 → 3,100 bước mỗi ngày",
+          "entry": "f2"
+        },
+        {
+          "tone": "warn",
+          "title": "Giọng nói gần như trở lại bình thường",
+          "detail": "Kiểm tra 0.91 · mức thường ngày của bà là 0.94",
+          "entry": "f1"
+        },
+        {
+          "tone": "good",
+          "title": "Không có dấu hiệu đột quỵ mới",
+          "detail": "Kiểm tra giọng nói hằng ngày",
+          "entry": "f1"
+        },
+        {
+          "tone": "warn",
+          "title": "Cảm thấy hơi cô đơn",
+          "detail": "Sống một mình · từ các lần hỏi thăm",
+          "entry": "f1"
+        }
+      ],
+      "todo": [
+        {
+          "tone": "bad",
+          "title": "Xem lại liều perindopril",
+          "detail": "Hôm nay · BS. Hồ Quân",
+          "entry": "f3"
+        },
+        {
+          "tone": "warn",
+          "title": "LDL cao hơn mục tiêu",
+          "detail": "Cân nhắc atorvastatin 80 mg · phòng khám đột quỵ 30 Nov",
+          "entry": "r5"
+        },
+        {
+          "tone": "warn",
+          "title": "Đo mật độ xương",
+          "detail": "Được khuyên từ năm 2025, chưa thực hiện",
+          "entry": "h4"
+        },
+        {
+          "tone": "warn",
+          "title": "Sàng lọc tâm trạng (PHQ-2)",
+          "detail": "Chưa thực hiện"
+        },
+        {
+          "tone": "plain",
+          "title": "Hồ sơ năm 2024 từ Capital General",
+          "detail": "Đã yêu cầu",
+          "entry": "h3"
+        }
+      ],
+      "risks": [
+        {
+          "tone": "bad",
+          "risk": "Đột quỵ tái phát",
+          "why": "Cao: rung nhĩ và huyết áp cao hơn mục tiêu",
+          "inPlace": "Uống apixaban đủ mọi liều · xem lại liều thuốc hôm nay",
+          "entry": "r3"
+        },
+        {
+          "tone": "warn",
+          "risk": "Chảy máu khi dùng apixaban",
+          "why": "HAS-BLED 2 · nguy cơ té ngã",
+          "inPlace": "Đã hướng dẫn nhận biết dấu hiệu chảy máu · xét nghiệm thận mỗi 3 tháng",
+          "entry": "t3"
+        },
+        {
+          "tone": "warn",
+          "risk": "Té ngã",
+          "why": "Kém vững hơn · từng gãy xương · đang dùng thuốc chống đông",
+          "inPlace": "Vật lý trị liệu · kiểm tra nguy cơ ngã 31 Oct",
+          "entry": "h4"
+        },
+        {
+          "tone": "warn",
+          "risk": "Tâm trạng thấp sau đột quỵ",
+          "why": "Sống một mình · hơi cô đơn",
+          "inPlace": "Chưa thực hiện sàng lọc tâm trạng",
+          "entry": "f1"
+        },
+        {
+          "tone": "warn",
+          "risk": "Nắng nóng và mất nước",
+          "why": "Máy lạnh hỏng · từng nhập viện năm 2024",
+          "inPlace": "Đã đặt phòng mát cho Thứ Năm",
+          "entry": "h3"
+        },
+        {
+          "tone": "good",
+          "risk": "Khó nuốt",
+          "why": "Thấp: đã qua sàng lọc nuốt",
+          "inPlace": "Theo dõi tình trạng ho khi ăn",
+          "entry": "t2"
+        },
+        {
+          "tone": "plain",
+          "risk": "Thay đổi về trí nhớ",
+          "why": "Mẹ bà từng bị sa sút trí tuệ",
+          "inPlace": "Kiểm tra trí nhớ sau 3 tháng"
+        }
+      ],
+      "journey": [
+        {
+          "title": "Dấu hiệu cảnh báo tại nhà",
+          "when": "1 Sep – 14 Oct",
+          "lines": [
+            "Huyết áp buổi sáng tăng từ 128 lên 146 trong 6 tuần",
+            "2 cảnh báo nhịp tim không đều trên đồng hồ của bà",
+            "Bỏ lỡ 3 liều buổi tối trong 2 tuần",
+            "Báo cáo huyết áp đã gửi cho bác sĩ gia đình ngày 12 Oct"
+          ],
+          "entry": "s1"
+        },
+        {
+          "title": "Dấu hiệu đột quỵ vào ban đêm",
+          "when": "15 Oct · khoảng 01:30",
+          "lines": [
+            "Nhịp tim trên 120 trong 10 phút khi không vận động",
+            "Nói ngọng khi Noa kiểm tra giọng nói (điểm 0.41)",
+            "Tỉnh táo, lú lẫn, ở một mình",
+            "Noa đã gọi 998 và Khang lúc 01:34, rồi gọi Hùng ngay sau đó"
+          ],
+          "entry": "y1"
+        },
+        {
+          "title": "Kết quả các xét nghiệm",
+          "when": "15–16 Oct",
+          "lines": [
+            "NIHSS 6 khi đến viện",
+            "CT: không chảy máu · CTA: tắc động mạch M2 trái",
+            "Theo dõi điện tim: rung nhĩ kịch phát (CHA₂DS₂-VASc 6)",
+            "MRI: ổ nhồi máu nhỏ ở thùy trán trái · siêu âm tim LVEF 58%"
+          ],
+          "entry": "r1"
+        },
+        {
+          "title": "Tiêu huyết khối và dự phòng",
+          "when": "15–17 Oct",
+          "lines": [
+            "Tenecteplase lúc 02:52 · từ cửa vào đến lúc tiêm 28 phút",
+            "NIHSS 6 → 3 sau điều trị, 1 khi xuất viện",
+            "Bắt đầu apixaban, ngừng aspirin",
+            "Thêm perindopril · tăng atorvastatin lên 40 mg"
+          ],
+          "entry": "t1"
+        },
+        {
+          "title": "Về nhà với một kế hoạch",
+          "when": "Từ 17 Oct · ngày thứ 11",
+          "lines": [
+            "Kế hoạch trong ứng dụng của bà kèm lời nhắc",
+            "Vật lý trị liệu tại nhà · đã hoàn thành trị liệu ngôn ngữ buổi 1 trên 6",
+            "HA cao hơn mục tiêu 5 ngày → hôm nay xem lại liều thuốc",
+            "Phòng khám đột quỵ Thứ Hai 30 Nov"
+          ],
+          "entry": "f1"
+        }
+      ],
+      "admission": [
+        {
+          "label": "Chẩn đoán",
+          "value": "Đột quỵ thiếu máu cục bộ cấp, vùng cấp máu động mạch não giữa trái (M2)"
+        },
+        {
+          "label": "Điều trị",
+          "value": "Tenecteplase 0.25 mg/kg lúc 02:52 · DTN 28 phút"
+        },
+        {
+          "label": "Phát hiện mới",
+          "value": "Rung nhĩ kịch phát khi theo dõi điện tim · CHA₂DS₂-VASc 6"
+        },
+        {
+          "label": "Chẩn đoán hình ảnh",
+          "value": "CT/CTA: không xuất huyết; MRI ngày 1: ổ nhồi máu nhỏ thùy trán trái"
+        },
+        {
+          "label": "Siêu âm tim",
+          "value": "LVEF 58%, giãn nhẹ nhĩ trái"
+        },
+        {
+          "label": "Chức năng",
+          "value": "Nói khó nhẹ đang cải thiện · tự lập với gậy · mRS 1"
+        },
+        {
+          "label": "Trước khi đến viện",
+          "value": "Hồ sơ được nhận trước khi đến 17 phút (No One Alone)"
+        }
+      ],
+      "screening": [
+        {
+          "when": "3 Sep",
+          "what": "Đo huyết áp tại nhà",
+          "result": "134/84 mmHg",
+          "happened": "Đo lại sau 4 tuần",
+          "entry": "s1"
+        },
+        {
+          "when": "1–14 Oct",
+          "what": "Xu hướng huyết áp buổi sáng",
+          "result": "128 → 146 mmHg",
+          "happened": "Đã gửi báo cáo cho bác sĩ gia đình ngày 12 Oct",
+          "entry": "s2"
+        },
+        {
+          "when": "8–14 Oct",
+          "what": "Nhịp tim, từ đồng hồ của bà",
+          "result": "2 cảnh báo nhịp tim không đều",
+          "happened": "Đã cho Mai xem · chưa đặt lịch đo điện tâm đồ",
+          "entry": "s3"
+        },
+        {
+          "when": "1–14 Oct",
+          "what": "Thuốc, từ hộp thuốc của bà",
+          "result": "Bỏ lỡ 3 liều buổi tối",
+          "happened": "Đã dời lời nhắc sớm hơn",
+          "entry": "s2"
+        },
+        {
+          "when": "Tiền sử gia đình",
+          "what": "Health Lineage",
+          "result": "Đột quỵ sớm và huyết áp cao",
+          "happened": "Đã nâng mức nguy cơ"
+        }
+      ],
+      "loop": [
+        {
+          "tone": "good",
+          "title": "Đã phát hiện tín hiệu",
+          "detail": "8–14 Oct · huyết áp tăng và nhịp tim không đều",
+          "entry": "s3"
+        },
+        {
+          "tone": "good",
+          "title": "Đã báo cho Mai",
+          "detail": "12 Oct · bằng giọng nói, tiếng Ả Rập",
+          "entry": "s4"
+        },
+        {
+          "tone": "good",
+          "title": "Đã gửi cho bác sĩ gia đình",
+          "detail": "12 Oct · báo cáo huyết áp",
+          "entry": "s4"
+        },
+        {
+          "tone": "bad",
+          "title": "Bác sĩ đã xác nhận",
+          "detail": "Đã đặt lịch tái khám ngày 21 Oct · chưa chỉ định điện tâm đồ",
+          "entry": "s4"
+        },
+        {
+          "tone": "bad",
+          "title": "Đã bắt đầu điều trị",
+          "detail": "Đột quỵ xảy ra ngày 15 Oct, trước buổi tái khám",
+          "entry": "y1"
+        }
+      ],
+      "results": [
+        {
+          "test": "Điểm đột quỵ NIHSS",
+          "result": "6 khi đến viện → 3 sau 24 giờ → 1 khi xuất viện",
+          "when": "15–17 Oct",
+          "tone": "good",
+          "entry": "r1"
+        },
+        {
+          "test": "CT sọ não",
+          "result": "Không chảy máu",
+          "when": "15 Oct 02:31",
+          "tone": "good",
+          "entry": "r2"
+        },
+        {
+          "test": "CT mạch máu",
+          "result": "Tắc động mạch M2 trái",
+          "when": "15 Oct 02:31",
+          "tone": "bad",
+          "entry": "r2"
+        },
+        {
+          "test": "Theo dõi tim",
+          "result": "Rung nhĩ kịch phát, 3 đợt",
+          "when": "15–16 Oct",
+          "tone": "bad",
+          "entry": "r3"
+        },
+        {
+          "test": "MRI não",
+          "result": "Ổ nhồi máu nhỏ thùy trán trái",
+          "when": "16 Oct",
+          "tone": "warn",
+          "entry": "r4"
+        },
+        {
+          "test": "Siêu âm tim",
+          "result": "LVEF 58%, giãn nhẹ nhĩ trái",
+          "when": "16 Oct",
+          "tone": "good",
+          "entry": "r4"
+        },
+        {
+          "test": "LDL cholesterol",
+          "result": "2.4 mmol/L · mục tiêu dưới 1.8",
+          "when": "16 Oct",
+          "tone": "warn",
+          "entry": "r5"
+        },
+        {
+          "test": "HbA1c",
+          "result": "6.1%",
+          "when": "16 Oct",
+          "tone": "good",
+          "entry": "r5"
+        },
+        {
+          "test": "eGFR (thận, khi dùng apixaban)",
+          "result": "58 mL/min, ổn định",
+          "when": "23 Oct",
+          "tone": "good",
+          "entry": "f2"
+        }
+      ],
+      "course": [
+        {
+          "when": "15 Oct 02:24",
+          "text": "Đến viện · đã có hồ sơ báo trước; đội đột quỵ chờ sẵn ở cửa",
+          "entry": "r1"
+        },
+        {
+          "when": "02:31",
+          "text": "CT/CTA: không xuất huyết, tắc M2 bên trái",
+          "entry": "r2"
+        },
+        {
+          "when": "02:52",
+          "text": "Đã tiêm tenecteplase (DTN 28 phút)",
+          "entry": "t1"
+        },
+        {
+          "when": "03:40",
+          "text": "NIHSS 6 → 3",
+          "entry": "t1"
+        },
+        {
+          "when": "16 Oct",
+          "text": "Theo dõi điện tim: 3 cơn rung nhĩ kịch phát; MRI có ổ nhồi máu nhỏ ở thùy trán trái",
+          "entry": "r3"
+        },
+        {
+          "when": "16 Oct",
+          "text": "Ngôn ngữ trị liệu: nói khó nhẹ, tập luyện tại nhà",
+          "entry": "t2"
+        },
+        {
+          "when": "17 Oct",
+          "text": "Vật lý trị liệu: tự đi được với gậy, lên cầu thang có tay vịn · đã hẹn kiểm tra nhà bởi OT",
+          "entry": "t4"
+        },
+        {
+          "when": "17 Oct",
+          "text": "Đủ điều kiện xuất viện · ngừng aspirin, bắt đầu apixaban",
+          "entry": "t3"
+        }
+      ],
+      "entries": [
+        {
+          "id": "h1",
+          "when": "2021",
+          "stage": "his",
+          "kind": "Thủ thuật",
+          "title": "Phẫu thuật đục thủy tinh thể, mắt phải",
+          "where": "Corniche Eye Clinic",
+          "who": "",
+          "findings": [
+            [
+              "Truy cập",
+              "Chưa kết nối với Malaffi · có hồ sơ khi yêu cầu"
+            ]
+          ],
+          "summary": "Ca mổ thay thủy tinh thể bị đục ở mắt phải.",
+          "source": "Health Lineage và bệnh nhân tự báo",
+          "related": []
+        },
+        {
+          "id": "h2",
+          "when": "2023",
+          "stage": "his",
+          "kind": "Chẩn đoán",
+          "title": "Chẩn đoán huyết áp cao",
+          "where": "Al Bateen Family Health Centre",
+          "who": "BS. Bùi Phương",
+          "findings": [
+            [
+              "Huyết áp",
+              "Trung bình 152/94 qua 2 lần khám"
+            ],
+            [
+              "Bắt đầu",
+              "Amlodipine 5 mg"
+            ],
+            [
+              "Mục tiêu",
+              "Dưới 140/90"
+            ]
+          ],
+          "summary": "Phát hiện huyết áp cao và bắt đầu dùng một viên thuốc mỗi ngày.",
+          "source": "Hồ sơ chia sẻ Malaffi",
+          "related": [
+            "s2",
+            "f3"
+          ]
+        },
+        {
+          "id": "h3",
+          "when": "Aug 2024",
+          "stage": "his",
+          "kind": "Nhập viện",
+          "title": "Mất nước trong đợt nắng nóng · 2 ngày",
+          "where": "Capital General Hospital",
+          "who": "",
+          "findings": [
+            [
+              "Điều trị",
+              "Truyền dịch"
+            ],
+            [
+              "Thuốc",
+              "Tạm ngừng amlodipine 3 ngày"
+            ],
+            [
+              "Chia sẻ",
+              "Chỉ có thư xuất viện · đã yêu cầu hồ sơ đầy đủ"
+            ]
+          ],
+          "summary": "Nằm viện hai đêm vì uống không đủ nước trong đợt nắng nóng.",
+          "source": "Hồ sơ chia sẻ Malaffi",
+          "related": []
+        },
+        {
+          "id": "h4",
+          "when": "14 Mar 2025",
+          "stage": "his",
+          "kind": "Cấp cứu",
+          "title": "Ngã tại nhà · gãy cổ tay trái",
+          "where": "Capital General Hospital",
+          "who": "",
+          "findings": [
+            [
+              "X-quang",
+              "Gãy đầu dưới xương quay"
+            ],
+            [
+              "Điều trị",
+              "Bó bột 6 tuần"
+            ],
+            [
+              "Lời khuyên",
+              "Đo mật độ xương · chưa thực hiện"
+            ]
+          ],
+          "summary": "Ngã tại nhà làm gãy cổ tay trái. Đã được khuyên chụp đo mật độ xương nhưng chưa đặt lịch.",
+          "source": "Hồ sơ chia sẻ Malaffi",
+          "related": []
+        },
+        {
+          "id": "s1",
+          "when": "3 Sep 2026",
+          "stage": "bef",
+          "kind": "Sàng lọc",
+          "title": "Đo huyết áp tại nhà",
+          "where": "Tại nhà",
+          "who": "Máy đo huyết áp qua Noa",
+          "findings": [
+            [
+              "Chỉ số",
+              "134/84 mmHg"
+            ],
+            [
+              "Hành động",
+              "Đo lại sau 4 tuần"
+            ]
+          ],
+          "summary": "Lần đo huyết áp định kỳ tại nhà hơi cao.",
+          "source": "Máy đo huyết áp",
+          "related": [
+            "h2",
+            "s2"
+          ]
+        },
+        {
+          "id": "s2",
+          "when": "1–14 Oct 2026",
+          "stage": "bef",
+          "kind": "Xu hướng",
+          "title": "Huyết áp buổi sáng tăng dần",
+          "where": "Tại nhà",
+          "who": "Máy đo huyết áp và hộp thuốc qua Noa",
+          "findings": [
+            [
+              "Xu hướng",
+              "128 → 146 mmHg trong 6 tuần"
+            ],
+            [
+              "Liều bị bỏ lỡ",
+              "3 liều buổi tối trong 2 tuần"
+            ]
+          ],
+          "summary": "Huyết áp buổi sáng nhích dần lên suốt sáu tuần, và một số viên thuốc buổi tối bị bỏ lỡ.",
+          "source": "Máy đo huyết áp và hộp thuốc",
+          "related": [
+            "s4"
+          ]
+        },
+        {
+          "id": "s3",
+          "when": "8 và 13 Oct 2026",
+          "stage": "bef",
+          "kind": "Cảnh báo",
+          "title": "Cảnh báo nhịp tim không đều trên đồng hồ của bà",
+          "where": "Tại nhà",
+          "who": "Đồng hồ",
+          "findings": [
+            [
+              "8 Oct 23:40",
+              "Nhịp không đều, 6 phút"
+            ],
+            [
+              "13 Oct 02:10",
+              "Nhịp không đều, 11 phút"
+            ],
+            [
+              "Hành động",
+              "Hiện trong ứng dụng · chưa đặt lịch đo điện tâm đồ"
+            ]
+          ],
+          "summary": "Đồng hồ hai lần phát hiện nhịp tim không đều, nhưng không có lịch khám tim nào được đặt. Quy tắc 3 ngày mới sẽ lấp lỗ hổng này.",
+          "source": "Đồng hồ",
+          "related": [
+            "r3"
+          ]
+        },
+        {
+          "id": "s4",
+          "when": "12 Oct 2026",
+          "stage": "bef",
+          "kind": "Thư",
+          "title": "Báo cáo huyết áp gửi bác sĩ gia đình của bà",
+          "where": "Al Bateen Family Health Centre",
+          "who": "Noa gửi BS. Bùi Phương",
+          "findings": [
+            [
+              "Đã gửi",
+              "Trung bình buổi sáng 146 mmHg"
+            ],
+            [
+              "Phản hồi",
+              "Đã hẹn tái khám ngày 21 Oct"
+            ]
+          ],
+          "summary": "Noa đã gửi các chỉ số cho bác sĩ gia đình, và bác sĩ đã hẹn tái khám ngày 21 tháng 10.",
+          "source": "Nhật ký ca của Noa",
+          "related": [
+            "s2"
+          ]
+        },
+        {
+          "id": "y1",
+          "when": "15 Oct 2026 · 01:22",
+          "stage": "sym",
+          "kind": "Cảnh báo",
+          "title": "Nhịp tim trên 120 khi không vận động",
+          "where": "Tại nhà",
+          "who": "Đồng hồ và cảm biến trong nhà qua Noa",
+          "findings": [
+            [
+              "Nhịp tim",
+              "120–144 trong 10 phút"
+            ],
+            [
+              "Vận động",
+              "Không"
+            ],
+            [
+              "Lần cuối còn bình thường",
+              "01:22"
+            ]
+          ],
+          "summary": "Giữa đêm tim đập nhanh khi bà nằm yên, nên Noa bắt đầu kiểm tra.",
+          "source": "Đồng hồ và cảm biến trong nhà",
+          "related": [
+            "y2"
+          ]
+        },
+        {
+          "id": "y2",
+          "when": "15 Oct 2026 · 01:34",
+          "stage": "sym",
+          "kind": "Kiểm tra",
+          "title": "Kiểm tra giọng nói không đạt",
+          "where": "Tại nhà",
+          "who": "Noa",
+          "findings": [
+            [
+              "Điểm giọng nói",
+              "0.41 (thường là 0.94)"
+            ],
+            [
+              "Câu trả lời",
+              "Nói ngọng và chậm"
+            ],
+            [
+              "Hành động",
+              "Nghi đột quỵ · đã gọi 998, đã báo gia đình"
+            ]
+          ],
+          "summary": "Noa hỏi một câu đơn giản. Câu trả lời bị ngọng, một dấu hiệu của đột quỵ.",
+          "source": "Kiểm tra giọng nói của Noa",
+          "related": [
+            "y3"
+          ]
+        },
+        {
+          "id": "y3",
+          "when": "15 Oct 2026 · 01:34",
+          "stage": "sym",
+          "kind": "Cuộc gọi",
+          "title": "Đã gọi 998 · hồ sơ gửi trước",
+          "where": "Từ nhà đến Corniche Stroke Centre",
+          "who": "Noa",
+          "findings": [
+            [
+              "Xe cấp cứu",
+              "Gọi lúc 01:34"
+            ],
+            [
+              "Khang",
+              "Không trả lời"
+            ],
+            [
+              "Hùng",
+              "Đang trên đường, cách 450 m"
+            ],
+            [
+              "Hồ sơ gửi bệnh viện",
+              "Gửi lúc 02:07, trước khi đến 17 phút"
+            ]
+          ],
+          "summary": "Noa gọi xe cấp cứu ngay và gửi thông tin của bà đến bệnh viện. Khang không trả lời, còn Hùng đã đến.",
+          "source": "Nhật ký ca của Noa",
+          "related": [
+            "r1"
+          ]
+        },
+        {
+          "id": "r1",
+          "when": "15 Oct 2026 · 02:24",
+          "stage": "res",
+          "kind": "Ghi chú cấp cứu",
+          "title": "Đến viện · NIHSS 6",
+          "where": "Corniche Stroke Centre, cấp cứu",
+          "who": "BS. Hồ Quân",
+          "findings": [
+            [
+              "NIHSS",
+              "6: yếu tay phải, nói ngọng, méo mặt bên phải"
+            ],
+            [
+              "Huyết áp",
+              "168/96"
+            ],
+            [
+              "Đường huyết",
+              "6.8 mmol/L"
+            ],
+            [
+              "Thuốc chống đông",
+              "Không"
+            ]
+          ],
+          "summary": "Tại bệnh viện, đội đột quỵ đánh giá đột quỵ ở mức trung bình.",
+          "source": "Hồ sơ Corniche Stroke Centre",
+          "related": [
+            "r2",
+            "t1"
+          ]
+        },
+        {
+          "id": "r2",
+          "when": "15 Oct 2026 · 02:31",
+          "stage": "res",
+          "kind": "Chẩn đoán hình ảnh",
+          "title": "CT sọ não và CT mạch máu",
+          "where": "Corniche Stroke Centre, chẩn đoán hình ảnh",
+          "who": "Có kết quả lúc 02:38",
+          "findings": [
+            [
+              "CT sọ não",
+              "Không xuất huyết"
+            ],
+            [
+              "CT mạch máu",
+              "Tắc M2 bên trái"
+            ]
+          ],
+          "summary": "Phim chụp không thấy xuất huyết và có một động mạch bị tắc ở bên trái não, nên có thể dùng thuốc tiêu huyết khối an toàn.",
+          "source": "Hồ sơ Corniche Stroke Centre",
+          "related": [
+            "t1"
+          ]
+        },
+        {
+          "id": "t1",
+          "when": "15 Oct 2026 · 02:52",
+          "stage": "tx",
+          "kind": "Thuốc",
+          "title": "Tenecteplase 0.25 mg/kg",
+          "where": "Corniche Stroke Centre, khoa đột quỵ",
+          "who": "BS. Đặng Thùy",
+          "findings": [
+            [
+              "Từ cửa đến kim tiêm",
+              "28 phút"
+            ],
+            [
+              "Từ khởi phát đến kim tiêm",
+              "90 phút"
+            ],
+            [
+              "Sau đó",
+              "NIHSS 3 lúc 03:40"
+            ]
+          ],
+          "summary": "Thuốc tiêu huyết khối được tiêm 28 phút sau khi đến viện, và điểm đột quỵ đã cải thiện trong vòng một giờ.",
+          "source": "Hồ sơ Corniche Stroke Centre",
+          "related": [
+            "r1",
+            "r2"
+          ]
+        },
+        {
+          "id": "t2",
+          "when": "15 Oct 2026 · 09:10",
+          "stage": "tx",
+          "kind": "Đánh giá",
+          "title": "Sàng lọc nuốt đạt",
+          "where": "Corniche Stroke Centre, khoa đột quỵ",
+          "who": "Ngôn ngữ trị liệu",
+          "findings": [
+            [
+              "Kết quả",
+              "An toàn để ăn uống bình thường"
+            ],
+            [
+              "Giọng nói",
+              "Nói khó nhẹ"
+            ]
+          ],
+          "summary": "Khả năng nuốt đã được kiểm tra và an toàn. Giọng nói hơi ngọng.",
+          "source": "Hồ sơ Corniche Stroke Centre",
+          "related": []
+        },
+        {
+          "id": "r3",
+          "when": "15–16 Oct 2026",
+          "stage": "res",
+          "kind": "Theo dõi",
+          "title": "Rung nhĩ kịch phát",
+          "where": "Corniche Stroke Centre, khoa đột quỵ",
+          "who": "Theo dõi nhịp tim",
+          "findings": [
+            [
+              "Số cơn",
+              "3, dài nhất 4 giờ"
+            ],
+            [
+              "CHA₂DS₂-VASc",
+              "6"
+            ],
+            [
+              "HAS-BLED",
+              "2"
+            ]
+          ],
+          "summary": "Theo dõi nhịp tim phát hiện nhịp đập không đều (rung nhĩ), nguyên nhân có thể gây ra cục máu đông.",
+          "source": "Hồ sơ Corniche Stroke Centre",
+          "related": [
+            "s3",
+            "t3"
+          ]
+        },
+        {
+          "id": "r4",
+          "when": "16 Oct 2026",
+          "stage": "res",
+          "kind": "Chẩn đoán hình ảnh",
+          "title": "MRI não và siêu âm tim",
+          "where": "Corniche Stroke Centre, chẩn đoán hình ảnh",
+          "who": "",
+          "findings": [
+            [
+              "MRI",
+              "Ổ nhồi máu nhỏ ở thùy trán trái"
+            ],
+            [
+              "Siêu âm tim",
+              "LVEF 58%, giãn nhĩ trái nhẹ"
+            ]
+          ],
+          "summary": "MRI cho thấy một vùng đột quỵ nhỏ. Tim bơm máu bình thường.",
+          "source": "Hồ sơ Corniche Stroke Centre",
+          "related": []
+        },
+        {
+          "id": "r5",
+          "when": "16 Oct 2026",
+          "stage": "res",
+          "kind": "Xét nghiệm",
+          "title": "Xét nghiệm máu",
+          "where": "Phòng xét nghiệm Abu Dhabi",
+          "who": "",
+          "findings": [
+            [
+              "Cholesterol LDL",
+              "2.4 mmol/L · mục tiêu dưới 1.8"
+            ],
+            [
+              "HbA1c",
+              "6.1%"
+            ],
+            [
+              "eGFR",
+              "58 mL/min"
+            ]
+          ],
+          "summary": "Cholesterol cao hơn mục tiêu mới, đường huyết hơi cao và thận hoạt động thấp hơn bình thường một chút.",
+          "source": "Kết quả xét nghiệm Abu Dhabi",
+          "related": [
+            "t3"
+          ]
+        },
+        {
+          "id": "t3",
+          "when": "17 Oct 2026 · 10:45",
+          "stage": "tx",
+          "kind": "Thuốc",
+          "title": "Thuốc khi xuất viện",
+          "where": "Corniche Stroke Centre",
+          "who": "BS. Đặng Thùy",
+          "findings": [
+            [
+              "Bắt đầu",
+              "Apixaban 5 mg ngày hai lần · perindopril 4 mg"
+            ],
+            [
+              "Thay đổi",
+              "Atorvastatin 20 → 40 mg"
+            ],
+            [
+              "Ngừng",
+              "Aspirin 100 mg"
+            ]
+          ],
+          "summary": "Thuốc chống đông thay cho aspirin, thêm một viên thuốc huyết áp và tăng liều thuốc hạ cholesterol.",
+          "source": "Kế hoạch xuất viện",
+          "related": [
+            "r3",
+            "r5",
+            "f3"
+          ]
+        },
+        {
+          "id": "t4",
+          "when": "17 Oct 2026 · 11:20",
+          "stage": "tx",
+          "kind": "Thư",
+          "title": "Tóm tắt xuất viện",
+          "where": "Corniche Stroke Centre",
+          "who": "BS. Đặng Thùy",
+          "findings": [
+            [
+              "Khi xuất viện",
+              "NIHSS 1 · mRS 1 · đi lại bằng gậy"
+            ],
+            [
+              "Kế hoạch",
+              "Vật lý trị liệu · ngôn ngữ trị liệu ×6 · phòng khám đột quỵ 30 Nov"
+            ],
+            [
+              "Gửi tới",
+              "Ứng dụng của bà · bác sĩ gia đình · Malaffi"
+            ]
+          ],
+          "summary": "Về nhà vào ngày thứ 3, với kế hoạch trong ứng dụng.",
+          "source": "Tóm tắt xuất viện Corniche Stroke Centre",
+          "related": [
+            "f1"
+          ]
+        },
+        {
+          "id": "f1",
+          "when": "18–20 Oct 2026",
+          "stage": "rec",
+          "kind": "Cuộc gọi",
+          "title": "Gọi theo dõi, ngày 1 và ngày 3",
+          "where": "Tại nhà",
+          "who": "Noa",
+          "findings": [
+            [
+              "Ngày 1",
+              "Không đau · hết lú lẫn"
+            ],
+            [
+              "Ngày 3",
+              "Thuốc khớp với đơn · đã bỏ aspirin khỏi hộp thuốc"
+            ]
+          ],
+          "summary": "Noa hỏi thăm bằng giọng nói và đảm bảo các thuốc mới đúng.",
+          "source": "Cuộc gọi thoại của Noa",
+          "related": []
+        },
+        {
+          "id": "f2",
+          "when": "23 Oct 2026",
+          "stage": "rec",
+          "kind": "Khám",
+          "title": "Bác sĩ gia đình tái khám",
+          "where": "Al Bateen Family Health Centre",
+          "who": "BS. Bùi Phương",
+          "findings": [
+            [
+              "Huyết áp",
+              "144/86"
+            ],
+            [
+              "Thận",
+              "eGFR 58, ổn định khi dùng apixaban"
+            ]
+          ],
+          "summary": "Bác sĩ gia đình đã kiểm tra huyết áp và thận một tuần sau khi về nhà.",
+          "source": "Hồ sơ chia sẻ Malaffi",
+          "related": [
+            "f3"
+          ]
+        },
+        {
+          "id": "f3",
+          "when": "23–28 Oct 2026",
+          "stage": "rec",
+          "kind": "Cảnh báo",
+          "title": "Huyết áp trên mục tiêu suốt 5 ngày",
+          "where": "Tại nhà",
+          "who": "Máy đo huyết áp qua Noa",
+          "findings": [
+            [
+              "Trung bình buổi sáng",
+              "146 mmHg · mục tiêu dưới 130"
+            ],
+            [
+              "Liều thuốc",
+              "Đã uống đủ"
+            ],
+            [
+              "Hành động",
+              "Xem lại perindopril hôm nay · BS. Hồ Quân"
+            ]
+          ],
+          "summary": "Huyết áp vẫn trên mục tiêu dù đã uống đủ thuốc, nên hôm nay liều thuốc sẽ được xem xét lại.",
+          "source": "Máy đo huyết áp",
+          "related": [
+            "t3"
+          ]
+        }
+      ]
+    },
+    "review": {
+      "items": [
+        {
+          "id": "r1",
+          "name": "Nguyễn Khang",
+          "age": 46,
+          "result": "HbA1c 7.4% · làm lại 7.3%",
+          "tag": "Đã hiểu",
+          "tone": "good",
+          "color": "#e07a3f"
+        },
+        {
+          "id": "r2",
+          "name": "Lý Linh",
+          "age": 41,
+          "result": "HbA1c 6.9%",
+          "tag": "Báo hôm nay",
+          "tone": "plain",
+          "color": "#7f9a99"
+        },
+        {
+          "id": "r3",
+          "name": "Vũ Hải",
+          "age": 57,
+          "result": "HA 166/104",
+          "tag": "Người phụ trách mới",
+          "tone": "warn",
+          "color": "#7f9a99"
+        }
+      ],
+      "rows": [
+        {
+          "label": "Kết quả",
+          "value": "HbA1c 7.4% (5 Nov) · làm lại 7.3% (9 Nov)"
+        },
+        {
+          "label": "Đã báo",
+          "value": "5 Nov · tiếng Ả Rập · gọi thoại"
+        },
+        {
+          "label": "Đã hiểu",
+          "value": "Bước tiếp theo ✓ · mức khẩn ✓ · lý do ✓"
+        },
+        {
+          "label": "Theo lời ông",
+          "value": "\"Đường huyết của tôi hơi cao. Tôi cần làm lại xét nghiệm và gặp bác sĩ.\""
+        },
+        {
+          "label": "Câu hỏi",
+          "value": "Ông có thể nhịn ăn trong tháng Ramadan không?"
+        },
+        {
+          "label": "Hồ sơ",
+          "value": "BMI 31 · HA 138/86 · không dùng thuốc · làm việc theo ca luân phiên"
+        },
+        {
+          "label": "Gia đình",
+          "value": "Bố ông bị đái tháo đường típ 2 (Health Lineage)"
+        }
+      ],
+      "suggests": [
+        {
+          "text": "Xác nhận đái tháo đường típ 2",
+          "note": "lộ trình"
+        },
+        {
+          "text": "Chức năng thận, mỡ máu, albumin niệu",
+          "note": "xét nghiệm nền"
+        },
+        {
+          "text": "Chuyển tuyến: giáo dục về đái tháo đường, khám mắt, chuyên gia dinh dưỡng",
+          "note": "A2A"
+        },
+        {
+          "text": "Bắt đầu metformin 500 mg cùng bữa tối",
+          "note": "bác sĩ quyết định"
+        }
+      ],
+      "why": [
+        "Ông đã hiểu kết quả trước buổi khám.",
+        "Câu hỏi và hồ sơ của ông nằm trên một trang.",
+        "Xét nghiệm và giấy chuyển tuyến được điền sẵn theo lộ trình.",
+        "Một cú nhấp gửi giấy chuyển tuyến và báo cho ông bằng tiếng Ả Rập.",
+        "Không có gì được gửi đi cho đến khi bác sĩ quyết định."
+      ],
+      "patient": "khalid"
+    }
+  }
+}

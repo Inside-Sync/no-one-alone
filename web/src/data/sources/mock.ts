@@ -23,6 +23,36 @@ function data<T>(file: string, key: string): T {
 
 const clone = <T>(v: T): T => structuredClone(v)
 
+type Named = { id: string; name: string }
+/**
+ * The name the mock gives each person in `lng`, by id: circle members (short name, as on the share list and the
+ * orbit), `self` (the person's full name) and `selfShort` (her name on the orbit).
+ */
+function namesIn(lng: string): Record<string, string> {
+  const at = (file: string, key: string) => files[`../../locales/${lng}/data/${file}.json`]?.[key]
+  const out: Record<string, string> = {}
+  for (const n of (at('circle', 'careCircle') as Named[] | undefined) ?? []) out[n.id] = n.name.split(' · ')[0]
+  for (const key of ['circleOrbit', 'sharePeople'] as const) for (const n of (at('circle', key) as Named[] | undefined) ?? []) out[n.id] = n.name
+  const self = (at('margaret', 'margaret') as { name?: string } | undefined)?.name
+  if (self) out.self = self
+  const short = (at('circle', 'orbitScene') as { centre?: { name?: string } } | undefined)?.centre?.name
+  if (short) out.selfShort = short
+  return out
+}
+
+/**
+ * A name from Firestore in the language in use. The seed writes the English names; while a member (or the person,
+ * id `self` / `selfShort`) still has the English mock's name, the mock's name in the current language is shown
+ * instead (Khalid → Khang in Vietnamese). A name changed in Firestore is shown as it is.
+ */
+export function localName(id: string, seedName: string): string {
+  const lng = currentLanguage()
+  if (lng === 'en') return seedName
+  const en = namesIn('en')[id]
+  const local = namesIn(lng)[id]
+  return en !== undefined && local && seedName === en ? local : seedName
+}
+
 let share: ShareMatrix = clone(defaultShare)
 let audit: AuditEntry[] = []
 

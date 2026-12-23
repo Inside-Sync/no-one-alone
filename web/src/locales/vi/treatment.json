@@ -1,0 +1,90 @@
+{
+  "plan": {
+    "title_self": "Kế hoạch hồi phục của bạn",
+    "title_family": "Kế hoạch hồi phục của Mai",
+    "dayOf": "Ngày {{day}} trong 30 ngày",
+    "doneToday": "Đã xong {{done}} trên {{total}} việc hôm nay",
+    "stop": "Dừng: {{name}}",
+    "play": "Phát"
+  },
+  "next": {
+    "title": "Nhắc nhở tiếp theo",
+    "showNow": "Hiện nhắc nhở ngay",
+    "toast": "Nhắc nhở: {{text}}",
+    "allDone": "Đã xong hết hôm nay",
+    "tomorrow": "Tiếp theo, ngày mai: {{time}} {{text}}"
+  },
+  "tasks": {
+    "title": "Thuốc và việc cần làm hôm nay",
+    "meta": "Chạm khi đã xong",
+    "taken": "Đã uống",
+    "done": "Xong",
+    "logged": "Tuyệt vời! Đã ghi lại."
+  },
+  "meds": {
+    "title_self": "Thuốc của bạn, được giải thích",
+    "title_family": "Thuốc của bà, được giải thích",
+    "change": {
+      "New": "Mới",
+      "Increased": "Tăng liều",
+      "Continue": "Tiếp tục",
+      "Stop": "Ngừng"
+    },
+    "slots": {
+      "morning": "sáng",
+      "midday": "trưa",
+      "evening": "tối",
+      "night": "đêm"
+    }
+  },
+  "appts": {
+    "title": "Lịch hẹn",
+    "add": "Thêm",
+    "added": "Đã thêm",
+    "toast": "Đã thêm vào lịch",
+    "coming": "Sắp tới"
+  },
+  "warning": {
+    "title": "Gọi 998 ngay nếu…",
+    "face": "Mặt",
+    "faceText": "bị xệ một bên",
+    "arm": "Tay",
+    "armText": "hoặc chân yếu hoặc tê",
+    "speech": "Lời nói",
+    "speechText": "ngọng hoặc lú lẫn",
+    "time": "Thời gian",
+    "timeText": "rất quan trọng. Đừng chờ đợi.",
+    "call": "Gọi 998",
+    "calling": "Đang gọi 998 · yêu cầu xe cứu thương"
+  },
+  "calls": {
+    "title": "Cuộc gọi hỏi thăm của người hỗ trợ",
+    "meta_self": "Một cuộc trò chuyện ngắn để xem bạn thế nào",
+    "meta_family": "Những cuộc trò chuyện ngắn với Mai",
+    "day": "Ngày {{day}}",
+    "done": "Xong ✓",
+    "planned": "Đã lên kế hoạch",
+    "today": "Hôm nay",
+    "jump": "Chuyển sang ngày tiếp theo",
+    "topics": {
+      "1": "Bạn cảm thấy thế nào, có đau đầu không?",
+      "3": "Thuốc mới uống có ổn không?",
+      "7": "Sẵn sàng cho buổi khám bác sĩ gia đình",
+      "14": "Tiến triển đi lại và nói",
+      "30": "Cuộc sống đã trở lại bình thường chưa?"
+    }
+  },
+  "notes": "Ghi chú của bác sĩ",
+  "why": {
+    "apixaban": "Ngăn cục máu đông hình thành do nhịp tim không đều. Thay thế aspirin.",
+    "perindopril": "Hạ huyết áp và bảo vệ não.",
+    "atorvastatin": "Hạ cholesterol. Liều được tăng từ 20 mg.",
+    "amlodipine": "Thuốc huyết áp, như trước.",
+    "vitaminD": "Cho xương, như trước.",
+    "aspirin": "Ngừng uống thuốc này. Apixaban đã đảm nhận vai trò đó.",
+    "walk": "Đi bộ nhẹ nhàng giúp não hồi phục và giữ huyết áp thấp.",
+    "bloodPressure": "Ngồi nghỉ 5 phút trước. Mục tiêu dưới 130/80.",
+    "speech": "Luyện các âm theo hướng dẫn của chuyên viên ngôn ngữ trị liệu.",
+    "water": "Mục tiêu hôm nay là 1,5 L."
+  }
+}

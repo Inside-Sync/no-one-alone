@@ -1,0 +1,375 @@
+{
+  "list": {
+    "title": "Hồ sơ bệnh nhân",
+    "count": "{{n}} trên {{total}}",
+    "search": "Tìm theo tên, bệnh lý hoặc khu vực",
+    "searchAria": "Tìm bệnh nhân",
+    "filtersAria": "Lọc bệnh nhân",
+    "filters": {
+      "all": "Tất cả",
+      "act": "Cần xử lý",
+      "dis": "Đã xuất viện",
+      "scr": "Ngoại trú"
+    },
+    "empty": "Không có bệnh nhân phù hợp.",
+    "nameAge": "{{name}}, {{age}}",
+    "meta": "{{day}} · dữ liệu {{last}}",
+    "openAria": "Mở hồ sơ của {{name}}"
+  },
+  "reviewed": "Đã xem xét",
+  "nav": {
+    "back": "Tất cả hồ sơ bệnh nhân",
+    "record_f": "Hồ sơ của bà",
+    "record_m": "Hồ sơ của ông",
+    "view": "Góc nhìn lâm sàng",
+    "whole": "Toàn bộ ca bệnh, từ đầu đến cuối",
+    "stepsAria": "Các bước của hồ sơ bệnh nhân",
+    "next": "Tiếp: {{step}}",
+    "prev": "Quay lại: {{step}}",
+    "doc": "{{dept}} · {{doc}}",
+    "steps": {
+      "sum": "Tóm tắt",
+      "his": "Tiền sử",
+      "scr": "Sàng lọc",
+      "res": "Kết quả",
+      "tx": "Điều trị",
+      "fu": "Theo dõi"
+    }
+  },
+  "ctx": {
+    "sub": "Hồ sơ bệnh nhân · MRN {{mrn}} · {{sex}} · {{lang}} · {{area}}",
+    "f": "Nữ",
+    "m": "Nam",
+    "setting": "Nơi chăm sóc",
+    "dept": "Khoa",
+    "doc": "Bác sĩ phụ trách"
+  },
+  "stages": {
+    "his": "Tiền sử",
+    "bef": "Trước đó",
+    "sym": "Triệu chứng",
+    "res": "Kết quả",
+    "tx": "Điều trị",
+    "rec": "Hồi phục"
+  },
+  "entry": {
+    "related": "Liên quan",
+    "position": "{{n}} / {{total}}",
+    "last": "Hôm nay",
+    "navAria": "Mục trước và mục sau",
+    "forPatient": "Dành cho bệnh nhân",
+    "caseTitle": "Toàn bộ ca bệnh, từ đầu đến cuối",
+    "close": "Đóng",
+    "open": "Mở mục đầy đủ",
+    "openAria": "Mở mục hồ sơ: {{title}}"
+  },
+  "src": {
+    "glance": {
+      "label": "Hồ sơ Corniche Stroke Centre, hồ sơ dùng chung Malaffi và ứng dụng của bà",
+      "time": "Hôm nay 15:10"
+    },
+    "journey": {
+      "label": "Hồ sơ Corniche Stroke Centre",
+      "time": "17 Oct"
+    },
+    "summary": {
+      "label": "Hồ sơ bệnh viện",
+      "time": "Hôm nay 15:10"
+    },
+    "shared": {
+      "label": "Cài đặt ứng dụng của bệnh nhân",
+      "time": "Hôm nay"
+    },
+    "adm": {
+      "label": "Hồ sơ Corniche Stroke Centre",
+      "time": "17 Oct 11:20"
+    },
+    "eps": {
+      "label": "Hồ sơ dùng chung Malaffi và bệnh viện này",
+      "time": "Hôm nay 15:10"
+    },
+    "access": {
+      "label": "Quy tắc truy cập hồ sơ này",
+      "time": "Hôm nay"
+    },
+    "family": {
+      "label": "Health Lineage, với sự đồng ý của từng người thân",
+      "time": "Hôm nay"
+    },
+    "noa": {
+      "label": "Quy tắc sàng lọc của Noa",
+      "time": "Hôm nay"
+    },
+    "scrMoza": {
+      "label": "Đồng hồ, máy đo huyết áp và hộp thuốc, qua Noa",
+      "time": "14 Oct"
+    },
+    "loop": {
+      "label": "Nhật ký ca của Noa",
+      "time": "15 Oct"
+    },
+    "scr": {
+      "label": "Chương trình sàng lọc và phòng xét nghiệm",
+      "time": "Kết quả mới nhất"
+    },
+    "resMoza": {
+      "label": "Hồ sơ bệnh viện và phòng xét nghiệm",
+      "time": "23 Oct"
+    },
+    "res": {
+      "label": "Hồ sơ bệnh viện và phòng xét nghiệm",
+      "time": "Kết quả mới nhất"
+    },
+    "course": {
+      "label": "Hồ sơ Corniche Stroke Centre",
+      "time": "17 Oct"
+    },
+    "tx": {
+      "label": "Hồ sơ bệnh viện",
+      "time": "Hôm nay"
+    },
+    "vitals": {
+      "label": "Chia sẻ từ ứng dụng của bệnh nhân"
+    },
+    "flags": {
+      "label": "Noa, từ dữ liệu được chia sẻ",
+      "time": "Hôm nay"
+    },
+    "tasks": {
+      "label": "Việc của nhóm chăm sóc",
+      "time": "Hôm nay"
+    },
+    "timeline": {
+      "label": "Nhóm chăm sóc và Noa",
+      "time": "Hôm nay"
+    }
+  },
+  "sum": {
+    "title": "Tóm tắt bệnh nhân",
+    "why": "Lý do được chăm sóc",
+    "where": "Đang ở đâu trong quá trình chăm sóc",
+    "setting": "Nơi chăm sóc",
+    "dept": "Khoa",
+    "doc": "Bác sĩ phụ trách",
+    "lang": "Ngôn ngữ",
+    "area": "Khu vực",
+    "mrn": "Số hồ sơ",
+    "sharedTitle": "Chia sẻ với nhóm này",
+    "sharedMeta": "Từ ứng dụng, với sự đồng ý",
+    "sharedFine": "Cập nhật {{last}}. Bệnh nhân có thể thay đổi bất cứ lúc nào."
+  },
+  "glance": {
+    "title": "Tóm tắt lâm sàng",
+    "meta": "Hiện bà đang ở đâu",
+    "diagnoses": "Chẩn đoán",
+    "past": "Tiền sử",
+    "allergy": "Dị ứng",
+    "treatment": "Điều trị và thuốc",
+    "recovery": "Hồi phục",
+    "todo": "Cần làm",
+    "risks": "Biến chứng có thể xảy ra",
+    "risk": "Nguy cơ",
+    "why": "Lý do",
+    "inPlace": "Những gì đã sẵn sàng"
+  },
+  "banner": {
+    "title": "Xuất viện 17 Oct · ở nhà, ngày 11",
+    "text": "Kế hoạch điều trị đã được phê duyệt và gửi đến ứng dụng của bà. Dữ liệu tại nhà mà bà chia sẻ nằm ở mục Theo dõi.",
+    "data": "Dữ liệu của bà từ khi xuất viện",
+    "plan": "Kế hoạch xuất viện"
+  },
+  "journey": {
+    "title": "Ca bệnh: triệu chứng → kết quả → điều trị",
+    "meta": "Đột quỵ thiếu máu cục bộ · Corniche Stroke Centre"
+  },
+  "adm": {
+    "title": "Tóm tắt nhập viện",
+    "meta": "Lượt khám"
+  },
+  "his": {
+    "title_f": "Quá trình chăm sóc của bà trên khắp Abu Dhabi",
+    "title_m": "Quá trình chăm sóc của ông trên khắp Abu Dhabi",
+    "countOne": "1 đợt khám",
+    "countMany": "{{n}} đợt khám",
+    "access": "Quyền truy cập",
+    "accessLine": "{{label}} · {{how}}",
+    "kinds": {
+      "own": {
+        "label": "Bệnh viện này",
+        "how": "hồ sơ đầy đủ"
+      },
+      "hie": {
+        "label": "Hồ sơ dùng chung Malaffi",
+        "how": "tóm tắt"
+      },
+      "notes": {
+        "label": "Tóm tắt Malaffi",
+        "how": "ghi chú đầy đủ khi yêu cầu"
+      },
+      "request": {
+        "label": "Chưa kết nối",
+        "how": "hỏi phòng khám hoặc bệnh nhân"
+      }
+    },
+    "reqNotes": "Yêu cầu ghi chú đầy đủ từ {{where}}",
+    "reqClinic": "Yêu cầu từ phòng khám",
+    "reqPatient": "Nhờ bệnh nhân chia sẻ",
+    "requested": "Đã yêu cầu · đang chờ phản hồi",
+    "toastPatient": "Đã gửi yêu cầu đến bệnh nhân trong ứng dụng của họ",
+    "toastRelative": "Đã gửi yêu cầu đến người thân qua bệnh nhân",
+    "toastHospital": "Đã gửi yêu cầu đến {{where}} · bệnh nhân được thông báo",
+    "holdersTitle_f": "Ai đang giữ hồ sơ của bà",
+    "holdersTitle_m": "Ai đang giữ hồ sơ của ông",
+    "holders": [
+      {
+        "tone": "good",
+        "title": "Bệnh viện này",
+        "text_f": "Hồ sơ đầy đủ. Mở cho nhóm chăm sóc của bà.",
+        "text_m": "Hồ sơ đầy đủ. Mở cho nhóm chăm sóc của ông."
+      },
+      {
+        "tone": "good",
+        "title": "Hồ sơ dùng chung Malaffi",
+        "text_f": "Tóm tắt, kết quả, thuốc và dị ứng từ mọi bệnh viện và phòng khám được kết nối. Được mở với tư cách nhóm điều trị của bà; mỗi lượt xem đều được ghi lại.",
+        "text_m": "Tóm tắt, kết quả, thuốc và dị ứng từ mọi bệnh viện và phòng khám được kết nối. Được mở với tư cách nhóm điều trị của ông; mỗi lượt xem đều được ghi lại."
+      },
+      {
+        "tone": "warn",
+        "title": "Ghi chú đầy đủ của các bệnh viện khác",
+        "text_f": "Hãy yêu cầu từ bệnh viện đó. Bệnh nhân sẽ được thông báo.",
+        "text_m": "Hãy yêu cầu từ bệnh viện đó. Bệnh nhân sẽ được thông báo."
+      },
+      {
+        "tone": "good",
+        "title": "Ứng dụng của bệnh nhân",
+        "text_f": "Chỉ số tại nhà và các lần hỏi thăm. Do bệnh nhân chia sẻ; họ có thể dừng bất cứ lúc nào.",
+        "text_m": "Chỉ số tại nhà và các lần hỏi thăm. Do bệnh nhân chia sẻ; họ có thể dừng bất cứ lúc nào."
+      },
+      {
+        "tone": "warn",
+        "title": "Hồ sơ gia đình",
+        "text_f": "Mỗi người thân tự quyết định. Hãy hỏi qua bệnh nhân hoặc người thân.",
+        "text_m": "Mỗi người thân tự quyết định. Hãy hỏi qua bệnh nhân hoặc người thân."
+      }
+    ],
+    "emergency": "Khẩn cấp: nếu bệnh nhân không thể trả lời, bác sĩ điều trị có thể mở hồ sơ dùng chung bằng cách nêu lý do, và việc truy cập sẽ được rà soát. Malaffi là một kết nối dự kiến trong bản mẫu này.",
+    "familyTitle": "Tiền sử gia đình",
+    "familyMeta": "Từ Health Lineage · mỗi người thân tự quyết định",
+    "familyNone": "Chưa có tiền sử gia đình nào được chia sẻ.",
+    "head": {
+      "relative": "Người thân",
+      "conditions": "Bệnh lý và tuổi khởi phát",
+      "consent": "Đồng ý"
+    },
+    "ask": "Đề nghị chia sẻ",
+    "asked": "Đã đề nghị",
+    "noaTitle": "Cách Noa dùng tiền sử này",
+    "noaMeta": "Noa gợi ý · nhóm chăm sóc quyết định",
+    "noaFine": "Chỉ gồm những người thân đã đồng ý."
+  },
+  "scr": {
+    "mozaTitle": "Sàng lọc và các tín hiệu sớm của bà",
+    "mozaMeta": "Trước cơn đột quỵ",
+    "title_f": "Sàng lọc của bà",
+    "title_m": "Sàng lọc của ông",
+    "meta": "Đã phát hiện gì và điều gì xảy ra tiếp theo",
+    "head": {
+      "when": "Khi nào",
+      "what": "Sàng lọc",
+      "result": "Kết quả",
+      "happened": "Điều gì đã xảy ra"
+    },
+    "loopTitle": "Vòng xử lý đã khép kín chưa?",
+    "loopPill": "Chưa, quá muộn",
+    "loopFine": "Điều đã thay đổi: hai cảnh báo nhịp không đều giờ sẽ mở một ca với hạn 3 ngày để làm điện tâm đồ, do bác sĩ gia đình của bà phụ trách."
+  },
+  "res": {
+    "title_f": "Xét nghiệm và kết quả của bà",
+    "title_m": "Xét nghiệm và kết quả của ông",
+    "meta": "Mới nhất ở cuối",
+    "head": {
+      "test": "Xét nghiệm",
+      "result": "Kết quả",
+      "when": "Khi nào",
+      "status": "Trạng thái"
+    },
+    "tone": {
+      "good": "Bình thường",
+      "warn": "Theo dõi",
+      "bad": "Bất thường",
+      "plain": "Ghi chú"
+    }
+  },
+  "tx": {
+    "courseTitle": "Diễn biến nội trú",
+    "courseMeta": "Các sự kiện chính",
+    "title_f": "Điều trị của bà",
+    "title_m": "Điều trị của ông",
+    "meta": "Theo thứ tự"
+  },
+  "fu": {
+    "call": "Gọi",
+    "callIn": "Gọi (bằng {{lang}})",
+    "msg": "Nhắn qua Noa",
+    "book": "Đặt lịch khám",
+    "esc": "Chuyển cấp trên",
+    "rev": "Đánh dấu đã xem xét",
+    "sub": "{{sex}} · {{area}} · {{lang}} · người phụ trách: {{owner}}",
+    "homeData": "Dữ liệu tại nhà {{last}}",
+    "toasts": {
+      "call": "Đang gọi {{name}}",
+      "callIn": "Đang gọi {{name}} qua đường dây phiên dịch {{lang}}",
+      "msg": "Noa sẽ gửi tin nhắn của bạn bằng {{lang}} và đọc to nếu cần",
+      "book": "Đã gửi các lựa chọn đặt lịch cho {{first}}, vào khoảng thời gian họ thường rảnh",
+      "esc": "Đã chuyển đến bác sĩ trực kèm bản tóm tắt này",
+      "rev": "Đã đánh dấu đã xem xét · lần xem xét tiếp theo sau 7 ngày"
+    },
+    "homeDis": "Từ khi xuất viện",
+    "homeTx": "Từ khi bắt đầu điều trị",
+    "homeMeta": "Do bệnh nhân chia sẻ từ ứng dụng · 12 ngày qua",
+    "shared": "Chia sẻ với nhóm này:",
+    "noData_f": "Chưa có dữ liệu tại nhà. Chỉ số sẽ hiện ở đây khi bà kết nối ứng dụng.",
+    "noData_m": "Chưa có dữ liệu tại nhà. Chỉ số sẽ hiện ở đây khi ông kết nối ứng dụng.",
+    "flagsTitle": "Điều cần chú ý",
+    "flagsMeta": "Do Noa gắn cờ · nhóm chăm sóc quyết định",
+    "flagTone": {
+      "bad": "Xử lý",
+      "warn": "Xem xét",
+      "good": "Tốt",
+      "plain": "Ghi chú"
+    },
+    "tasksTitle": "Theo dõi",
+    "tasksMeta": "{{n}} đang mở",
+    "taskAdd": "Thêm",
+    "taskPlaceholder": "Thêm một việc theo dõi",
+    "taskDone": "Xong: {{title}}",
+    "taskAdded": "Do bạn thêm · vừa xong",
+    "taskToast": "Đã thêm việc",
+    "tlTitle": "Dòng thời gian và ghi chú",
+    "tlMeta": "Mọi thứ đều được ghi lại kèm người thực hiện và thời gian",
+    "notePlaceholder": "Viết ghi chú lâm sàng cho {{name}}",
+    "noteAria": "Ghi chú lâm sàng",
+    "noteSave": "Lưu ghi chú",
+    "noteFine": "Ghi chú chỉ ở trong nhóm chăm sóc. Bệnh nhân chỉ thấy những gì nhóm chăm sóc gửi.",
+    "noteToast": "Đã lưu ghi chú vào hồ sơ",
+    "noteEntry": "Ghi chú: {{text}}",
+    "justNow": "Vừa xong"
+  },
+  "review": {
+    "title": "Đang chờ bác sĩ xem xét",
+    "meta": "{{n}} kết quả",
+    "fine": "Hạn xác nhận: 7 ngày kể từ khi có kết quả. Các ca quá hạn sẽ chuyển cho điều phối viên.",
+    "nameAge": "{{name}}, {{age}}",
+    "confirmed": "Đã xác nhận",
+    "summaryTitle": "Tóm tắt Noa đã chuẩn bị",
+    "summaryTitleOther": "Tóm tắt",
+    "suggests": "Noa gợi ý · bác sĩ quyết định",
+    "confirm": "Xác nhận và gửi kế hoạch",
+    "draft": "Lưu bản nháp",
+    "draftToast": "Đã lưu bản nháp. Chưa gửi gì.",
+    "sentToast": "Đã gửi kế hoạch. Các giấy giới thiệu đã đến phòng khám và Khang đã được báo bằng tiếng Ả Rập.",
+    "sent": "Đã gửi kế hoạch ngày 12 Nov · Noa đã báo cho Khang bằng tiếng Ả Rập · các giấy giới thiệu đã đến phòng khám",
+    "other": "Hãy mở ca của Khang để xem bản tóm tắt đầy đủ dùng trong demo.",
+    "whyTitle": "Vì sao cách này nhanh hơn"
+  }
+}

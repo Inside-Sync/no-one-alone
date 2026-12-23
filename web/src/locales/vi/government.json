@@ -1,0 +1,614 @@
+{
+  "population": {
+    "sections": {
+      "health": "Sức khoẻ và hồi phục",
+      "screening": "Năng lực và hiệu quả sàng lọc"
+    },
+    "prevention": {
+      "weekly": {
+        "title": "Kỳ này",
+        "period": "16 đến 22 Nov 2026",
+        "audience": "Nhóm chương trình của Bộ Y tế",
+        "prepared": "Tỷ lệ tham gia thấp nhất ở nhóm {{low}} ({{lowPct}}) và cao nhất ở nhóm {{high}} ({{highPct}}). Tiếp cận các nhóm thấp nhất là bước tiếp theo rõ ràng nhất.",
+        "live": "AI trực tiếp · chỉ dữ liệu tổng hợp",
+        "prep": "Soạn sẵn"
+      },
+      "heading": "Phòng ngừa và sàng lọc",
+      "oe": "{{v}} O/E",
+      "kpis": [
+        {
+          "label": "Người đủ điều kiện đã tiếp cận",
+          "value": 51,
+          "format": "pct",
+          "note": "{{a}} trên {{b}}",
+          "args": [
+            24600,
+            48200
+          ]
+        },
+        {
+          "label": "Được khuyến nghị kiểm tra",
+          "value": 14610,
+          "format": "int",
+          "note": "cá nhân hoá, theo đúng hướng dẫn"
+        },
+        {
+          "label": "Tỷ lệ tham gia sau khuyến nghị",
+          "value": 69,
+          "format": "pct",
+          "note": "mục tiêu {{a}}",
+          "args": [
+            75
+          ],
+          "warn": true
+        },
+        {
+          "label": "Lượt sàng lọc hoàn tất",
+          "value": 10035,
+          "format": "int",
+          "note": "{{a}} trong số đó đã đến khám",
+          "args": [
+            96
+          ]
+        },
+        {
+          "label": "Dương tính giả",
+          "value": 8.4,
+          "format": "pct",
+          "note": "được cảnh báo nhưng không được xác nhận tại buổi khám"
+        },
+        {
+          "label": "Bỏ sót trong 12 tháng",
+          "value": 1.1,
+          "format": "pct",
+          "note": "phát hiện sau ở những người không được cảnh báo"
+        },
+        {
+          "label": "Hiệu chỉnh mô hình",
+          "value": 0.93,
+          "format": "oe",
+          "note": "nhóm cao nhất bị dự đoán vượt mức",
+          "warn": true
+        },
+        {
+          "label": "Tái khám đúng hạn",
+          "value": 86,
+          "format": "pct",
+          "note": "trong số các lần theo dõi đến hạn"
+        }
+      ],
+      "card": {
+        "title": "Noa tiếp cận ai, và an toàn đến mức nào",
+        "pill": "Dữ liệu demo · không kèm tên",
+        "intro": "Noa xếp thứ tự ai được đề nghị kiểm tra nào trước (ưu tiên theo cộng đồng) và đặt lịch theo hướng dẫn của Bộ Y tế. Bất cứ điều gì mang tính lâm sàng, như một triệu chứng, một kết quả di truyền hay tiền sử gia đình ngoài độ tuổi của chương trình, đều chuyển cho bác sĩ quyết định. Trang này cho thấy việc đó có hiệu quả không, với ai, và an toàn đến mức nào."
+      },
+      "segments": {
+        "title": "Mức tiếp cận, khuyến nghị và tham gia theo nhóm",
+        "columns": {
+          "segment": "Nhóm",
+          "eligible": "Đủ điều kiện",
+          "reached": "Đã tiếp cận",
+          "recommended": "Được khuyến nghị",
+          "uptake": "Tham gia",
+          "falsePositive": "Dương tính giả",
+          "missed": "Bỏ sót (12 tháng)"
+        },
+        "suppressed": "Đã ẩn: dưới 10 người (quy tắc ô nhỏ)",
+        "none": "—",
+        "notEnoughData": "chưa đủ dữ liệu",
+        "notEnoughFollowUp": "chưa đủ thời gian theo dõi",
+        "note": "Các nhóm dưới 10 người được ẩn. Tỷ lệ chỉ hiển thị khi có đủ số người và đủ thời gian theo dõi; nếu không sẽ hiện “chưa đủ dữ liệu”. Dương tính giả = được cảnh báo nhưng không được xác nhận tại buổi khám. Bỏ sót = một bệnh lý được phát hiện trong vòng 12 tháng ở người không được cảnh báo.",
+        "rows": [
+          {
+            "segment": "Nam giới Emirati 30–39",
+            "eligible": 3120,
+            "reached": 1410,
+            "recommended": 612,
+            "uptake": 288,
+            "falsePositive": 7,
+            "missed": 0.9
+          },
+          {
+            "segment": "Nam giới Emirati 40–59",
+            "eligible": 5840,
+            "reached": 2960,
+            "recommended": 1390,
+            "uptake": 702,
+            "falsePositive": 9,
+            "missed": 1.2
+          },
+          {
+            "segment": "Phụ nữ Emirati 30–39",
+            "eligible": 3380,
+            "reached": 1690,
+            "recommended": 880,
+            "uptake": 529,
+            "falsePositive": 6,
+            "missed": 0.8
+          },
+          {
+            "segment": "Phụ nữ Emirati 40–59",
+            "eligible": 5410,
+            "reached": 2840,
+            "recommended": 1560,
+            "uptake": 1014,
+            "falsePositive": 7,
+            "missed": 1
+          },
+          {
+            "segment": "Người Emirati 60–74",
+            "eligible": 4120,
+            "reached": 2380,
+            "recommended": 1310,
+            "uptake": 861,
+            "falsePositive": 11,
+            "missed": 1.6
+          },
+          {
+            "segment": "Nam giới nước ngoài 40–59",
+            "eligible": 12100,
+            "reached": 4180,
+            "recommended": 1110,
+            "uptake": 402,
+            "falsePositive": 12,
+            "missed": null
+          },
+          {
+            "segment": "Phụ nữ nước ngoài 40–59",
+            "eligible": 6400,
+            "reached": 2210,
+            "recommended": 840,
+            "uptake": 419,
+            "falsePositive": 8,
+            "missed": null
+          },
+          {
+            "segment": "Trẻ em 0–6 tuổi (khám sức khoẻ định kỳ)",
+            "eligible": 7778,
+            "reached": 6900,
+            "recommended": 6900,
+            "uptake": 5820,
+            "falsePositive": null,
+            "missed": null
+          },
+          {
+            "segment": "Người từ 60 tuổi chỉ nói tiếng Ả Rập",
+            "eligible": 44,
+            "reached": 30,
+            "recommended": 12,
+            "uptake": null,
+            "falsePositive": null,
+            "missed": null
+          },
+          {
+            "segment": "Nam giới từ 70 tuổi, Al Dhafra",
+            "eligible": 8,
+            "reached": null,
+            "recommended": null,
+            "uptake": null,
+            "falsePositive": null,
+            "missed": null
+          }
+        ]
+      },
+      "calibration": {
+        "title": "Mô hình nguy cơ có được hiệu chỉnh cho nơi này không?",
+        "ariaLabel": "Hiệu chỉnh: nguy cơ tim mạch 10 năm dự đoán so với quan sát theo nhóm nguy cơ, dữ liệu demo",
+        "x": "Nguy cơ 10 năm dự đoán %",
+        "y": "Quan sát %",
+        "flag": "nhóm cao nhất bị dự đoán vượt mức",
+        "note": "Mỗi chấm là một nhóm nguy cơ: dự đoán so với những gì thực sự xảy ra. Càng gần đường chuẩn càng tốt. Nhóm cao nhất bị dự đoán vượt khoảng 20%, nên ngưỡng của nhóm này sẽ được xem lại trước thí điểm, và mô hình được kiểm tra lại mỗi quý theo quốc tịch và giới tính.",
+        "points": [
+          [
+            1,
+            0.9
+          ],
+          [
+            3,
+            2.6
+          ],
+          [
+            5,
+            4.8
+          ],
+          [
+            8,
+            7.1
+          ],
+          [
+            11,
+            10.6
+          ],
+          [
+            15,
+            13.9
+          ],
+          [
+            20,
+            17.2
+          ],
+          [
+            27,
+            22.4
+          ]
+        ]
+      },
+      "funnel": {
+        "title": "Kết quả: từ đủ điều kiện đến tái khám đúng hạn (12 tháng qua)",
+        "ofPrevious": "{{pct}} so với bước trước",
+        "stages": [
+          {
+            "label": "Đủ điều kiện",
+            "value": 48200
+          },
+          {
+            "label": "Noa đã tiếp cận",
+            "value": 24600
+          },
+          {
+            "label": "Được khuyến nghị kiểm tra",
+            "value": 14610
+          },
+          {
+            "label": "Đã đặt lịch",
+            "value": 11200
+          },
+          {
+            "label": "Đã đến khám",
+            "value": 10420
+          },
+          {
+            "label": "Hoàn tất sàng lọc",
+            "value": 10035
+          },
+          {
+            "label": "Đã theo dõi xong",
+            "value": 7610
+          },
+          {
+            "label": "Tái khám đúng hạn",
+            "value": 6540
+          }
+        ]
+      },
+      "mix": {
+        "title": "Noa đã khuyến nghị những gì",
+        "rows": [
+          {
+            "label": "Sàng lọc người lớn IFHAS",
+            "value": 4210
+          },
+          {
+            "label": "Kiểm tra cholesterol trước (nguy cơ gia đình hoặc di truyền)",
+            "value": 640
+          },
+          {
+            "label": "Kiểm tra tiểu đường sau tiểu đường thai kỳ",
+            "value": 380
+          },
+          {
+            "label": "Kiểm tra mắt và thận do tiểu đường",
+            "value": 1860
+          },
+          {
+            "label": "Xét nghiệm đường ruột tại nhà (FIT)",
+            "value": 2940
+          },
+          {
+            "label": "Sàng lọc ung thư vú",
+            "value": 1520
+          },
+          {
+            "label": "Sàng lọc ung thư cổ tử cung",
+            "value": 1310
+          },
+          {
+            "label": "Khám sức khoẻ định kỳ cho trẻ và M-CHAT-R",
+            "value": 6900
+          },
+          {
+            "label": "Kiểm tra thị lực và thính lực khi vào học",
+            "value": 1450
+          }
+        ]
+      },
+      "safeguards": [
+        {
+          "title": "Ưu tiên theo cộng đồng được tách khỏi quyết định lâm sàng",
+          "detail": "{{n}} mục được chuyển đến bác sĩ (triệu chứng, kết quả di truyền, tiền sử gia đình ngoài độ tuổi của chương trình); Noa không tự đặt lịch mục nào trong số đó",
+          "tone": "good",
+          "pill": "Biện pháp bảo vệ",
+          "args": {
+            "n": 2140
+          }
+        },
+        {
+          "title": "Khoảng cách công bằng: nam giới nước ngoài 40–59",
+          "detail": "Tỷ lệ tham gia {{a}} so với {{b}} ở phụ nữ Emirati 40–59. Hành động: mở khung giờ buổi tối tại nơi làm việc ở Mussafah",
+          "tone": "warn",
+          "pill": "Hành động",
+          "args": {
+            "a": 36,
+            "b": 65
+          }
+        },
+        {
+          "title": "Sự đồng ý và từ chối tham gia",
+          "detail": "Dữ liệu di truyền bị tắt bởi {{a}} số người được hỏi; lộ trình của họ quay về hướng dẫn tiêu chuẩn",
+          "tone": "plain",
+          "pill": "Đang giám sát",
+          "args": {
+            "a": 14
+          }
+        },
+        {
+          "title": "Sàng lọc tại nhà (kiểm tra giọng nói và câu hỏi)",
+          "detail": "{{n}} phiên; {{a}} bị dừng ở mức Đỏ và được khuyên đi chăm sóc khẩn cấp",
+          "tone": "plain",
+          "pill": "Đang giám sát",
+          "args": {
+            "n": 18900,
+            "a": 0.3
+          }
+        }
+      ]
+    },
+    "wellbeing": {
+      "title": "Sức khoẻ và sự khoẻ mạnh",
+      "meta": "Người lớn ở Abu Dhabi · xu hướng theo năm · minh hoạ"
+    },
+    "recovery": {
+      "title": "Hồi phục sau chăm sóc",
+      "meta": "12 tháng qua",
+      "target": "mục tiêu {{value}}%"
+    },
+    "district": {
+      "ariaLabel": "Bản đồ cột 3D của 17 khu vực ở Abu Dhabi",
+      "group": "Chỉ số khu vực",
+      "buttons": {
+        "open": "Mở quá mục tiêu",
+        "reach": "Đã được chăm sóc",
+        "cov": "Độ bao phủ",
+        "days": "Số ngày đến điều trị"
+      },
+      "chips": [
+        "Kéo để xoay",
+        "Chạm vào cột để xem chi tiết",
+        "90 ngày qua · cập nhật lúc 15:00"
+      ],
+      "models": {
+        "open": {
+          "title": "Kết quả mở quá mục tiêu",
+          "subtitle": "Chiều cao cột = số kết quả cần xử lý chưa được chăm sóc · màu ô = tỷ lệ được tiếp cận kịp thời",
+          "unit": " đang mở"
+        },
+        "reach": {
+          "title": "Được chăm sóc kịp thời",
+          "subtitle": "Tỷ lệ kết quả cần xử lý mà việc điều trị bắt đầu trong thời hạn mục tiêu · càng cao càng tốt",
+          "unit": "%"
+        },
+        "cov": {
+          "title": "Độ bao phủ sàng lọc",
+          "subtitle": "Người lớn từ 40 tuổi được sàng lọc trong 3 năm qua · càng cao càng tốt",
+          "unit": "%"
+        },
+        "days": {
+          "title": "Số ngày từ kết quả đến điều trị",
+          "subtitle": "Số ngày trung vị · càng cao càng chậm",
+          "unit": " ngày"
+        }
+      }
+    },
+    "screening": {
+      "title": "Sàng lọc quý này",
+      "approve": "Phê duyệt các ngày phòng khám lưu động",
+      "approved": "✓ Đã phê duyệt"
+    },
+    "scatter": {
+      "title": "Năng lực và hiệu quả theo cơ sở",
+      "meta": "Chấm lớn = bệnh viện",
+      "ariaLabel": "Năng lực đang sử dụng so với hiệu quả của 8 cơ sở",
+      "average": "Trung bình Abu Dhabi {{value}}",
+      "axis": "Năng lực đang sử dụng",
+      "bands": {
+        "under": "Dưới mức",
+        "right": "Vừa đủ",
+        "over": "Quá mức"
+      }
+    },
+    "balance": {
+      "title": "Nơi năng lực mất cân đối",
+      "meta": "Hiện tại",
+      "over": "quá tải",
+      "right": "vừa đủ",
+      "under": "dưới công suất",
+      "send": "Chuyển lượng quá tải của Mussafah sang Al Bateen",
+      "sent": "✓ Đã chuyển"
+    },
+    "facilities": {
+      "title": "Hiệu quả theo bệnh viện và trung tâm",
+      "group": "Loại cơ sở",
+      "filters": {
+        "all": "Tất cả",
+        "hosp": "Bệnh viện",
+        "fhc": "Trung tâm y tế gia đình"
+      },
+      "head": [
+        "Cơ sở",
+        "Năng lực",
+        "Hiệu quả",
+        "Được chăm sóc kịp thời",
+        "Số ngày đến điều trị",
+        "Nhập viện lại trong 30 ngày",
+        "Mở quá mục tiêu",
+        "Kết quả sau 3 tháng",
+        ""
+      ],
+      "kinds": {
+        "hosp": "Bệnh viện",
+        "fhc": "Trung tâm y tế gia đình"
+      },
+      "bands": {
+        "under": "Dưới công suất",
+        "right": "Vừa đủ",
+        "over": "Quá tải"
+      },
+      "outcomeKinds": {
+        "controlled": "đã kiểm soát",
+        "recovered": "đã hồi phục"
+      },
+      "outOf": "trên 100",
+      "status": {
+        "target": "Đạt mục tiêu",
+        "watch": "Theo dõi",
+        "below": "Dưới 70%"
+      },
+      "empty": "—"
+    },
+    "stalled": {
+      "title": "Kết quả mở quá mục tiêu",
+      "meta": "Lâu nhất trước · chỉ hiện tên cho nhân viên y tế khi có sự đồng ý",
+      "head": [
+        "Người",
+        "Khu vực",
+        "Kết quả",
+        "Đang mở",
+        "Vì sao bị đình trệ",
+        "Ngôn ngữ",
+        "Bước tiếp theo",
+        ""
+      ],
+      "assign": "Giao việc",
+      "assigned": "✓ Đã giao",
+      "toast": "Đã giao · {{name}} nằm trong danh sách của điều phối viên khu vực",
+      "days": "{{n}} ngày"
+    },
+    "funnel": {
+      "title": "Từ sàng lọc đến chăm sóc",
+      "meta": "90 ngày qua"
+    },
+    "referrals": {
+      "title": "Năng lực tiếp nhận giới thiệu so với nhu cầu",
+      "meta": "Mỗi tuần",
+      "legend": [
+        {
+          "color": "rgba(31,179,156,.35)",
+          "label": "Suất khám"
+        },
+        {
+          "color": "#ef4e4a",
+          "label": "Nhu cầu vượt quá suất khám"
+        },
+        {
+          "color": "#0b7f71",
+          "label": "Nhu cầu được đáp ứng"
+        }
+      ]
+    },
+    "byLanguage": {
+      "title": "Được chăm sóc kịp thời, theo ngôn ngữ",
+      "meta": "Mục tiêu 85%"
+    },
+    "byContact": {
+      "title": "Được chăm sóc kịp thời, theo cách liên lạc",
+      "meta": "Cách người dân được thông báo"
+    },
+    "programmes": {
+      "title": "Chương trình và kết quả",
+      "meta": "90 ngày qua",
+      "head": [
+        "Chương trình",
+        "Xét nghiệm",
+        "Được chăm sóc kịp thời",
+        "Kết quả sau 3 tháng"
+      ]
+    },
+    "signals": {
+      "title": "Tín hiệu chương trình",
+      "meta": "Tuần này",
+      "open": "Mở tín hiệu chương trình"
+    }
+  },
+  "signals": {
+    "table": {
+      "title": "Tín hiệu trên toàn Abu Dhabi",
+      "meta": "Từ phòng xét nghiệm, phòng khám, dữ liệu ca của Noa và các nhóm chương trình",
+      "head": [
+        "Tín hiệu",
+        "Khu vực",
+        "Loại",
+        "Số người bị ảnh hưởng",
+        "Từ",
+        "Trạng thái"
+      ]
+    },
+    "weekly": {
+      "title": "Kết quả quá hạn mục tiêu mỗi tuần",
+      "meta": "Theo lý do · 8 tuần gần nhất",
+      "ariaLabel": "Số kết quả còn mở quá hạn mục tiêu mỗi tuần trong 8 tuần, giảm từ 68 xuống 59; chưa đạt mục tiêu là lý do lớn nhất nhưng đang giảm, chờ lịch hẹn đang tăng",
+      "thisWeek": "tuần này",
+      "weeksAgo": "t-{{n}}"
+    },
+    "feed": {
+      "title": "Bản tin cho nhân viên chương trình",
+      "meta": "Đã tóm tắt · có nêu nguồn"
+    },
+    "decisions": {
+      "title": "Quyết định đang chờ bạn",
+      "meta": "Gợi ý từ các tín hiệu",
+      "approve": "Phê duyệt",
+      "done": "✓ Đã phê duyệt",
+      "toast": "Đã phê duyệt và ghi nhận · nhóm chương trình đã được thông báo"
+    }
+  },
+  "actions": {
+    "row": [
+      [
+        "Phân công điều phối viên",
+        "Đã giao cho điều phối viên khu vực",
+        "Đã phân công"
+      ],
+      [
+        "Gọi bằng ngôn ngữ của họ",
+        "Đã lên lịch cuộc gọi có phiên dịch bằng giọng nói",
+        "Đã lên lịch"
+      ]
+    ],
+    "kpi": [
+      [
+        "Thêm vào danh sách theo dõi",
+        "Đã thêm vào danh sách theo dõi của bạn",
+        "Đang theo dõi"
+      ],
+      [
+        "Xuất CSV",
+        "Đã xếp hàng xuất",
+        "Đã xuất"
+      ]
+    ],
+    "mini": [
+      [
+        "Gắn cờ để xem xét",
+        "Đã gắn cờ",
+        "Đã gắn cờ"
+      ],
+      [
+        "Giao cho tôi",
+        "Đã giao cho bạn",
+        "Đã phân công"
+      ]
+    ],
+    "news": [
+      [
+        "Chia sẻ với nhóm chương trình",
+        "Đã xếp hàng gửi nhóm chương trình",
+        "Đã xếp hàng"
+      ],
+      [
+        "Bỏ qua",
+        "Đã bỏ qua",
+        "Đã bỏ qua"
+      ]
+    ]
+  }
+}

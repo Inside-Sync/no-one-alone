@@ -1,6 +1,6 @@
 import { useCallback, useMemo, useSyncExternalStore } from 'react'
 import { useTranslation } from 'react-i18next'
-import i18n from '@/i18n'
+import i18n, { currentLanguage } from '@/i18n'
 import { FamilyHealthEngine, FH_NS, RemoteAi, instantScheduler, realScheduler, textOf, type NoaLang, type NoaTransport, type PersonId, type SayRequest, type SayResult, type Snapshot } from '../index'
 
 /**
@@ -90,7 +90,9 @@ export function useTexts() {
   const lang = useAppLang()
   const { t } = useTranslation('familyHealthUi')
   const u = t as unknown as T
-  const x = useMemo(() => textOf(i18n.getFixedT(lang, FH_NS) as unknown as T, lang), [lang])
-  const raw = useCallback((k: string, o?: Record<string, unknown>) => (i18n.getFixedT(lang, FH_NS) as unknown as T)(k, o), [lang])
+  // Prepared texts follow the UI language (Vietnamese too); `lang` (en/ar) stays the engine's and Noa's voice language.
+  const uiLng = currentLanguage()
+  const x = useMemo(() => textOf(i18n.getFixedT(uiLng, FH_NS) as unknown as T, lang), [uiLng, lang])
+  const raw = useCallback((k: string, o?: Record<string, unknown>) => (i18n.getFixedT(uiLng, FH_NS) as unknown as T)(k, o), [uiLng])
   return { u, x, raw, lang }
 }

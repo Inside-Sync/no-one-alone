@@ -1,0 +1,449 @@
+{
+  "fallback": {
+    "notYet": "{{what}} chưa khả dụng.",
+    "kind": "Thẻ cho bước này ({{kind}}) chưa khả dụng.",
+    "phone": "Màn hình điện thoại",
+    "web": "Màn hình web"
+  },
+  "picker": {
+    "group": {
+      "start": "Noa nên chăm sóc ai?",
+      "prevention": "Phòng ngừa và sàng lọc · từng người một",
+      "safety": "Lưới an toàn · khi có sự cố xảy ra ở nhà"
+    },
+    "speech": "Kiểm tra giọng nói trực tiếp",
+    "more": "Thêm ca ({{n}})",
+    "person": "Người",
+    "time": "Thời gian",
+    "night": "Đêm 01:12",
+    "morning": "Sáng 08:10",
+    "startWith": "Bắt đầu với {{who}}",
+    "family": "gia đình"
+  },
+  "stepper": {
+    "next": "Tiếp",
+    "nothingMore": "Không cần thêm gì",
+    "noaDecides": "Noa quyết định phần còn lại",
+    "afterDecides": "Sau khi Noa quyết định"
+  },
+  "card": {
+    "handoffs": "Bàn giao",
+    "agents": "Các trợ lý Noa ở bước này",
+    "stepBack": "Các trợ lý lùi lại",
+    "working": "Đang làm việc",
+    "back": "Quay lại",
+    "next": "Tiếp: {{title}}",
+    "again": "Thử ca khác",
+    "onwards": "Từ {{at}} trở đi",
+    "means": "Điều này có nghĩa là"
+  },
+  "team": {
+    "title": "Noa là một nhóm 9 trợ lý tuân theo các quy tắc bằng văn bản",
+    "note": "Một bộ điều phối chuyển ca cho đúng trợ lý và ghi lại mọi lần bàn giao. Chạm vào một trợ lý để xem câu chuyện của nó.",
+    "agentName": "Noa {{n}}",
+    "close": "Đóng",
+    "story": "Câu chuyện",
+    "can": "Được làm: {{v}}",
+    "cannot": "Không được làm: {{v}}"
+  },
+  "baton": {
+    "label": "Ai đang chăm sóc {{who}}",
+    "family": "gia đình",
+    "person": "{{n}}"
+  },
+  "toast": {
+    "replay": "Đang chạy lại với cùng thông tin",
+    "restart": "Đã đặt lại ca về thông tin ban đầu",
+    "speak": {
+      "ar": "Noa sẽ nói tiếng Ả Rập trong kiểm tra giọng nói và hỏi lại để xác nhận hiểu",
+      "en": "Noa sẽ nói tiếng Anh trong kiểm tra giọng nói và hỏi lại để xác nhận hiểu"
+    },
+    "opened": "Đã mở thành một ca: {{name}}"
+  },
+  "playback": {
+    "label": "Phát lại lượt chạy",
+    "pause": "Tạm dừng",
+    "resume": "Tiếp tục",
+    "pauseAria": "Tạm dừng",
+    "back": "Lùi",
+    "backAria": "Lùi một bước (ca sẽ chạy lại đến đó)",
+    "skip": "Bỏ qua",
+    "skipAria": "Bỏ qua đến bước tiếp theo ngay",
+    "speed": "Tốc độ",
+    "slow": "Chậm",
+    "normal": "Thường",
+    "fast": "Nhanh",
+    "stepOf": "Bước {{n}} trên {{total}}",
+    "caseOf": "Ca {{n}} trên {{total}}",
+    "paused": "Đã tạm dừng",
+    "state": "Lượt chạy đã tạm dừng",
+    "stateResumed": "Lượt chạy đang phát",
+    "prevAria": "Bước trước",
+    "nextAria": "Bước tiếp",
+    "playAria": "Phát",
+    "spaceHint": "Phím cách cũng tạm dừng và phát"
+  },
+  "header": {
+    "family": "Gia đình Nguyễn · 4 thế hệ, 1 Hộ chiếu Sức khỏe Gia đình",
+    "familyText": "Mai (78), mẹ của Khang, và Sơn (69), bố của An; Khang (47) và vợ anh là An (45); các con của họ là Thảo (25) và Tùng (21); cùng các con của Thảo là Hà (18 tháng) và Huy (5). Hồ sơ từ 6 nơi, một hộ chiếu, các trợ lý của Noa theo dõi cho cả tám người.",
+    "own": "chỉ số của chính bạn",
+    "facts": "Thuốc: {{meds}}. Tiền sử: {{hist}}. Thông thường: {{usual}}.",
+    "langShort": "Noa nói",
+    "langLabel": "Ngôn ngữ của kiểm tra giọng nói và hỏi lại để xác nhận hiểu",
+    "lang": {
+      "en": "English",
+      "ar": "العربية"
+    },
+    "run": "Chạy giúp tôi",
+    "stop": "Dừng",
+    "judge": "Bắt đầu tại đây: lộ trình 3 phút cho ban giám khảo",
+    "replay": "Phát lại với cùng chỉ số",
+    "replayHint": "Đổi thông tin rồi kiểm tra lại: cùng một người, chỉ số và thời gian",
+    "restart": "Bắt đầu lại",
+    "showDetails": "Hiện chi tiết",
+    "hideDetails": "Ẩn chi tiết"
+  },
+  "brief": {
+    "momentLab": "Khoảnh khắc quan trọng",
+    "hmwLab": "Làm thế nào để chúng ta",
+    "family": {
+      "one": "Một Hộ chiếu Sức khỏe Gia đình cho thấy bốn thế hệ ở sáu nơi, và các trợ lý của Noa tiếp cận từng người theo cách phù hợp với họ.",
+      "moment": "Khi việc chăm sóc của một gia đình trải rộng trên sáu bệnh viện, phòng khám và trường học, An và Khang cần biết ai đến hạn làm gì, nhưng không nơi nào giữ toàn bộ bức tranh và lời nhắc thì giống nhau cho mọi người.",
+      "hmw": "Làm thế nào để chúng ta trao cho một gia đình một hộ chiếu, và cho mỗi thành viên một bước tiếp theo cá nhân chỉ cần chạm một lần?"
+    },
+    "ifhas": {
+      "one": "Khang thấy khỏe và chưa từng được sàng lọc; Noa tìm ra rào cản của anh và giúp anh có một khung giờ thứ Bảy chỉ bằng một lần chạm.",
+      "moment": "Khi Khang, 47 tuổi, đã đến hạn sàng lọc tiểu đường, anh cần một lý do cá nhân và cách đặt lịch dễ dàng, nhưng một lời nhắc chung chung chẳng nói gì về anh và bị vuốt bỏ.",
+      "hmw": "Làm thế nào để chúng ta cho những người có nguy cơ tăng dần một lý do cá nhân và cách sàng lọc chỉ cần một lần chạm trước khi có bất kỳ triệu chứng nào?"
+    },
+    "wellchild": {
+      "one": "Ba lời nhắc bị bỏ qua, nên Noa hỏi lý do thay vì gửi lời nhắc thứ tư, và đặt một chuyến đi cho cả gia đình.",
+      "moment": "Khi buổi khám 18 tháng của Hà trễ ba tuần, bố mẹ bé cần một khung giờ hợp với ca làm việc của họ, nhưng giờ phòng khám trùng giờ làm và các lời nhắc cứ đến sai lúc.",
+      "hmw": "Làm thế nào để chúng ta biến một lời nhắc bị bỏ qua thành một câu hỏi và một khung giờ phù hợp với gia đình?"
+    },
+    "expat": {
+      "one": "Một gia đình mới đến Abu Dhabi không biết cần làm gì; Noa giải thích bằng lời dễ hiểu và đặt lịch.",
+      "moment": "Khi một em bé mới đến Abu Dhabi, bố mẹ cần biết những buổi khám nào đến hạn và ở đâu, nhưng chưa ai giải thích hệ thống và lịch trình còn xa lạ.",
+      "hmw": "Làm thế nào để chúng ta cho một gia đình mới đến thấy những gì đến hạn, và đặt lịch, mà không phải qua tổng đài bấm phím?"
+    },
+    "bone": {
+      "one": "Hùng không còn lái xe và các lần kiểm tra xương và trí nhớ của ông đã trễ nhiều năm; Noa đặt lịch kiểm tra và cả xe taxi.",
+      "moment": "Khi Hùng, 74 tuổi, trễ các lần kiểm tra xương và trí nhớ từ năm 2019, ông cần một cuộc hẹn có thể đến được, nhưng ông không còn lái xe và chưa ai hỏi điều gì đang cản trở ông.",
+      "hmw": "Làm thế nào để chúng ta gỡ bỏ rào cản thực tế, đi lại hay lòng tin, giữa một người cao tuổi và một lần kiểm tra đã quá hạn?"
+    },
+    "stroke": {
+      "one": "Ban đêm, tim Mai đập nhanh, rồi nói lắp, kích hoạt một lần kiểm tra giọng nói và cuộc gọi 998 kèm hồ sơ trước khi đến.",
+      "moment": "Khi Mai bị đột quỵ ban đêm lúc ở một mình, bà cần được giúp trong vài phút và một bệnh viện đã sẵn sàng, nhưng bà có thể không gọi được và gia đình đang ngủ.",
+      "hmw": "Làm thế nào để chúng ta nhận ra cơn đột quỵ ban đêm từ các tín hiệu và để đúng người hành động trước khi ai đó phải lên tiếng?"
+    },
+    "fall": {
+      "one": "Sau cú ngã mạnh khi đang dùng thuốc chống đông, Noa hỏi, nghe thấy “Tôi không đứng dậy được” và gọi 998 kèm cờ chụp CT đầu.",
+      "moment": "Khi Hằng ngã trên đường vào nhà vệ sinh khi đang dùng thuốc chống đông, bà cần được giúp và chụp CT đầu, nhưng bà có thể nằm đó hàng giờ và đội y tế không biết bà dùng thuốc chống đông.",
+      "hmw": "Làm thế nào để chúng ta bảo đảm một cú ngã được phát hiện trong vài phút và bệnh viện biết rủi ro trước khi bệnh nhân đến?"
+    },
+    "hypo": {
+      "one": "Đường huyết tụt xuống 2.7 khi ông đang ngủ; Noa kiểm tra xem ông có trả lời không, rồi hướng dẫn bổ sung đường tại nhà hoặc gọi 998 nếu ông không trả lời được.",
+      "moment": "Khi đường huyết của Sơn tụt vào ban đêm, ông cần đường nhanh, nhưng ông có thể quá lú lẫn để nhờ giúp và một cảnh báo đột quỵ sẽ gửi sai sự giúp đỡ.",
+      "hmw": "Làm thế nào để chúng ta phân biệt hạ đường huyết với đột quỵ vào ban đêm và gửi đúng sự giúp đỡ?"
+    },
+    "hf": {
+      "one": "Tăng 2.4 kg trong ba ngày sẽ báo ngay trong ngày cho y tá suy tim: không phải 998, và không phải chờ đợi.",
+      "moment": "Khi cân nặng của Hạnh tăng dần, bà cần gặp y tá ngay trong ngày, nhưng bà chỉ hơi khó thở và sẽ chờ đến khi thành cấp cứu.",
+      "hmw": "Làm thế nào để chúng ta phát hiện sớm tình trạng ứ dịch và chuyển đến y tá, thay vì phòng cấp cứu?"
+    },
+    "own": {
+      "one": "Chọn một người và đặt bất kỳ chỉ số nào: các quy tắc, không phải một kịch bản, quyết định Noa làm gì.",
+      "moment": "Khi một giám khảo nhập chỉ số của riêng họ, họ cần thấy Noa tự quyết định, nhưng một bản demo cố định chỉ chứng minh nó phát một cuộn băng.",
+      "hmw": "Làm thế nào để chúng ta cho bất kỳ ai thử các quy tắc bằng số liệu của riêng họ và thấy lý do của từng quyết định?"
+    }
+  },
+  "judgePath": {
+    "start": "Bắt đầu lộ trình cho ban giám khảo",
+    "beatOf": "Phần {{n}} trên {{total}}",
+    "next": "ca tiếp theo sắp bắt đầu",
+    "pain": "Vấn đề",
+    "magic": "Điều kỳ diệu",
+    "done": "Đã kết thúc lộ trình cho ban giám khảo.",
+    "doneNext": "Mở “Dành cho ban giám khảo” để xem số liệu, các quy tắc và kế hoạch thí điểm.",
+    "beats": {
+      "0": {
+        "title": "Gây ấn tượng trước: Khang, một lần chạm",
+        "pain": "Một lời nhắc chung chung, bị vuốt bỏ. Hai năm sau: nguy cơ nhồi máu cơ tim hoặc đột quỵ vẫn chưa được kiểm tra.",
+        "magic": "Một tin nhắn nói về chính bố anh, một khung giờ thứ Bảy gần nhà, một lần chạm để đặt lịch."
+      },
+      "1": {
+        "title": "Cả gia đình, một hộ chiếu",
+        "pain": "Sáu nơi mỗi nơi giữ một mảnh; không ai thấy cả gia đình.",
+        "magic": "Một hộ chiếu và một điểm số; mỗi người được tiếp cận theo cách riêng, mỗi người một lần chạm."
+      },
+      "2": {
+        "title": "Cơn đột quỵ ban đêm",
+        "pain": "Một mình ban đêm, nói lắp, gia đình đang ngủ.",
+        "magic": "Noa nghe thấy sự thay đổi, hỏi thăm, gọi 998 và gửi hồ sơ trước khi xe cấp cứu đến."
+      }
+    }
+  },
+  "noa": {
+    "title": "No One Alone",
+    "tabs": "Chọn chế độ xem",
+    "famRecord": "Hồ sơ tổng hợp · 6 nơi, 8 người",
+    "booked": "đã đặt lịch {{slot}}",
+    "heart": "Nguy cơ tim mạch 10 năm {{pct}}",
+    "clinicView": "Góc nhìn phòng khám",
+    "lvl": {
+      "due": "đến hạn",
+      "amber": "vàng",
+      "red": "đỏ"
+    },
+    "bookingOffered": "Đã gợi ý đặt lịch",
+    "itemSupport": "{{item}} · hỗ trợ: {{enabler}}",
+    "clinicsWait": "Phòng khám chỉ thấy lượt khám sau khi gia đình đặt lịch. Noa không bao giờ chia sẻ hộ chiếu sức khỏe khi chưa có sự đồng ý.",
+    "results": "Kết quả · {{hosp}}",
+    "routedTo": "Noa Insight đã chuyển đến",
+    "passport": "Hộ chiếu sức khỏe gia đình",
+    "why": "Lý do",
+    "waitingResult": "Đang chờ kết quả.",
+    "worklist": "Danh sách công việc · {{team}}",
+    "clinic": "phòng khám",
+    "twoWeeks": "2 tuần",
+    "accepted": "đã tiếp nhận",
+    "acceptReferral": "Tiếp nhận giấy giới thiệu",
+    "nothingToRefer": "Không cần giới thiệu: kết quả bình thường.",
+    "whoAge": "{{full}} · {{age}}",
+    "now": "Bây giờ",
+    "today": "Hôm nay",
+    "nameRule": "{{name}} · quy tắc {{rule}}",
+    "nothingFrom": "Chưa có gì từ {{n}}. Bệnh viện chỉ nhận thông tin khi có việc cần đến họ.",
+    "preArrival": "Gói thông tin trước khi đến",
+    "booking": "Đặt lịch",
+    "referral": "Giấy giới thiệu",
+    "updatesAppear": "Cập nhật sẽ hiện ở đây khi đội ngũ ghi nhận.",
+    "acceptAct": "Tiếp nhận và xử lý",
+    "noAlertOnTarget": "Không có cảnh báo: chỉ số đạt mục tiêu.",
+    "noAlertWaiting": "Không có cảnh báo: đang chờ chỉ số hôm nay.",
+    "reportSent": "Đã gửi báo cáo tháng cho Sở Y tế.",
+    "reportReady": "Báo cáo tháng đã sẵn sàng để gửi.",
+    "sharedRecord": "Hồ sơ chia sẻ · {{full}}",
+    "medicines": "Thuốc",
+    "history": "Lịch sử",
+    "thisCase": "Trường hợp này",
+    "dohTitle": "Sở Y tế · {{title}} · Tháng 10 năm 2026 · ẩn danh",
+    "pathways": "lộ trình",
+    "fictional": "Số liệu hư cấu dùng cho bản demo. Người này được tính là một trường hợp ẩn danh.",
+    "waitingReports": "Đang chờ báo cáo tháng từ các bệnh viện."
+  },
+  "db": {
+    "title": "Cơ sở dữ liệu demo",
+    "copy": "Sao chép bảng dạng JSON",
+    "copied": "Đã sao chép",
+    "copyNo": "Không được phép sao chép ở đây",
+    "tables": "Các bảng dữ liệu",
+    "tableLabel": "Bảng {{table}}",
+    "none": "Chưa có dòng nào."
+  },
+  "log": {
+    "title": "Nhật ký API và sự kiện",
+    "note": "Những gì từng tác nhân và hệ thống đã làm, mới nhất ở trên cùng. Thời gian theo đồng hồ của ca."
+  },
+  "judges": {
+    "title": "Dành cho ban giám khảo",
+    "intro": "Cùng một ca chạy thực tế, đối chiếu với các tiêu chí chấm điểm. Mọi thứ ở đây đều được tính từ bản demo bạn có thể chạy; không có gì nhập tay. Toàn bộ dữ liệu là hư cấu.",
+    "criteria": "Tiêu chí chấm điểm",
+    "criteriaFor": "Tiêu chí chấm điểm mà nội dung này đáp ứng",
+    "pathTitle": "Lộ trình cho giám khảo: khoảng 3 phút, gây ấn tượng ngay từ đầu",
+    "questionsTitle": "Sáu câu hỏi và lời đáp",
+    "briefTitle": "Mỗi ca trong một câu",
+    "kpiTitle": "Những gì một dự án thí điểm sẽ đo, tính trực tiếp",
+    "wrongTitle": "Điều gì xảy ra khi Noa sai",
+    "pilotTitle": "Lộ trình thí điểm",
+    "demoData": "Dữ liệu demo",
+    "proposal": "Đề xuất",
+    "openCase": "Mở ca này"
+  },
+  "criteria": {
+    "impact": "Tác động sức khỏe và tính phù hợp lâm sàng",
+    "tech": "Chiều sâu kỹ thuật và kiến trúc",
+    "working": "Giải pháp hoạt động được và chất lượng demo",
+    "safety": "AI có trách nhiệm, an toàn và quản trị dữ liệu",
+    "scale": "Khả năng mở rộng",
+    "deploy": "Mức độ sẵn sàng triển khai",
+    "commercial": "Tính khả thi thương mại và lộ trình thí điểm"
+  },
+  "questions": {
+    "who": {
+      "q": "Dành cho ai?",
+      "a": "Những người có nguy cơ đang tăng nhưng vẫn cảm thấy khỏe, như Khang, 47 tuổi, hút thuốc, huyết áp tăng dần, mẹ từng bị đột quỵ và bố bị nhồi máu cơ tim năm 62 tuổi, cùng những người thân, con cái và cha mẹ lớn tuổi trong gia đình. Ngoài ra còn có các phòng khám và Sở Y tế phục vụ họ.",
+      "link": "Xem cả gia đình"
+    },
+    "agent": {
+      "q": "Vì sao là tác nhân chứ không phải chatbot?",
+      "a": "Chatbot chờ được hỏi. Chín tác nhân theo dõi các tín hiệu, áp dụng quy tắc bạn đọc được, hành động (đặt lịch, gọi điện, chuyển tuyến) và bàn giao kèm nhật ký; con người quyết định mọi bước lâm sàng.",
+      "link": "Xem chín tác nhân"
+    },
+    "e2e": {
+      "q": "Có chạy trọn vẹn từ đầu đến cuối không?",
+      "a": "Có: tín hiệu, tin nhắn cá nhân hóa, đặt lịch, kết quả, giới thiệu và báo cáo cho Sở Y tế, trên cả mười ca, với cơ sở dữ liệu và nhật ký sự kiện bạn có thể mở xem.",
+      "link": "Chạy lộ trình giám khảo"
+    },
+    "wrong": {
+      "q": "Nếu Noa sai thì sao?",
+      "a": "Các quy tắc được hiển thị rõ và bác sĩ phê duyệt từng bước lâm sàng; câu “chưa phải lúc này” được tôn trọng trong 3 tháng và mọi hành động đều có trong nhật ký kiểm toán. Dữ liệu chỉ được chia sẻ khi có sự đồng ý.",
+      "link": "Xem cách kiểm soát"
+    },
+    "deploy": {
+      "q": "Triển khai cần những gì?",
+      "a": "Kết nối Malaffi, nguồn dữ liệu IFHAS, lưu trữ trong nước theo quy định của Sở Y tế, và bác sĩ duyệt từng kịch bản và quy tắc.",
+      "link": "Xem danh sách triển khai"
+    },
+    "next": {
+      "q": "Bước tiếp theo là gì?",
+      "a": "Một dự án thí điểm 3 đến 9 tháng (đề xuất): 2 trung tâm sức khỏe gia đình và 1 bệnh viện, khoảng 300 gia đình quá hạn hoặc chưa từng sàng lọc, so sánh với nhóm chỉ nhắc nhở.",
+      "link": "Xem kế hoạch thí điểm"
+    }
+  },
+  "kpi": {
+    "intro": "Từ ca đang hiển thị: {{person}}. Nhấn “Chạy giúp tôi” và xem các con số được điền dần; chỉ số KPI không áp dụng cho loại ca này sẽ được ghi rõ.",
+    "ratio": "{{a}} trên {{b}} · {{pct}}%",
+    "days": {
+      "label": "Số ngày từ lời mời đến khi đặt lịch",
+      "note": "Đặt lịch ngay khi mở lời mời; danh sách nhắc nhở mất hàng tuần (không đo ở đây)."
+    },
+    "minutes": "{{v}} phút",
+    "wait": "Chưa đạt tới",
+    "na": "Không áp dụng cho ca này",
+    "allCases": "Cả mười ca",
+    "casesN": "{{n}} ca được tính",
+    "pool": "Chạy cả mười ca và gộp số liệu",
+    "poolClear": "Xóa",
+    "disclaimer": "Dữ liệu demo từ một lần chạy hư cấu cho mỗi ca. Đây là các thước đo mà một dự án thí điểm sẽ báo cáo, không phải kết quả thực tế.",
+    "screened": {
+      "label": "Người có nguy cơ tăng đã hoàn tất sàng lọc",
+      "note": "Một kết quả được ghi vào cơ sở dữ liệu demo sau khi đặt lịch."
+    },
+    "barriers": {
+      "label": "Rào cản đã được giải quyết",
+      "note": "Các cảnh báo và câu hỏi đang mở đã kết thúc bằng một lịch hẹn, một bước chăm sóc hoặc lựa chọn của chính người đó."
+    },
+    "to998": {
+      "label": "Số phút từ cảnh báo đến cuộc gọi 998",
+      "note": "Từ kiểm tra giọng nói (hoặc lần đo lại thấp thứ hai) đến cuộc gọi, theo đồng hồ của hệ thống."
+    },
+    "teach": {
+      "label": "Nhắc lại đúng ngay lần đầu",
+      "note": "Người dùng nhắc lại đúng hướng dẫn mà không cần giải thích lần thứ hai."
+    },
+    "care": {
+      "label": "Kết quả đã đến được khâu chăm sóc",
+      "note": "Các kết quả bị gắn cờ đã có giấy giới thiệu hoặc hoàn tất một bước tại bệnh viện."
+    }
+  },
+  "wrong": {
+    "allRules": "Đọc mọi quy tắc Noa áp dụng",
+    "rulesSafety": "Lưới an toàn, R1 đến R12",
+    "rulesPrevention": "Phòng ngừa và sàng lọc, P1 đến P9",
+    "rulesFamily": "Hộ chiếu gia đình, điều gì kích hoạt từng cảnh báo",
+    "colRule": "Quy tắc",
+    "colWhen": "Khi nào",
+    "colThen": "Thì",
+    "rules": {
+      "t": "Quy tắc được hiển thị rõ",
+      "d": "Mỗi quyết định đều nêu quy tắc của nó (R, P hoặc F) và hiển thị phép kiểm tra “đúng hành động, đúng thời điểm?”. Không có điểm số ẩn nào."
+    },
+    "human": {
+      "t": "Con người quyết định mọi bước",
+      "d": "Đội ngũ chăm sóc tiếp nhận cảnh báo, bác sĩ gia đình duyệt giấy giới thiệu, người dùng chọn khung giờ. Noa chỉ đề xuất; không bao giờ chẩn đoán, kê đơn hay đổi liều thuốc."
+    },
+    "standdown": {
+      "t": "Có thể dừng lại",
+      "d": "Một câu trả lời rõ ràng sẽ kết thúc cảnh báo sớm. Nhịp tim nhanh khi vận động, hoặc không có gì đáp ứng quy tắc, nghĩa là không ai bị đánh thức (R12)."
+    },
+    "notnow": {
+      "t": "“Chưa phải lúc này” được tôn trọng",
+      "d": "Nếu người dùng chưa muốn lúc này, sẽ không nhắc thêm trong 3 tháng và cánh cửa vẫn luôn mở (P8)."
+    },
+    "audit": {
+      "t": "Mọi thứ đều có trong nhật ký kiểm toán",
+      "d": "Mỗi hành động, của tác nhân hay của con người, đều được ghi vào bảng kiểm toán kèm ai làm, làm gì và khi nào.",
+      "link": "Mở bảng kiểm toán"
+    },
+    "consent": {
+      "t": "Cổng đồng ý",
+      "d": "Không có gì được chia sẻ ngoài phạm vi người dùng đã chọn; kế hoạch chỉ gửi đến những người trong danh sách của họ.",
+      "link": "Mở bảng đồng ý"
+    },
+    "analyst": {
+      "t": "Nhà phân tích không bao giờ thấy tên",
+      "d": "Báo cáo tháng gửi Sở Y tế chỉ gồm các số đo; người này được tính là một trường hợp ẩn danh.",
+      "link": "Mở góc nhìn Chính phủ"
+    },
+    "where": {
+      "t": "Dữ liệu nằm ở đâu, nói thẳng",
+      "d": "Bản demo chạy dữ liệu hư cấu trên Google Cloud (asia-southeast1). Một dự án thí điểm sẽ tuân theo quy định lưu trữ của Sở Y tế, tức là trong nước."
+    }
+  },
+  "pilot": {
+    "cohortLab": "Nhóm thí điểm đề xuất",
+    "cohort": "Khoảng 300 gia đình quá hạn hoặc chưa từng sàng lọc theo IFHAS, tại 2 trung tâm sức khỏe gia đình và 1 bệnh viện, theo dõi trong 3 đến 9 tháng và so sánh với nhóm chỉ nhắc nhở.",
+    "cohortWhere": "Đây là đề xuất để thảo luận với các trung tâm, không phải kế hoạch đã thống nhất.",
+    "whyLab": "Vì sao chọn nhóm này",
+    "why": {
+      "risk": "Khang, 47 tuổi, rất phù hợp: hút thuốc, huyết áp tăng dần và BMI 29, nguy cơ tim mạch 18%, mẹ bị đột quỵ và rung nhĩ năm 77 tuổi, bố bị nhồi máu cơ tim năm 62 tuổi, chưa từng sàng lọc.",
+      "find": "Các gia đình quá hạn và chưa từng sàng lọc đã có sẵn trong hồ sơ của chương trình, nên có thể tìm ra nhóm này mà không cần xét nghiệm mới.",
+      "small": "Ba địa điểm giúp quy mô đủ nhỏ để bác sĩ tự xem xét mọi kết quả bị gắn cờ.",
+      "review": "Quy tắc IFHAS trong bản demo mời sàng lọc người trưởng thành Emirati từ 18 đến 75 tuổi, nên nhóm này không cần thêm quy tắc đủ điều kiện mới."
+    },
+    "kpiLab": "Mục tiêu đề xuất, cần thống nhất với các phòng khám",
+    "kpi": {
+      "screened": "Tỷ lệ người được mời hoàn tất sàng lọc trong vòng 30 ngày, so với mức nền đo ở tuần 1 và 2.",
+      "days": "Số ngày từ lời mời đến khi đặt lịch, trung vị.",
+      "barriers": "Tỷ lệ người chưa phản hồi nhận được một câu hỏi và một câu trả lời từ Noa.",
+      "care": "Kết quả bị gắn cờ đến đúng đội ngũ trong vòng 2 tuần như quy tắc cam kết.",
+      "teach": "Nhắc lại đúng ngay lần đầu.",
+      "safe": "Quyết định lâm sàng được đưa ra mà không có bác sĩ: không có."
+    },
+    "needsLab": "Triển khai cần những gì",
+    "needs": {
+      "malaffi": "Kết nối Malaffi, để Noa đọc hồ sơ dùng chung khi có sự đồng ý của người dùng.",
+      "ifhas": "Nguồn dữ liệu IFHAS, để biết ai đến hạn và ai quá hạn.",
+      "hosting": "Lưu trữ trong nước theo quy định của Sở Y tế.",
+      "signoff": "Bác sĩ duyệt từng kịch bản và quy tắc trước khi sử dụng.",
+      "language": "Rà soát từng tin nhắn bởi người bản ngữ tiếng Ả Rập và tiếng Anh."
+    },
+    "timeLab": "Tiến độ",
+    "time": "Tháng 0 đến 3: chuẩn bị, môi trường thử nghiệm của DoH và đánh giá đạo đức. Tháng 3 đến 9: thí điểm với khoảng 300 gia đình, so sánh với nhóm chỉ nhắc nhở. Tháng 9 đến 12: đánh giá độc lập. Năm thứ 2: thêm trung tâm và chương trình.",
+    "seeCase": "Xem ca của Khang"
+  },
+  "nextbar": {
+    "step": "Bước {{n}} trên {{total}} · {{title}}",
+    "stepOnly": "Bước {{n}} · {{title}}",
+    "next": "Bước tiếp theo: {{title}}",
+    "working": "Noa đang xử lý…",
+    "done": "Xong. Hãy chọn ca khác ở trên.",
+    "backAria": "Quay lại một bước",
+    "nextBtn": "Tiếp",
+    "hint": {
+      "fam": "{{who}}: {{act}}",
+      "passport": "Xem hộ chiếu",
+      "barrier": "Trả lời Noa Voice: vì sao chưa?",
+      "playNight": "Bắt đầu đêm: phát các số đo nhịp tim",
+      "play": "Bắt đầu: phát các số đo nhịp tim",
+      "watching": "Noa Guardian đang theo dõi các số đo…",
+      "answer": "Trả lời câu hỏi của Noa",
+      "speech": "Kiểm tra giọng nói: chạm vào micro và đọc câu, hoặc nhấn Tiếp để dùng mẫu",
+      "finish": "Hoàn tất bước này",
+      "kind": {
+        "tl": "Xem điều gì xảy ra tiếp theo",
+        "btn": "Thực hiện bước này",
+        "teach": "Trả lời phần nhắc lại",
+        "plan": "Gửi kế hoạch",
+        "recheck": "Gửi lần đo lại",
+        "daily": "Gửi kiểm tra hôm nay",
+        "accept": "Tiếp nhận với vai trò đội chăm sóc",
+        "report": "Gửi báo cáo cho Sở",
+        "result": "Gửi kết quả",
+        "refer": "Tiếp nhận giấy giới thiệu",
+        "famresult": "Gửi các kết quả"
+      }
+    }
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "mapChip": "Chạm vào ghim để xem chi tiết",
+  "thursday": {
+    "title": "Thứ Năm, từng giờ một",
+    "meta": "Nhiệt độ ngoài trời so với mức nóng trong nhà của bà",
+    "ariaLabel": "Nhiệt độ ngoài trời Thứ Năm đạt đỉnh 38 độ lúc 13:00; trong nhà sẽ lên tới 34 độ khi máy lạnh hỏng; trợ lý đưa Mai đến phòng mát của majlis cộng đồng từ 11:00 đến 16:00"
+  },
+  "air": {
+    "title": "Không khí, bụi và độ ẩm",
+    "meta": "Dự báo 7 ngày",
+    "columns": [
+      "Ngày",
+      "Chất lượng không khí",
+      "PM2.5",
+      "Phấn hoa",
+      "Khói",
+      "Lời khuyên"
+    ]
+  },
+  "newsFilterLabel": "Bộ lọc tin tức",
+  "severity": {
+    "act": {
+      "color": "#d9443f",
+      "label": "Hành động"
+    },
+    "aware": {
+      "color": "#c88a05",
+      "label": "Lưu ý"
+    },
+    "help": {
+      "color": "#1fb39c",
+      "label": "Hữu ích"
+    },
+    "done": {
+      "color": "#56706e",
+      "label": "Đã xử lý"
+    }
+  },
+  "newsCategory": {
+    "All": "Tất cả",
+    "Health": "Sức khỏe",
+    "Safety": "An toàn",
+    "Weather": "Thời tiết",
+    "Community": "Cộng đồng",
+    "Transport": "Giao thông"
+  },
+  "newsAge": "{{age}} trước"
+}

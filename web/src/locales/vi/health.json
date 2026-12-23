@@ -1,0 +1,140 @@
+{
+  "goals": {
+    "title": "Mục tiêu hôm nay",
+    "meta": "Đặt cùng bác sĩ gia đình của bà",
+    "of": "trên {{goal}} {{unit}}"
+  },
+  "hr": {
+    "title": "Nhịp tim trong ngày qua",
+    "meta": "Nhịp mỗi phút",
+    "ariaLabel": "Nhịp tim trong 24 giờ: 55 đến 62 khi ngủ với hai cảnh báo nhịp không đều lúc 02:14 và 03:40, đỉnh 112 khi đi bộ buổi sáng",
+    "asleep": "đang ngủ",
+    "legend": [
+      {
+        "color": "#ef6a5e",
+        "label": "Nhịp tim"
+      },
+      {
+        "color": "rgba(239,106,94,.12)",
+        "label": "Dải thấp nhất–cao nhất"
+      },
+      {
+        "color": "#c2417a",
+        "label": "Cảnh báo nhịp tim không đều",
+        "round": true
+      },
+      {
+        "color": "#1fb39c",
+        "label": "Đi bộ",
+        "round": true
+      }
+    ]
+  },
+  "hypno": {
+    "title": "Giấc ngủ đêm qua",
+    "ariaLabel": "Các giai đoạn giấc ngủ: 6 lần thức giấc, 52 phút ngủ sâu, 52 phút ngủ REM"
+  },
+  "mood": {
+    "title": "Tâm trạng, 2 tuần qua",
+    "meta": "Từ những lần bà chạm chọn và giọng nói của bà",
+    "ariaLabel": "Tâm trạng trong 14 ngày, phần lớn dễ chịu, giảm vào hai ngày nóng, cao nhất vào những ngày có nhóm đi bộ",
+    "top": "Dễ chịu",
+    "bottom": "Khó chịu",
+    "hot": "nóng",
+    "walk": "đi bộ"
+  },
+  "steps": {
+    "title": "Số bước chân, 2 tuần qua",
+    "meta": "Mục tiêu 3,500",
+    "ariaLabel": "Số bước chân trong 14 ngày, đạt mục tiêu 7 ngày",
+    "goal": "mục tiêu 3,500",
+    "axisK": "{{n}}k"
+  },
+  "bp": {
+    "title": "Huyết áp, 2 tuần qua",
+    "meta": "Số đo buổi sáng và buổi tối",
+    "ariaLabel": "Huyết áp tâm thu buổi sáng tăng từ 134 lên 146 và buổi tối từ 128 lên 139 trong 14 ngày",
+    "legend": [
+      {
+        "color": "#c88a05",
+        "label": "Tâm thu buổi sáng"
+      },
+      {
+        "color": "#5a7fe0",
+        "label": "Tâm thu buổi tối"
+      },
+      {
+        "color": "rgba(31,179,156,.15)",
+        "label": "Mục tiêu dưới 135"
+      }
+    ]
+  },
+  "days": {
+    "today": "hôm nay",
+    "ago": "{{n}} ngày"
+  },
+  "src": {
+    "goals": {
+      "source": "Đồng hồ",
+      "time": "Hôm nay 15:08"
+    },
+    "hr": {
+      "source": "Đồng hồ",
+      "time": "Hôm nay 15:08"
+    },
+    "hypno": {
+      "source": "Đồng hồ",
+      "time": "Hôm nay 06:02"
+    },
+    "mood": {
+      "source": "Hỏi thăm bằng giọng nói và ứng dụng",
+      "time": "Hôm nay 13:02"
+    },
+    "steps": {
+      "source": "Đồng hồ và điện thoại",
+      "time": "Hôm nay 15:08"
+    },
+    "bp": {
+      "source": "Máy đo huyết áp",
+      "time": "Hôm nay 07:12"
+    },
+    "groups": [
+      {
+        "source": "Đồng hồ",
+        "time": "Hôm nay 15:08"
+      },
+      {
+        "source": "Đồng hồ và ứng dụng ECG",
+        "time": "Hôm nay 15:08"
+      },
+      {
+        "source": "Đồng hồ và điện thoại",
+        "time": "Hôm nay 15:08"
+      },
+      {
+        "source": "Điện thoại và cảm biến trong nhà",
+        "time": "Hôm nay 15:00"
+      },
+      {
+        "source": "Đồng hồ",
+        "time": "Hôm nay 06:02"
+      },
+      {
+        "source": "Noa hỏi thăm bằng giọng nói và điện thoại",
+        "time": "Hôm nay 13:02"
+      },
+      {
+        "source": "Cân thông minh và hỏi thăm bằng giọng nói",
+        "time": "Hôm nay 07:40"
+      },
+      {
+        "source": "Đồng hồ, TV và hỏi thăm bằng giọng nói",
+        "time": "Hôm nay 15:00"
+      },
+      {
+        "source": "Hộp thuốc và máy đo huyết áp",
+        "time": "Hôm nay 08:05"
+      }
+    ]
+  }
+}

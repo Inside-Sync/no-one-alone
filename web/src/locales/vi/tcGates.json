@@ -1,0 +1,152 @@
+{
+  "gates": {
+    "title": "Các lớp kiểm tra an toàn trước khi Noa hành động",
+    "ruleTip": "Bảng quy tắc đã công bố của Noa: mọi quyết định đều nêu quy tắc đã dùng",
+    "label": "Các lớp kiểm tra an toàn mà ca này đi qua, theo thứ tự",
+    "plain": {
+      "urgentSkipped": "Khẩn cấp: bỏ qua hàng chờ",
+      "humanWaiting": "Đang chờ một người phê duyệt"
+    },
+    "name": {
+      "consent": "Đồng ý",
+      "data": "Dữ liệu đầy đủ",
+      "urgent": "Bỏ qua khi khẩn cấp",
+      "rule": "Quyết định theo quy tắc",
+      "human": "Con người phê duyệt"
+    },
+    "status": {
+      "pass": "Đạt",
+      "hold": "Tạm dừng",
+      "pending": "Chưa tới",
+      "bypassed": "Đã bỏ qua"
+    },
+    "consent": {
+      "pass": "Có {{n}} bản ghi đồng ý. Không có gì được chia sẻ ngoài phạm vi đó.",
+      "none": "Chưa có sự đồng ý nào, nên không có gì được chia sẻ.",
+      "nobody": "Chưa chọn ai được xem kế hoạch, nên kế hoạch vẫn được giữ kín."
+    },
+    "data": {
+      "pass": "Mọi đầu vào đều có và nằm trong phạm vi hợp lý.",
+      "passWarn_one": "Đầu vào dùng được. Có {{count}} cảnh báo cần đọc bên dưới.",
+      "passWarn_other": "Đầu vào dùng được. Có {{count}} cảnh báo cần đọc bên dưới.",
+      "hold": "{{first}}",
+      "holdMore": "{{first}} (còn {{n}} mục cần sửa.)"
+    },
+    "urgent": {
+      "pending": "Noa chưa tìm thay đổi đột ngột nào.",
+      "check": "Noa đang kiểm tra thay đổi đột ngột: đang chờ kiểm tra giọng nói.",
+      "bypassed": "Quy tắc khẩn cấp {{rule}}: bỏ qua quy trình thường và ưu tiên gọi cấp cứu.",
+      "bypassedFam": "Đang có một cảnh báo đỏ: cảnh báo này được ưu tiên hơn hàng chờ thường.",
+      "pass": "Không có thay đổi đột ngột: quy trình thường tiếp tục."
+    },
+    "rule": {
+      "pending": "Chưa có quyết định.",
+      "check": "Đang chờ kiểm tra giọng nói và câu trả lời trước khi có thể áp dụng quy tắc.",
+      "ask": "Đang chờ câu trả lời của người dùng trước khi có thể áp dụng quy tắc.",
+      "pass": "{{rule}}: {{name}}",
+      "fam": "{{n}} cảnh báo được các quy tắc đưa ra."
+    },
+    "human": {
+      "pending": "Chưa có gì cần xác nhận.",
+      "none": "Không có hành động nào được đưa ra, nên không ai cần xác nhận.",
+      "hold": "Đang chờ đội ngũ chăm sóc tiếp nhận (bước {{n}}).",
+      "holdEm": "Cuộc gọi 998 không chờ phê duyệt. Đội ngũ chăm sóc phê duyệt kế hoạch theo dõi ở bước {{n}}.",
+      "bypassEm": "Không bắt buộc cho cuộc gọi 998. Việc phê duyệt áp dụng cho kế hoạch theo dõi.",
+      "holdFam": "Đang chờ một người đặt lịch hoặc tiếp nhận.",
+      "pass": "Một người hoặc đội ngũ chăm sóc đã tiếp nhận hành động này."
+    }
+  },
+  "prov": {
+    "legend": "Nguồn gốc của thông tin này",
+    "onCard": "Trên thẻ này",
+    "col": "Nguồn",
+    "homeReadings": "Số đo từ đồng hồ, cảm biến và từ chính người dùng",
+    "observed": {
+      "label": "Quan sát được",
+      "desc": "Đọc từ cảm biến, hồ sơ, hoặc do một người nhập"
+    },
+    "calculated": {
+      "label": "Được tính",
+      "desc": "Được tính ra từ một quy tắc hoặc công thức"
+    },
+    "prepared": {
+      "label": "Văn bản soạn sẵn",
+      "desc": "Nội dung do nhóm viết và kiểm tra trước bản demo. Chỉ để giải thích, không bao giờ quyết định"
+    },
+    "ai": {
+      "label": "Do AI viết",
+      "desc": "Nội dung do mô hình AI viết trực tiếp. Chỉ để giải thích, không bao giờ quyết định"
+    },
+    "clinician": {
+      "label": "Bác sĩ đã xác nhận",
+      "desc": "Một bác sĩ hoặc đội ngũ chăm sóc đã chấp thuận"
+    }
+  },
+  "cardProv": {
+    "home": {
+      "observed": "số đo và câu trả lời",
+      "calculated": "điểm giọng nói và quyết định theo quy tắc"
+    },
+    "passport": {
+      "observed": "tuổi, số tuần quá hạn, hồ sơ gia đình",
+      "calculated": "việc đến hạn và quy tắc áp dụng"
+    },
+    "famhub": {
+      "observed": "hồ sơ cá nhân và dữ liệu liên kết",
+      "calculated": "dự báo tim mạch và các hành động tiếp theo"
+    },
+    "tl": {
+      "calculated": "các bước được thực hiện theo quy tắc"
+    },
+    "btn": {
+      "clinician": "hành động của đội ngũ bệnh viện"
+    },
+    "teach": {
+      "prepared": "lời giải thích và câu hỏi",
+      "ai": "lời giải thích và câu hỏi",
+      "calculated": "kiểm tra nhắc lại"
+    },
+    "recheck": {
+      "observed": "số đo mới",
+      "calculated": "quy tắc đo lại và nâng mức cảnh báo"
+    },
+    "daily": {
+      "observed": "số đo và câu trả lời bằng giọng nói",
+      "calculated": "điểm số và quy tắc"
+    },
+    "accept": {
+      "clinician": "sự tiếp nhận của đội ngũ chăm sóc",
+      "calculated": "cảnh báo"
+    },
+    "result": {
+      "observed": "kết quả đã nhập",
+      "calculated": "nơi kết quả được chuyển đến"
+    },
+    "famresult": {
+      "observed": "các kết quả đã nhập",
+      "calculated": "nơi từng kết quả được chuyển đến"
+    },
+    "refer": {
+      "clinician": "giấy giới thiệu đã được tiếp nhận",
+      "calculated": "tuyến chuyển"
+    },
+    "report": {
+      "calculated": "các số đo hằng tháng, không có tên"
+    }
+  },
+  "usual": {
+    "label": "Điểm giọng nói hôm nay so với điểm thường ngày",
+    "today": "Hôm nay",
+    "usual": "Thường ngày",
+    "diff": "Chênh lệch",
+    "lower": "Điểm hôm nay thấp hơn {{diff}} so với mức thường ngày {{usual}} của {{n}}. Noa xem xét sự thay đổi so với mức nền của chính người đó.",
+    "higher": "Điểm hôm nay cao hơn {{diff}} so với mức thường ngày {{usual}} của {{n}}.",
+    "same": "Điểm hôm nay bằng mức thường ngày {{usual}} của {{n}}."
+  },
+  "issue": {
+    "required": "Bắt buộc",
+    "warning": "Cảnh báo",
+    "blocked": "Noa không thể chạy cho đến khi giá trị ở trên được sửa.",
+    "typed": "Giá trị chính xác"
+  }
+}

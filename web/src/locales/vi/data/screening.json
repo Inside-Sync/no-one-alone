@@ -1,0 +1,334 @@
+{
+  "screening": {
+    "cases": [
+      {
+        "id": "c1",
+        "code": "SC-101",
+        "name": "Đỗ Thu",
+        "age": 63,
+        "result": "LDL 5.3 mmol/L",
+        "step": "Đã báo",
+        "stepTone": "plain",
+        "why": "Không ai nghe máy sau 3 cuộc gọi vào các giờ khác nhau · con trai là người liên hệ",
+        "due": -93600,
+        "action": "Cử điều dưỡng cộng đồng",
+        "done": "Điều dưỡng sẽ đến thăm vào ngày mai. Noa sẽ báo bà bằng tiếng Ả Rập trước."
+      },
+      {
+        "id": "c2",
+        "code": "SC-102",
+        "name": "Đinh Tâm",
+        "age": 52,
+        "result": "HbA1c 8.1%",
+        "step": "Chuyển tuyến",
+        "stepTone": "plain",
+        "why": "Từ chối: phòng khám cách 40 phút, lái taxi đến 22:00",
+        "due": -79200,
+        "action": "Chuyển tuyến lại gần nhà hơn",
+        "done": "Đã chuyển lại đến Baniyas, Thứ Năm 20:15. Người phụ trách mới: phòng khám Baniyas."
+      },
+      {
+        "id": "c3",
+        "code": "SC-103",
+        "name": "Dương Phúc",
+        "age": 58,
+        "result": "BP 184/122",
+        "step": "Khẩn cấp",
+        "stepTone": "bad",
+        "why": "Đã gọi bác sĩ trực lúc 09:12 · đang chờ xác nhận đã liên lạc được",
+        "due": 2520,
+        "action": "Xác nhận bác sĩ đã gọi",
+        "done": "Đã xác nhận. Ông đang được khám hôm nay."
+      },
+      {
+        "id": "c4",
+        "code": "SC-104",
+        "name": "Ngô Quỳnh",
+        "age": 61,
+        "result": "FIT dương tính",
+        "step": "Bác sĩ báo trước",
+        "stepTone": "jac",
+        "why": "Kết quả có thể là ung thư: bác sĩ sẽ báo, không phải Noa",
+        "due": 18600,
+        "action": "Đặt cuộc gọi với bác sĩ",
+        "done": "Đã đặt cuộc gọi với bác sĩ lúc 16:30 hôm nay."
+      },
+      {
+        "id": "c5",
+        "code": "SC-105",
+        "name": "Vũ Hải",
+        "age": 57,
+        "result": "BP 166/104",
+        "step": "Bác sĩ",
+        "stepTone": "plain",
+        "why": "Đổi nơi cung cấp dịch vụ giữa chừng · chưa có người phụ trách",
+        "due": 259200,
+        "action": "Phân công bác sĩ",
+        "done": "Đã giao cho BS. Bùi Phương. Giữ nguyên lịch sử."
+      }
+    ],
+    "feed": {
+      "clock": 545,
+      "initial": [
+        {
+          "src": "GIỌNG NÓI · Phạm Nga",
+          "time": "09:05",
+          "text": "Đau bụng ở tuần thứ 2. Đã đặt cuộc gọi của điều dưỡng vào ngày mai."
+        },
+        {
+          "src": "XÉT NGHIỆM · Al Ain",
+          "time": "08:52",
+          "text": "Có kết quả mới của Lý Linh: HbA1c 6.9%. Đã mở ca; Noa sẽ báo cho bà trong vòng 1 ngày."
+        },
+        {
+          "src": "ỨNG DỤNG · Nguyễn Khang",
+          "time": "08:41",
+          "text": "Đã uống metformin lúc 20:14"
+        }
+      ],
+      "opened": {
+        "src": "ỨNG DỤNG · Nguyễn Khang",
+        "text": "Đã mở kế hoạch chăm sóc của ông"
+      },
+      "stream": [
+        {
+          "src": "ỨNG DỤNG · Nguyễn Khang",
+          "text": "Đã uống metformin lúc 20:14"
+        },
+        {
+          "src": "XÉT NGHIỆM · Al Ain",
+          "text": "Có kết quả mới của Lý Linh: HbA1c 6.9%. Đã mở ca; Noa sẽ báo cho bà trong vòng 1 ngày."
+        },
+        {
+          "src": "GIỌNG NÓI · Phạm Nga",
+          "text": "Đau bụng ở tuần thứ 2. Đã đặt cuộc gọi của điều dưỡng vào ngày mai."
+        },
+        {
+          "src": "PHÒNG KHÁM · Giáo dục đái tháo đường",
+          "text": "Đã nhận Nguyễn Khang, Thứ Ba 18:30."
+        },
+        {
+          "src": "GIỌNG NÓI · Nguyễn Khang",
+          "text": "Đã nhắc lại kết quả của mình: bước tiếp theo, mức khẩn và lý do đều đúng."
+        },
+        {
+          "src": "ỨNG DỤNG · Đinh Tâm",
+          "text": "Bỏ lỡ liều thứ ba. Đã thêm vào danh sách."
+        },
+        {
+          "src": "PHÒNG KHÁM · Khám mắt",
+          "text": "Thứ Năm kín 9 trên 10. Đề xuất thêm 4 suất buổi tối."
+        },
+        {
+          "src": "CA · Maria Lopez",
+          "text": "Đã đóng ca có bằng chứng: kết quả, kế hoạch và xác nhận."
+        }
+      ]
+    },
+    "steps": [
+      {
+        "label": "Báo cho người bệnh",
+        "count": 9,
+        "note": "lâu nhất 0 ngày · hạn 1 ngày",
+        "late": false
+      },
+      {
+        "label": "Kiểm tra mức độ hiểu",
+        "count": 6,
+        "note": "lâu nhất 4 ngày · hạn 3 ngày",
+        "late": true
+      },
+      {
+        "label": "Bác sĩ xác nhận",
+        "count": 14,
+        "note": "lâu nhất 6 ngày · hạn 7 ngày",
+        "late": false
+      },
+      {
+        "label": "Chuyển tuyến và đặt lịch",
+        "count": 21,
+        "note": "lâu nhất 6 ngày · hạn 5 ngày",
+        "late": true
+      },
+      {
+        "label": "Bắt đầu điều trị",
+        "count": 38,
+        "note": "lâu nhất 9 ngày · hạn 14 ngày",
+        "late": false
+      },
+      {
+        "label": "Đã đóng, tiếp tục chăm sóc",
+        "count": 98,
+        "note": "vòng chăm sóc đã đóng có bằng chứng",
+        "late": false
+      }
+    ],
+    "slots": [
+      {
+        "label": "Giáo dục đái tháo đường",
+        "booked": 12,
+        "total": 16
+      },
+      {
+        "label": "Khám mắt",
+        "booked": 9,
+        "total": 10
+      },
+      {
+        "label": "Chuyên gia dinh dưỡng",
+        "booked": 4,
+        "total": 8
+      },
+      {
+        "label": "Nội soi đại tràng",
+        "booked": 6,
+        "total": 6
+      },
+      {
+        "label": "Tim mạch",
+        "booked": 5,
+        "total": 12
+      }
+    ],
+    "suggestions": [
+      {
+        "title": "Mở thêm 4 suất khám mắt buổi tối vào Thứ Năm",
+        "note": "Đáp ứng đợt cao điểm từ 30 Nov đến 7 Dec"
+      },
+      {
+        "title": "Đề xuất nội soi đại tràng tại bệnh viện đối tác",
+        "note": "Có chỗ tuần sau, sớm hơn 2 tuần"
+      }
+    ],
+    "review": {
+      "items": [
+        {
+          "id": "r1",
+          "name": "Nguyễn Khang",
+          "age": 46,
+          "result": "HbA1c 7.4% · làm lại 7.3%",
+          "tag": "Đã hiểu",
+          "tone": "good",
+          "color": "#e07a3f"
+        },
+        {
+          "id": "r2",
+          "name": "Lý Linh",
+          "age": 41,
+          "result": "HbA1c 6.9%",
+          "tag": "Báo hôm nay",
+          "tone": "plain",
+          "color": "#7f9a99"
+        },
+        {
+          "id": "r3",
+          "name": "Vũ Hải",
+          "age": 57,
+          "result": "BP 166/104",
+          "tag": "Người phụ trách mới",
+          "tone": "warn",
+          "color": "#7f9a99"
+        }
+      ],
+      "summary": {
+        "id": "r1",
+        "rows": [
+          [
+            "Kết quả",
+            "HbA1c 7.4% (5 Nov) · làm lại 7.3% (9 Nov)"
+          ],
+          [
+            "Đã báo",
+            "5 Nov · tiếng Ả Rập · gọi thoại"
+          ],
+          [
+            "Đã hiểu",
+            "Bước tiếp theo ✓ · mức khẩn ✓ · lý do ✓"
+          ],
+          [
+            "Theo lời ông",
+            "\"Đường huyết của tôi hơi cao. Tôi cần làm lại xét nghiệm và gặp bác sĩ.\""
+          ],
+          [
+            "Câu hỏi",
+            "Ông có thể nhịn ăn trong tháng Ramadan không?"
+          ],
+          [
+            "Hồ sơ",
+            "BMI 31 · HA 138/86 · không dùng thuốc · làm việc theo ca luân phiên"
+          ],
+          [
+            "Gia đình",
+            "Bố ông bị đái tháo đường típ 2 (Health Lineage)"
+          ]
+        ],
+        "suggests": [
+          {
+            "text": "Xác nhận đái tháo đường típ 2",
+            "note": "lộ trình"
+          },
+          {
+            "text": "Chức năng thận, mỡ máu, albumin niệu",
+            "note": "xét nghiệm nền"
+          },
+          {
+            "text": "Chuyển tuyến: giáo dục về đái tháo đường, khám mắt, chuyên gia dinh dưỡng",
+            "note": "A2A"
+          },
+          {
+            "text": "Bắt đầu metformin 500 mg cùng bữa tối",
+            "note": "bác sĩ quyết định"
+          }
+        ],
+        "sent": "Kế hoạch đã gửi 12 Nov · Noa đã báo Khang bằng tiếng Ả Rập · giấy chuyển tuyến đang ở các phòng khám"
+      },
+      "otherHint": "Mở ca của Khang để xem bản tóm tắt đầy đủ dùng trong bản demo."
+    },
+    "referrals": {
+      "understood": "Bước tiếp theo ✓ · mức khẩn ✓ · lý do ✓",
+      "consent": "Chỉ chia sẻ với phòng khám này cho lần chuyển tuyến này",
+      "items": [
+        {
+          "id": "f1",
+          "name": "Nguyễn Khang, 46",
+          "to": "Giáo dục đái tháo đường",
+          "from": "BS. Tạ Ngọc",
+          "why": "Đái tháo đường típ 2 mới, đã xác nhận HbA1c 7.3%",
+          "pref": "Tiếng Ả Rập · sau 18:00 · vợ có thể tham gia",
+          "slot": "Thứ Ba 18:30 với chuyên viên nói tiếng Ả Rập",
+          "tag": "Mới"
+        },
+        {
+          "id": "f2",
+          "name": "Đinh Tâm, 52",
+          "to": "Phòng khám đái tháo đường, Baniyas",
+          "from": "Điều phối viên chăm sóc",
+          "why": "Chuyển tuyến lại: phòng khám đầu tiên bị từ chối vì quá xa",
+          "pref": "Tiếng Urdu · sau 20:00 · lái taxi",
+          "slot": "Thứ Năm 20:15, cách nhà 6 km",
+          "tag": "Chuyển tuyến lại"
+        },
+        {
+          "id": "f3",
+          "name": "Ngô Quỳnh, 61",
+          "to": "Nội soi đại tràng",
+          "from": "BS. Tạ Ngọc",
+          "why": "FIT dương tính; bác sĩ đã báo kết quả",
+          "pref": "Tiếng Anh · sáng các ngày trong tuần",
+          "slot": "Thứ Hai 08:30 tại bệnh viện đối tác, sớm hơn 2 tuần",
+          "tag": "Mới"
+        },
+        {
+          "id": "f4",
+          "name": "Vũ Hải, 57",
+          "to": "Bác sĩ gia đình (bàn giao)",
+          "from": "Danh bạ mạng lưới",
+          "why": "Đổi nơi cung cấp dịch vụ giữa chừng; cần người phụ trách mới",
+          "pref": "Tiếng Malayalam · cuối tuần",
+          "slot": "BS. Bùi Phương, Thứ Bảy 10:00",
+          "tag": "Bàn giao"
+        }
+      ]
+    }
+  }
+}

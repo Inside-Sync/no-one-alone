@@ -4,6 +4,7 @@ import type {
   ScreeningRow, SharePerson, StrengthRow,
 } from '../types'
 import i18n from '@/i18n'
+import { localName } from './mock'
 
 /**
  * Firestore wins: every field the contract stores replaces the prototype's value; everything else (copy, the
@@ -56,7 +57,10 @@ function placeOf(seed: Seed, entry: CircleEntryDoc): string {
   return cityOf(m?.timezone)
 }
 
-const nameOf = (seed: Seed, id: string) => seed.members[id]?.displayName ?? cap(id)
+const nameOf = (seed: Seed, id: string) => {
+  const n = seed.members[id]?.displayName
+  return n ? localName(id, n) : cap(id)
+}
 
 const byPriority = (seed: Seed) => [...(seed.person.circle ?? [])].sort((a, b) => a.priority - b.priority)
 
@@ -66,10 +70,11 @@ export function overlayPerson(p: Person, doc: PersonDoc): Person {
   const addr = parseAddress(doc.addressText)
   const gender = doc.sex === 'F' ? i18n.t('overlay:person.female') : doc.sex === 'M' ? i18n.t('overlay:person.male') : p.gender
   const age = doc.age ?? p.age
+  const name = localName('self', doc.displayName)
   return {
     ...p,
-    name: doc.displayName,
-    initials: initialsOf(doc.displayName),
+    name,
+    initials: initialsOf(name),
     age,
     gender,
     suburb: addr?.suburb ?? p.suburb,
@@ -150,7 +155,7 @@ export function strokeCentre(seed: Seed): { id: string; doc: HospitalDoc; distan
 export function overlayOrbit(mock: OrbitScene, seed: Seed, viewer: string): OrbitScene {
   const entries = seed.person.circle ?? []
   const hosp = strokeCentre(seed)
-  const name = firstName(seed.person.displayName)
+  const name = localName('selfShort', firstName(seed.person.displayName))
   return {
     ...mock,
     nodes: mock.nodes.map((n) => {

@@ -27,8 +27,8 @@ function diff(en: unknown, ar: unknown, path: string, out: string[]) {
   if (en && typeof en === 'object') {
     if (!ar || typeof ar !== 'object') { out.push(`${path}: object vs ${typeof ar}`); return }
     const a = Object.keys(en), b = Object.keys(ar)
-    for (const k of a) if (!b.includes(k)) out.push(`${path}.${k}: missing in ar`)
-    for (const k of b) if (!a.includes(k)) out.push(`${path}.${k}: only in ar`)
+    for (const k of a) if (!b.includes(k)) out.push(`${path}.${k}: missing in the translation`)
+    for (const k of b) if (!a.includes(k)) out.push(`${path}.${k}: only in the translation`)
     for (const k of a) if (b.includes(k)) diff((en as Record<string, unknown>)[k], (ar as Record<string, unknown>)[k], `${path}.${k}`, out)
     return
   }
@@ -37,20 +37,21 @@ function diff(en: unknown, ar: unknown, path: string, out: string[]) {
 
 const EN = load('en')
 const AR = load('ar')
+const VI = load('vi')
 
-test('en and ar have the same files', () => {
-  expect(Object.keys(AR).sort()).toEqual(Object.keys(EN).sort())
+test.each([['ar', AR], ['vi', VI]] as const)('en and %s have the same files', (_lng, other) => {
+  expect(Object.keys(other).sort()).toEqual(Object.keys(EN).sort())
   expect(Object.keys(EN).length).toBeGreaterThan(20)
 })
 
-test.each(Object.keys(EN))('%s: ar has the same keys, array lengths, non-text values and placeholders as en', (file) => {
+test.each(Object.keys(EN).flatMap((f) => [['ar', f], ['vi', f]] as const))('%s %s: same keys, array lengths, non-text values and placeholders as en', (lng, file) => {
   const out: string[] = []
-  diff(EN[file], AR[file], file, out)
+  diff(EN[file], (lng === 'ar' ? AR : VI)[file], file, out)
   expect(out).toEqual([])
 })
 
-test('no other language folders remain', () => {
-  expect(readdirSync(ROOT, { withFileTypes: true }).filter((e) => e.isDirectory()).map((e) => e.name).sort()).toEqual(['ar', 'en'])
+test('the language folders are en, ar and vi', () => {
+  expect(readdirSync(ROOT, { withFileTypes: true }).filter((e) => e.isDirectory()).map((e) => e.name).sort()).toEqual(['ar', 'en', 'vi'])
 })
 
 test('Arabic sets lang=ar and dir=rtl on the document, English restores ltr', async () => {
@@ -62,8 +63,8 @@ test('Arabic sets lang=ar and dir=rtl on the document, English restores ltr', as
   expect(document.documentElement.getAttribute('dir')).toBe('ltr')
 })
 
-/** Every `explain` id a tile carries must name an entry of `common:explain` in both languages (the lookup is by id, not by label). */
-test('tile explain ids exist in common.explain in both languages', () => {
+/** Every `explain` id a tile carries must name an entry of `common:explain` in every language (the lookup is by id, not by label). */
+test('tile explain ids exist in common.explain in every language', () => {
   const ids = new Set<string>()
   const scan = (o: unknown) => {
     if (Array.isArray(o)) o.forEach(scan)
@@ -75,21 +76,22 @@ test('tile explain ids exist in common.explain in both languages', () => {
   }
   for (const [f, d] of Object.entries(EN)) if (f.startsWith('data/')) scan(d)
   expect(ids.size).toBeGreaterThan(10)
-  for (const files of [EN, AR]) for (const id of ids) expect(Object.keys((files['common.json'] as { explain: object }).explain)).toContain(id)
+  for (const files of [EN, AR, VI]) for (const id of ids) expect(Object.keys((files['common.json'] as { explain: object }).explain)).toContain(id)
 })
 
 /**
  * overlay.ts finds rows by `key`/`condition`, not by display text. These rows must carry them, in the same place in
  * both languages, so a Firestore overlay lands on the right row whatever the language.
  */
-test('rows an overlay replaces carry the same id in en and ar', () => {
-  for (const files of [EN, AR]) {
+test('rows an overlay replaces carry the same id in every language', () => {
+  for (const files of [EN, AR, VI]) {
     const m = (files['data/margaret.json'] as { margaret: { profile: { rows: { key?: string }[] }; kpisTechnical: { key?: string }[] } }).margaret
     expect(m.profile.rows.map((r) => r.key).filter(Boolean).sort()).toEqual(['age', 'gender'])
     expect(m.kpisTechnical.map((k) => k.key).filter(Boolean)).toEqual(['restingHr'])
   }
   const idx = (files: typeof EN) => (files['data/margaret.json'] as { margaret: { profile: { rows: { key?: string }[] } } }).margaret.profile.rows.map((r) => r.key)
   expect(idx(AR)).toEqual(idx(EN))
+  expect(idx(VI)).toEqual(idx(EN))
 })
 
 /** One spelling per hospital, person and place across the Arabic files. */

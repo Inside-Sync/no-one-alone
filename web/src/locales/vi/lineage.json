@@ -1,0 +1,20 @@
+{
+  "strengthMeta": "Theo hướng dẫn chuyên môn",
+  "screeningHead": [
+    "Kiểm tra",
+    "Khoảng cách",
+    "Đến hạn",
+    ""
+  ],
+  "matrix": {
+    "title": "Ma trận bệnh lý",
+    "meta": "Tuổi khởi phát · để trống = không mắc hoặc không chia sẻ",
+    "person": "Người"
+  },
+  "consent": {
+    "title": "Chia sẻ và đồng ý",
+    "meta": "Mỗi người tự quyết định",
+    "shares": "{{person}} chia sẻ {{column}}"
+  },
+  "requested": "✓ Đã yêu cầu"
+}

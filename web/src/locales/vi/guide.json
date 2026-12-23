@@ -1,0 +1,231 @@
+{
+  "tips": {
+    "heading": "Trên màn hình này",
+    "try": "Thử:",
+    "hide": "Ẩn gợi ý",
+    "show": "Hiện gợi ý",
+    "pages": {
+      "me": {
+        "text": "Màn hình chính của riêng Mai, 11 ngày sau cơn đột quỵ. Chữ lớn, ưu tiên giọng nói, mỗi lần một việc.",
+        "try": "Trả lời một trong các thẻ ý tưởng."
+      },
+      "health": {
+        "text": "Chỉ số từ đồng hồ, máy đo huyết áp, hộp thuốc và các lần hỏi thăm bằng giọng nói hằng ngày của bà, so với mức bình thường của bà.",
+        "try": "Chạm vào một ô để xem ý nghĩa."
+      },
+      "record": {
+        "text": "Hồ sơ chăm sóc của bạn, theo sáu bước giống bệnh viện: tóm tắt, tiền sử, sàng lọc, kết quả, điều trị và theo dõi. Mỗi thẻ cho biết dữ liệu đến từ đâu và khi nào.",
+        "try": "Đi qua từng bước."
+      },
+      "treatment": {
+        "text": "Bước 5 của hồ sơ chăm sóc: kế hoạch bệnh viện gửi, gồm thuốc, bài tập, lịch hẹn và dấu hiệu cảnh báo.",
+        "try": "Chạm vào một việc trong “Thuốc và việc hôm nay” khi đã xong."
+      },
+      "around": {
+        "text": "Các rủi ro quanh nhà bà, như nắng nóng, bụi, lừa đảo và công trình đường đi, cùng việc Noa đã lên kế hoạch cho từng rủi ro.",
+        "try": "Chạm vào một ghim trên bản đồ."
+      },
+      "lineage": {
+        "text": "Đột quỵ và huyết áp cao có trong gia đình Mai. Điều này quyết định kế hoạch sàng lọc cho con trai bà, Khang.",
+        "try": "Xem các thanh mô hình gia đình."
+      },
+      "device": {
+        "text": "Điện thoại của Mai trông thế nào: hai nút lớn, phụ đề cho thính giác của bà, không cần học gì thêm.",
+        "try": "Nhấn “Nhờ giúp đỡ” để bắt đầu phát lại cảnh báo ban đêm."
+      },
+      "live": {
+        "text": "Phát lại đêm 15 October: cách Noa nhận ra dấu hiệu cảnh báo, hỏi thăm Mai và gọi cấp cứu.",
+        "try": "Nhấn Nhanh hơn, hoặc đổi người nghe điện thoại."
+      },
+      "patients": {
+        "text": "Mọi bệnh nhân mà nhóm này chăm sóc: nội trú, ngoại trú và sau khi xuất viện. Mai đứng đầu danh sách.",
+        "try": "Mở hồ sơ của Mai."
+      },
+      "overview": {
+        "text": "Toàn cảnh bệnh viện: giường bệnh và công suất, bác sĩ phụ trách từng khoa và số bệnh nhân trên mỗi bác sĩ, điều trị và hồi phục, cùng các ca cần có người xử lý.",
+        "try": "Tìm khoa đang bận nhất."
+      },
+      "loop": {
+        "text": "Mỗi kết quả sàng lọc đều có người phụ trách và hạn xử lý. Chỉ những ca bị kẹt mới đến tay người.",
+        "try": "Dùng nút hành động trên một ca bị trễ."
+      },
+      "review": {
+        "text": "Hàng đợi của bác sĩ: tóm tắt của Noa, lời của chính bệnh nhân và các bước tiếp theo được gợi ý trên một trang.",
+        "try": "Nhấn “Xác nhận và gửi kế hoạch”."
+      },
+      "referrals": {
+        "text": "Hộp thư đến của phòng khám. Các giấy giới thiệu đến kèm nguyện vọng và sự đồng ý của bệnh nhân.",
+        "try": "Chấp nhận và đặt một khung giờ."
+      },
+      "ed": {
+        "text": "Ca cấp cứu đến. Đêm 15 October, hồ sơ của Mai đã đến màn hình này trước cả xe cấp cứu.",
+        "try": "Chạy bản demo cảnh báo ban đêm để xem hồ sơ của bà đến nơi."
+      },
+      "population": {
+        "text": "Ưu tiên phòng ngừa và sàng lọc: Noa tiếp cận ai, khuyến nghị gì, tỷ lệ tham gia, dương tính giả, ca bỏ sót và hiệu chuẩn theo nhóm. Bên dưới: sức khỏe tinh thần, năng lực và hiệu quả của từng bệnh viện.",
+        "try": "Đọc bảng phân nhóm: nhóm dưới 10 người bị ẩn, và dữ liệu mỏng sẽ được ghi rõ."
+      },
+      "signals": {
+        "text": "Các tín hiệu cần quyết định, mỗi tín hiệu kèm một hành động gợi ý.",
+        "try": "Phê duyệt một trong các quyết định."
+      }
+    },
+    "family": {
+      "health": {
+        "text": "Những gì Khang thấy: chỉ dữ liệu sức khỏe mà Mai chọn chia sẻ. Mọi thứ riêng tư đều hiện khóa.",
+        "try": "Chuyển sang “Mai (ứng dụng của bà)” để so sánh."
+      },
+      "record": {
+        "text": "Hồ sơ chăm sóc của Mai như gia đình thấy, theo sáu bước giống bệnh viện, trong phạm vi bà chia sẻ.",
+        "try": "Đi qua từng bước."
+      },
+      "treatment": {
+        "text": "Bước 5: cùng kế hoạch Mai thấy, để gia đình giúp bà uống thuốc, đi bộ và đi hẹn khám.",
+        "try": "Đọc thẻ dấu hiệu cảnh báo."
+      }
+    },
+    "chart": {
+      "sum": {
+        "text": "Trang đầu của hồ sơ: lý do bệnh nhân được chăm sóc, nơi chăm sóc, khoa và bác sĩ phụ trách.",
+        "try": "Đi qua các bước: Tiền sử, Sàng lọc, Kết quả, Điều trị, Theo dõi."
+      },
+      "his": {
+        "text": "Quá trình chăm sóc trước đây ở mọi bệnh viện và phòng khám, ai giữ từng hồ sơ, tiền sử gia đình và cách Noa dùng nó trong sàng lọc.",
+        "try": "Mở một đợt khám cũ, hoặc yêu cầu các ghi chú chưa được chia sẻ."
+      },
+      "scr": {
+        "text": "Sàng lọc phát hiện gì trước khi bắt đầu chăm sóc, và vòng xử lý có được khép kín kịp thời không.",
+        "try": "Đọc “Vòng xử lý đã khép kín chưa?”."
+      },
+      "res": {
+        "text": "Mọi xét nghiệm và kết quả, được gắn nhãn bình thường, theo dõi hoặc bất thường.",
+        "try": "Xem kỹ mọi mục gắn nhãn Bất thường."
+      },
+      "tx": {
+        "text": "Những gì đã làm, theo thứ tự. Với Mai, còn có kế hoạch xuất viện gửi đến ứng dụng của bà.",
+        "try": "Làm theo các bước theo thứ tự."
+      },
+      "fu": {
+        "text": "Bệnh nhân đang ra sao ở nhà, từ dữ liệu họ chia sẻ: cờ cảnh báo, việc cần làm, ghi chú và hành động.",
+        "try": "Đánh dấu một việc theo dõi hoặc viết ghi chú."
+      }
+    }
+  },
+  "tour": {
+    "open": "Ca của Mai",
+    "label": "Hướng dẫn về ca của Mai",
+    "close": "Đóng",
+    "back": "Quay lại",
+    "next": "Tiếp",
+    "finish": "Hoàn tất",
+    "play": "Phát",
+    "try": "Thử:",
+    "steps": [
+      {
+        "title": "Gặp Mai",
+        "text": "Mai 78 tuổi và sống một mình ở Al Bateen. Mười một ngày trước, bà bị đột quỵ. Đây là ứng dụng của riêng bà: chữ lớn, ưu tiên giọng nói, mỗi lần một việc.",
+        "try": "Trả lời một trong các thẻ ý tưởng."
+      },
+      {
+        "title": "Các thiết bị của bà nhận thấy gì",
+        "text": "Đồng hồ, máy đo huyết áp, hộp thuốc và các lần hỏi thăm bằng giọng nói của bà được so với mức bình thường. Trước cơn đột quỵ, huyết áp tăng dần và nhịp tim không đều là những dấu hiệu cảnh báo sớm.",
+        "try": "Chạm vào bất kỳ ô nào để xem ý nghĩa."
+      },
+      {
+        "title": "Hồ sơ chăm sóc của bà",
+        "text": "Hồ sơ của Mai theo sáu bước giống bệnh viện: tóm tắt, tiền sử, sàng lọc, kết quả, điều trị và theo dõi. Mỗi thẻ đều cho biết nguồn và thời gian.",
+        "try": "Đi qua từng bước."
+      },
+      {
+        "title": "Điều trị của bà, nói đơn giản",
+        "text": "Bước 5 là kế hoạch của bệnh viện viết bằng lời dễ hiểu: uống thuốc có nhắc giờ, đi bộ, bài tập nói và các dấu hiệu cảnh báo.",
+        "try": "Chạm vào một việc khi đã xong."
+      },
+      {
+        "title": "An toàn tại nhà",
+        "text": "Nắng nóng, bụi, lừa đảo và công trình đường đi gần nhà bà, mỗi rủi ro đều có kế hoạch, vì bà sống một mình.",
+        "try": "Chạm vào một ghim trên bản đồ."
+      },
+      {
+        "title": "Bệnh có trong gia đình",
+        "text": "Đột quỵ và huyết áp cao có trong gia đình bà. Vì vậy con trai bà, Khang, giờ cũng đang được sàng lọc.",
+        "try": "Xem các thanh mô hình gia đình."
+      },
+      {
+        "title": "Gia đình bà thấy gì",
+        "text": "Khang, ở Al Ain, chỉ thấy những gì Mai chọn chia sẻ. Cảnh báo an toàn luôn đến với anh và anh trai của bà, Hùng.",
+        "try": "Chuyển lại sang Mai (ứng dụng của bà) để so sánh."
+      },
+      {
+        "title": "Đêm 15 October",
+        "text": "Phát lại đêm bà bị đột quỵ: nhịp tim của bà vẫn cao dù bà không cử động, và giọng nói bị lắp. Noa gọi 998 và Khang lúc 01:34, rồi gọi Hùng ngay sau đó.",
+        "try": "Nhấn Phát để xem lại."
+      },
+      {
+        "title": "Hồ sơ của bà đến trước",
+        "text": "Thuốc, dị ứng và thời điểm bà còn khỏe lần cuối đã đến đội cấp cứu trước cả xe cấp cứu.",
+        "try": "Xem các xe cấp cứu đang đến."
+      },
+      {
+        "title": "Hồ sơ bệnh nhân",
+        "text": "Mọi bệnh nhân mà nhóm này chăm sóc: nội trú, ngoại trú và sau khi xuất viện. Mai đứng đầu danh sách.",
+        "try": "Mở hồ sơ của Mai."
+      },
+      {
+        "title": "Hồ sơ bệnh nhân của bà",
+        "text": "Hồ sơ của Mai mở đầu bằng phần tóm tắt: xuất viện ngày 17 October, hiện là bệnh nhân ngoại trú, thuộc khoa đột quỵ.",
+        "try": "Đọc ca bệnh sáu bước."
+      },
+      {
+        "title": "Tiền sử của bà, ở mọi nơi",
+        "text": "Sáu đợt khám tại bốn bệnh viện và phòng khám, từ hồ sơ dùng chung. Các ghi chú chưa được chia sẻ có thể yêu cầu từ bệnh viện khác hoặc từ Mai. Việc cha và anh trai bà từng bị đột quỵ, được chia sẻ khi có sự đồng ý, đã nâng mức ưu tiên sàng lọc của bà.",
+        "try": "Yêu cầu ghi chú năm 2024 từ Capital General."
+      },
+      {
+        "title": "Sàng lọc: những tín hiệu trước đó",
+        "text": "Huyết áp tăng dần và hai cảnh báo nhịp không đều đã được phát hiện trước cơn đột quỵ. Lịch khám bác sĩ gia đình của bà được đặt vào ngày 21 October; cơn đột quỵ đến vào ngày 15. Một quy tắc mới giờ đặt hạn 3 ngày cho loại tín hiệu này.",
+        "try": "Đọc “Vòng xử lý đã khép kín chưa?”."
+      },
+      {
+        "title": "Kết quả",
+        "text": "Các phim chụp cho thấy một động mạch não bị tắc, không có chảy máu, và theo dõi tim phát hiện rung nhĩ, nhiều khả năng là nguyên nhân.",
+        "try": "Tìm dòng theo dõi tim."
+      },
+      {
+        "title": "Điều trị",
+        "text": "Điều trị tiêu huyết khối 28 phút sau khi bà đến viện, thuốc chống đông cho rung nhĩ, và kế hoạch xuất viện được gửi đến ứng dụng của bà.",
+        "try": "Cuộn đến kế hoạch xuất viện."
+      },
+      {
+        "title": "Theo dõi tại nhà",
+        "text": "Mai chia sẻ chỉ số của bà với nhóm chăm sóc. Huyết áp của bà đã cao hơn mục tiêu 5 ngày, nên Noa đã gắn cờ và bác sĩ sẽ xem lại liều của bà hôm nay.",
+        "try": "Đánh dấu “Xem lại liều perindopril”."
+      },
+      {
+        "title": "Toàn cảnh bệnh viện",
+        "text": "Số giường đang dùng, bác sĩ phụ trách từng khoa và số bệnh nhân trên mỗi bác sĩ, cùng điều trị và hồi phục theo từng bệnh.",
+        "try": "Tìm dòng đột quỵ."
+      },
+      {
+        "title": "Abu Dhabi đang thế nào",
+        "text": "Sở theo dõi sức khỏe và sự khỏe mạnh của toàn dân: tuổi thọ khỏe mạnh, sức khỏe tinh thần, vận động, béo phì, tiểu đường, kiểm soát huyết áp và các lần nhập viện có thể tránh được.",
+        "try": "So sánh từng xu hướng với mục tiêu của nó."
+      },
+      {
+        "title": "Người bệnh có hồi phục không?",
+        "text": "Hồi phục sau đột quỵ, nhồi máu cơ tim, gãy xương hông, suy tim và viêm phổi. Mai được tính ở đây tại mốc 90 ngày.",
+        "try": "Tìm thanh đột quỵ."
+      },
+      {
+        "title": "Hiệu quả của từng bệnh viện",
+        "text": "Các chỉ số tương tự cho mọi bệnh viện và trung tâm, gồm cả Corniche Stroke Centre đã điều trị cho Mai.",
+        "try": "Lọc theo Bệnh viện."
+      },
+      {
+        "title": "Từ tín hiệu đến quyết định",
+        "text": "Tín hiệu trở thành quyết định do một người phê duyệt, như các cuộc gọi giọng nói buổi tối hoặc thêm khung giờ khám.",
+        "try": "Phê duyệt một quyết định."
+      }
+    ]
+  }
+}

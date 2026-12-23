@@ -1,0 +1,4178 @@
+{
+  "people": {
+    "moza": {
+      "n": "Mai",
+      "nar": "موزة",
+      "nen": "Moza",
+      "full": "Trần Mai",
+      "call": "Bà Mai",
+      "home": "Al Bateen",
+      "f1s": "Khalid",
+      "f1": "Khang (con trai, Al Ain)",
+      "f2s": "Hùng",
+      "f2": "Hùng (em trai)",
+      "f2d": "450 m",
+      "meds": "Amlodipine 5 mg · aspirin 100 mg · atorvastatin 20 mg",
+      "hist": "Huyết áp cao (2023) · nhập viện vì mất nước (2024) · gãy cổ tay (2025)",
+      "usual": "Nhịp tim 58–64 khi ngủ · điểm giọng nói 0,94",
+      "hosp": "Corniche Stroke Centre"
+    },
+    "hessa": {
+      "n": "Hằng",
+      "nar": "حصة",
+      "nen": "Hessa",
+      "full": "Phạm Hằng",
+      "call": "Bà Hằng",
+      "home": "Khalifa City",
+      "f1s": "Saif",
+      "f1": "Sang (con trai, làm ca đêm)",
+      "f2s": "Nga",
+      "f2": "Nga (hàng xóm, giữ chìa khóa)",
+      "f2d": "60 m",
+      "meds": "Apixaban 5 mg ngày hai lần · amlodipine 5 mg · alendronate hằng tuần",
+      "hist": "Rung nhĩ (2022) · phẫu thuật đục thủy tinh thể (2023) · loãng xương (2024)",
+      "usual": "1 lần đi vệ sinh mỗi đêm · điểm giọng nói 0,92",
+      "hosp": "Capital General Hospital"
+    },
+    "saeed": {
+      "n": "Sơn",
+      "nar": "سعيد",
+      "nen": "Saeed",
+      "full": "Lê Sơn",
+      "call": "Ông Sơn",
+      "home": "Al Mushrif",
+      "f1s": "Shamsa",
+      "f1": "Sương (vợ, đang ngủ ở phòng bên cạnh)",
+      "f2s": "Đạt",
+      "f2": "Đạt (con trai)",
+      "f2d": "2 km",
+      "meds": "Insulin glargine 24 đơn vị vào ban đêm · metformin 1 g ngày hai lần",
+      "hist": "Đái tháo đường típ 2 (2011) · dùng insulin từ 2021 · chức năng thận giảm nhẹ (eGFR 52)",
+      "usual": "Đường huyết ban đêm 5–8 mmol/L · điểm giọng nói 0,95",
+      "hosp": "Capital General Hospital"
+    },
+    "mariam": {
+      "n": "Hạnh",
+      "nar": "مريم",
+      "nen": "Mariam",
+      "full": "Võ Hạnh",
+      "call": "Cô Hạnh",
+      "home": "Al Khalidiya",
+      "f1s": "Ahmed",
+      "f1": "Tâm (con trai)",
+      "f2s": "Latifa",
+      "f2": "Latifa (con gái)",
+      "f2d": "1 km",
+      "meds": "Furosemide 40 mg buổi sáng · bisoprolol 2,5 mg · ramipril 5 mg",
+      "hist": "Suy tim (2024, phân suất tống máu 35%) · nhập viện vì ứ dịch (tháng 3 năm 2026)",
+      "usual": "Cân nặng khô 61,0 kg · oxy 95–97% · điểm giọng nói 0,93",
+      "hosp": "Capital General Hospital"
+    },
+    "hind": {
+      "n": "Hà",
+      "nar": "هند",
+      "nen": "Hind",
+      "full": "Nguyễn Hà",
+      "call": "Hà",
+      "f1s": "Thảo",
+      "f1ar": "ميثاء",
+      "f1": "Thảo (mẹ, y tá làm theo ca)",
+      "f2s": "An",
+      "f2": "An (bà)",
+      "meds": "Không có",
+      "hist": "Sinh đủ tháng · đã khám lúc 15 tháng · quá hạn khám lúc 18 tháng",
+      "usual": "Tăng trưởng ở bách phân vị thứ 50",
+      "hosp": "Al Khalidiya Family Health Centre",
+      "age": "18 tháng"
+    },
+    "khalid": {
+      "n": "Khang",
+      "nar": "خالد",
+      "nen": "Khalid",
+      "full": "Nguyễn Khang",
+      "call": "Anh Khang",
+      "f1s": "An",
+      "f1ar": "آمنة",
+      "f1": "An (vợ)",
+      "f2s": "Mai",
+      "f2": "Mai (mẹ)",
+      "meds": "Không có",
+      "hist": "Không khám sức khỏe trong 4 năm, chưa từng làm IFHAS · mẹ: đột quỵ và rung nhĩ · bố: nhồi máu cơ tim năm 62 tuổi · hút medwakh",
+      "usual": "Giám sát hậu cần, làm ca dài; cảm thấy khỏe",
+      "hosp": "Al Khalidiya Family Health Centre"
+    },
+    "arjun": {
+      "n": "Kiên",
+      "nar": "أرجون",
+      "nen": "Arjun",
+      "full": "Ngô Kiên",
+      "call": "Kiên",
+      "f1s": "Quỳnh",
+      "f1ar": "بريا",
+      "f1": "Quỳnh (mẹ, mới chuyển đến Abu Dhabi 2 tháng trước)",
+      "f2s": "Vĩnh",
+      "f2": "Vĩnh (bố)",
+      "meds": "Không có",
+      "hist": "Sinh ở Kochi · đã tiêm các mũi vaccine lúc 2 tháng tuổi tại Ấn Độ",
+      "usual": "Bú tốt",
+      "hosp": "Mussafah Family Health Centre",
+      "age": "4 tháng"
+    },
+    "hamad": {
+      "n": "Hùng",
+      "nar": "حمد",
+      "nen": "Hamad",
+      "full": "Trần Hùng",
+      "call": "Ông Hùng",
+      "f1s": "Khang",
+      "f1ar": "خالد",
+      "f1": "Khang (cháu trai)",
+      "f2s": "Mai",
+      "f2": "Mai (chị gái, cách 450 m)",
+      "f2d": "450 m",
+      "meds": "Amlodipine 5 mg",
+      "hist": "Huyết áp cao · ngừng lái xe năm 2025 · sàng lọc IFHAS lần gần nhất năm 2019",
+      "usual": "Đi bộ đến nhà thờ Hồi giáo mỗi ngày",
+      "hosp": "Al Bateen Family Health Centre"
+    },
+    "amna": {
+      "n": "An",
+      "nar": "آمنة",
+      "nen": "Amna",
+      "full": "Nguyễn An",
+      "call": "Chị An",
+      "f1s": "Khang",
+      "f1ar": "خالد",
+      "f1": "Khang (chồng)",
+      "f2s": "Thảo",
+      "f2": "Thảo (con gái)",
+      "meds": "Không có",
+      "hist": "Đái tháo đường thai kỳ (2001, 2005) · HbA1c 5,9% vào tháng 3 năm 2026",
+      "usual": "Giáo viên",
+      "hosp": "Al Khalidiya Family Health Centre"
+    }
+  },
+  "questions": {
+    "fall": {
+      "q": "{{n}}, tôi cảm nhận có một cú ngã mạnh. Bạn có thể tự đứng dậy không?",
+      "a": [
+        "“Tôi ổn, tôi đứng dậy được”",
+        "“Tôi không đứng dậy được, hông tôi đau”",
+        "Không trả lời"
+      ]
+    },
+    "hypo": {
+      "q": "{{n}}, đường huyết của bạn đang thấp. Bạn có thể uống nước ép cạnh giường không?",
+      "a": [
+        "“Vâng, tôi đang uống đây”",
+        "Trả lời lú lẫn, lộn xộn",
+        "Không trả lời"
+      ]
+    },
+    "hf": {
+      "q": "{{n}}, cân nặng của bạn đang tăng. Bạn có khó thở hơn bình thường không?",
+      "a": [
+        "“Hơi khó thở. Đêm qua tôi phải kê 3 cái gối”",
+        "“Rất khó thở, dù ngồi yên”",
+        "“Tôi thấy khỏe”"
+      ]
+    },
+    "hr": {
+      "q": "{{n}}, bạn có ổn không? Tôi thấy tim bạn đang đập nhanh.",
+      "a": [
+        "“Tôi ổn, tôi chỉ không ngủ được”",
+        "Không trả lời"
+      ]
+    }
+  },
+  "rules": {
+    "R1": {
+      "when": "Nhịp tim trên 120 trong 10 phút khi không vận động",
+      "then": "Kiểm tra bằng giọng nói trong vòng 1 phút"
+    },
+    "R2": {
+      "when": "Phát hiện ngã và vẫn nằm trên sàn sau 2 phút",
+      "then": "Kiểm tra bằng giọng nói ngay"
+    },
+    "R3": {
+      "when": "Đường huyết dưới 4,0 mmol/L (dưới 3,0 là nặng)",
+      "then": "Kiểm tra bằng giọng nói ngay, dùng đường hấp thu nhanh trước"
+    },
+    "R4": {
+      "when": "Tăng 2 kg trở lên trong 3 ngày, hoặc oxy từ 92% trở xuống",
+      "then": "Kiểm tra bằng giọng nói vào sáng nay"
+    },
+    "R5": {
+      "when": "Điểm kiểm tra giọng nói dưới 0,6, hoặc không trả lời một lần kiểm tra",
+      "then": "Coi như có thể bị đột quỵ: gọi 998 ngay (kiểm tra đường huyết thấp trước)"
+    },
+    "R6": {
+      "when": "Đường huyết thấp kèm không trả lời, trả lời lú lẫn, hoặc điểm giọng nói dưới 0,6",
+      "then": "Gọi 998 ngay, hướng dẫn gia đình dùng bút glucagon"
+    },
+    "R7": {
+      "when": "Ngã kèm “không đứng dậy được” hoặc không trả lời",
+      "then": "Gọi 998 ngay; gắn cờ chụp CT sọ não nếu đang dùng thuốc chống đông"
+    },
+    "R8": {
+      "when": "Khó thở khi nghỉ, hoặc oxy dưới 90%",
+      "then": "Gọi 998 ngay"
+    },
+    "R9": {
+      "when": "Đường huyết thấp, trả lời rõ ràng, và không có dấu hiệu cấp cứu nào khác",
+      "then": "Dùng đường hấp thu nhanh tại nhà, đo lại sau 15 phút, gặp bác sĩ vào buổi sáng"
+    },
+    "R10": {
+      "when": "Tăng cân, chỉ khó thở khi nằm ngửa",
+      "then": "Y tá chuyên suy tim đến trong ngày (không gọi 998)"
+    },
+    "R11": {
+      "when": "Đã đứng dậy sau cú ngã, điểm giọng nói từ 0,6 trở lên",
+      "then": "Không cần xe cứu thương; đánh giá nguy cơ ngã trong vòng 7 ngày"
+    },
+    "R12": {
+      "when": "Không có điều nào ở trên",
+      "then": "Không cần hành động. Không ai bị đánh thức."
+    }
+  },
+  "prevention": {
+    "rules": {
+      "P1": {
+        "when": "Đủ điều kiện và đến hạn hoặc quá hạn",
+        "then": "Tìm rào cản trước: một câu hỏi, không phải thêm một lời nhắc"
+      },
+      "P2": {
+        "when": "Không đủ điều kiện cho chương trình này, hoặc không có gì đến hạn",
+        "then": "Không nói gì; hộ chiếu chỉ hiển thị những gì áp dụng"
+      },
+      "P3": {
+        "when": "“Tôi không biết là đã đến hạn”",
+        "then": "Biết việc gì đến hạn: giải thích bằng lời đơn giản, đặt lịch chỉ một chạm"
+      },
+      "P4": {
+        "when": "Giờ giấc hoặc việc đi lại không thuận tiện",
+        "then": "Dễ tiếp cận: khung giờ gần nhà ngoài giờ làm việc, hỗ trợ di chuyển, một chuyến đi cho cả gia đình"
+      },
+      "P5": {
+        "when": "Còn băn khoăn, hoặc muốn bác sĩ nữ hay ngôn ngữ khác",
+        "then": "Tiếp cận đáng tin cậy, phù hợp văn hóa"
+      },
+      "P6": {
+        "when": "“Tôi thấy khỏe, vậy sao phải xét nghiệm?”",
+        "then": "Tiếp cận cá nhân hóa: điều này có ý nghĩa gì với họ và gia đình"
+      },
+      "P7": {
+        "when": "Chỉ là quên, không có rào cản nào khác",
+        "then": "Một lời nhắc và đặt lịch một chạm là đủ"
+      },
+      "P8": {
+        "when": "Không muốn vào lúc này",
+        "then": "Tôn trọng lựa chọn: không nhắc thêm trong 3 tháng, cánh cửa vẫn luôn mở"
+      },
+      "P9": {
+        "when": "Kết quả nằm ngoài ngưỡng bình thường",
+        "then": "Chuyển đến đúng đội ngũ trong vòng 2 tuần; kết quả bình thường được đưa vào hộ chiếu"
+      },
+      "F1": {
+        "when": "Nguy cơ tim mạch từ 20% trở lên trong 10 năm (Framingham, 30–74 tuổi, chưa từng bị nhồi máu cơ tim hoặc đột quỵ)",
+        "then": "Bác sĩ xem xét trong vòng 2 tuần; bác sĩ quyết định điều trị"
+      },
+      "F2": {
+        "when": "Nguy cơ tim mạch 10–20%, chưa đo cholesterol",
+        "then": "Đo cholesterol ở lần kiểm tra tiếp theo; hiển thị kế hoạch giả định"
+      }
+    },
+    "barriers": {
+      "awareness": "“Tôi không biết là đã đến hạn”",
+      "access": "“Giờ giấc hoặc việc đi lại không thuận tiện cho chúng tôi”",
+      "trust": "“Tôi chưa chắc chắn / tôi muốn gặp bác sĩ nữ”",
+      "value": "“Tôi thấy khỏe, vậy sao phải xét nghiệm?”",
+      "forgot": "“Tôi chỉ là quên thôi”",
+      "decline": "“Lúc này tôi chưa muốn”"
+    },
+    "enablers": {
+      "awareness": {
+        "name": "Biết việc gì đến hạn",
+        "tag": "Hành trình liền mạch"
+      },
+      "access": {
+        "name": "Dễ tiếp cận và đặt lịch",
+        "tag": "Hỗ trợ tham gia"
+      },
+      "trust": {
+        "name": "Tiếp cận đáng tin cậy, phù hợp văn hóa",
+        "tag": "Tiếp cận cá nhân hóa"
+      },
+      "value": {
+        "name": "Tiếp cận cá nhân hóa",
+        "tag": "Vì sao điều này quan trọng với họ"
+      },
+      "forgot": {
+        "name": "Một lời nhắc là đủ",
+        "tag": "Không có rào cản"
+      },
+      "decline": {
+        "name": "Tôn trọng lựa chọn",
+        "tag": "Giữ trọn quyền lựa chọn"
+      }
+    },
+    "pv": {
+      "wellchild": {
+        "family": [
+          {
+            "name": "Huy, 5 tuổi",
+            "what": "Lần khám 5 tuổi",
+            "state": "hoàn tất ✓"
+          },
+          {
+            "name": "Thảo, 25 tuổi (mẹ)",
+            "what": "Sàng lọc IFHAS",
+            "state": "đến hạn"
+          },
+          {
+            "name": "Khang, 47 tuổi (ông)",
+            "what": "Sàng lọc IFHAS",
+            "state": "chưa từng làm"
+          },
+          {
+            "name": "Mai, 78 tuổi",
+            "what": "Ngoài độ tuổi IFHAS; phòng khám đột quỵ theo dõi bà",
+            "state": "—"
+          }
+        ],
+        "slot": {
+          "access": "Thứ Bảy 09:00 tại Al Khalidiya Family Health Centre, cách nhà 2 km, sàng lọc của Thảo lúc 09:15 và của ông Khang lúc 09:30: một chuyến đi cho cả gia đình",
+          "awareness": "Thứ Bảy 09:00 gần nhà; Noa giải thích 14 lần khám và lần khám này kiểm tra gì",
+          "trust": "Thứ Năm 17:30 với bác sĩ nữ, BS. Tạ Ngọc, bằng tiếng Ả Rập",
+          "value": "Thứ Bảy 09:00; lần khám này kiểm tra tăng trưởng, khả năng nói và vaccine ở độ tuổi mà sự hỗ trợ sớm quan trọng nhất",
+          "forgot": "Thứ Tư 16:00, khung giờ Thảo thường chọn"
+        },
+        "visit": [
+          {
+            "title": "Đăng ký",
+            "detail": "Đã cân và đo: tăng trưởng ở bách phân vị thứ 50."
+          },
+          {
+            "title": "Kiểm tra phát triển",
+            "detail": "Đi vững. Bác sĩ ghi lại những từ bé nói được."
+          },
+          {
+            "title": "Vaccine",
+            "detail": "Đã tiêm theo lịch. Không có phản ứng sau 15 phút."
+          },
+          {
+            "title": "Hộ chiếu đã cập nhật",
+            "detail": "Tiếp theo: lần khám 2 tuổi."
+          }
+        ],
+        "result": {
+          "label": "Số từ ngoài “mama” và “dada”",
+          "unit": "từ",
+          "rule": "Ở 18 tháng, hầu hết trẻ cố gắng nói từ 3 từ trở lên ngoài mama hoặc dada (ngưỡng demo)"
+        },
+        "refer": "Đã đặt lịch kiểm tra thính lực vào tuần sau; đánh giá khả năng nói sau đó.",
+        "follow": {
+          "refer": [
+            {
+              "title": "Kiểm tra thính lực",
+              "detail": "Thính lực bình thường."
+            },
+            {
+              "title": "Đánh giá khả năng nói",
+              "detail": "Chậm nói nhẹ: 6 buổi trị liệu ngôn ngữ vào các ngày thứ Bảy gần nhà."
+            },
+            {
+              "title": "Trị liệu",
+              "detail": "Đã tham dự 5 trên 6 buổi. Hà giờ nói được 15 từ."
+            },
+            {
+              "title": "Hộ chiếu",
+              "detail": "Đã đặt lịch khám 2 tuổi; một lời nhắc trước 3 ngày."
+            }
+          ],
+          "ok": [
+            {
+              "title": "Hộ chiếu",
+              "detail": "Đã thêm lần khám 2 tuổi vào tháng 3; một lời nhắc trước 3 ngày."
+            },
+            {
+              "title": "Gia đình",
+              "detail": "Đã thêm lần khám 6 tuổi của Huy vào cùng buổi sáng."
+            }
+          ]
+        }
+      },
+      "ifhas": {
+        "family": [
+          {
+            "name": "Hà, 18 tháng (cháu gái)",
+            "what": "Lần khám 18 tháng",
+            "state": "đã đặt thứ Bảy ✓"
+          },
+          {
+            "name": "An, 45 tuổi",
+            "what": "Sàng lọc IFHAS",
+            "state": "hoàn tất tháng 3 năm 2026 ✓"
+          },
+          {
+            "name": "Mai, 78 tuổi",
+            "what": "Ngoài độ tuổi IFHAS; phòng khám đột quỵ theo dõi bà",
+            "state": "—"
+          }
+        ],
+        "slot": {
+          "value": "Thứ Bảy 09:30 tại Al Khalidiya Family Health Centre, ngay sau lần khám của Hà: 15 phút, xét nghiệm máu lúc đói",
+          "access": "Thứ Bảy 07:30, trước giờ làm, cách nhà 10 phút",
+          "trust": "Thứ Năm 18:00 với BS. Quân, bằng tiếng Ả Rập",
+          "awareness": "Thứ Bảy 09:30; Noa liệt kê những lần kiểm tra nào đến hạn ở tuổi 47 và vì sao",
+          "forgot": "Thứ Bảy 09:30, sau lần khám của Hà"
+        },
+        "why": "Huyết áp của ông đang tăng dần khi tự đo bằng máy đo tại nhà, ông hút thuốc, mẹ ông từng bị đột quỵ và bố ông bị nhồi máu cơ tim năm 62 tuổi. Noa Forecast ước tính nguy cơ tim mạch của ông khoảng 1 trên 5 trong 10 năm, và sẽ tăng nếu không có gì thay đổi. Những lần kiểm tra này phát hiện vấn đề từ nhiều năm trước khi ông cảm thấy gì. 15 phút, ngay sau lần khám của Hà.",
+        "visit": [
+          {
+            "title": "Đăng ký",
+            "detail": "Huyết áp 138/86. Vòng eo 104 cm."
+          },
+          {
+            "title": "Xét nghiệm máu",
+            "detail": "HbA1c và cholesterol (lúc đói)."
+          },
+          {
+            "title": "Sàng lọc đại trực tràng",
+            "detail": "Đã phát bộ xét nghiệm tại nhà, hướng dẫn bằng tiếng Ả Rập."
+          },
+          {
+            "title": "Nguy cơ tim mạch",
+            "detail": "Đã ghi nhận tiền sử gia đình: mẹ bị đột quỵ, bố bị nhồi máu cơ tim năm 62 tuổi. Cholesterol được chuyển đến Noa Forecast."
+          }
+        ],
+        "result": {
+          "label": "HbA1c",
+          "unit": "%",
+          "rule": "Từ 6,5% trở lên là ngưỡng đái tháo đường (cần xét nghiệm lần hai để xác nhận); 5,7–6,4% là tiền đái tháo đường"
+        },
+        "refer": "Đã đặt lịch xét nghiệm HbA1c lần hai và bác sĩ xem xét trong 2 tuần.",
+        "follow": {
+          "refer": [
+            {
+              "title": "HbA1c lần hai",
+              "detail": "Được BS. Tạ Ngọc xác nhận; đã thống nhất kế hoạch chăm sóc. Bác sĩ quyết định điều trị."
+            },
+            {
+              "title": "Kế hoạch chăm sóc",
+              "detail": "Hỗ trợ dinh dưỡng bằng tiếng Ả Rập; đã đặt lịch kiểm tra mắt và bàn chân."
+            },
+            {
+              "title": "Xét nghiệm đại trực tràng",
+              "detail": "Đã nhận lại bộ xét nghiệm: bình thường."
+            },
+            {
+              "title": "3 tháng",
+              "detail": "Đo lại HbA1c; các mục IFHAS tiếp theo được thêm vào hộ chiếu."
+            }
+          ],
+          "ok": [
+            {
+              "title": "Xét nghiệm đại trực tràng",
+              "detail": "Đã nhận lại bộ xét nghiệm: bình thường."
+            },
+            {
+              "title": "Hộ chiếu",
+              "detail": "Lần kiểm tra IFHAS tiếp theo sau 3 năm; một lời nhắc trước đó."
+            }
+          ]
+        }
+      },
+      "expat": {
+        "family": [
+          {
+            "name": "Quỳnh, 31 tuổi",
+            "what": "IFHAS dành cho người Emirati từ 18–75 tuổi, nên Noa không nhắc chị",
+            "state": "—"
+          },
+          {
+            "name": "Vĩnh, 34 tuổi",
+            "what": "IFHAS dành cho người Emirati từ 18–75 tuổi",
+            "state": "—"
+          }
+        ],
+        "slot": {
+          "awareness": "Thứ Ba 10:00 tại Mussafah Family Health Centre, cách 1 km; Noa giải thích 14 lần khám bằng tiếng Anh",
+          "access": "Thứ Bảy 10:00, khi Vĩnh được nghỉ làm",
+          "trust": "Thứ Ba 10:00 với bác sĩ nữ; Quỳnh có thể mang hồ sơ của bé từ Ấn Độ",
+          "value": "Thứ Ba 10:00; lần khám này kiểm tra tăng trưởng và tiêm các mũi vaccine 4 tháng",
+          "forgot": "Thứ Ba 10:00"
+        },
+        "visit": [
+          {
+            "title": "Đăng ký",
+            "detail": "Đã cân và đo."
+          },
+          {
+            "title": "Kiểm tra",
+            "detail": "Bú tốt, cười, tự giữ vững đầu."
+          },
+          {
+            "title": "Vaccine",
+            "detail": "Đã tiêm các mũi vaccine 4 tháng; hồ sơ từ Ấn Độ được thêm vào hộ chiếu."
+          },
+          {
+            "title": "Hộ chiếu",
+            "detail": "Tiếp theo: lần khám 6 tháng."
+          }
+        ],
+        "result": {
+          "label": "Bách phân vị cân nặng theo tuổi",
+          "unit": "bách phân vị",
+          "rule": "Dưới bách phân vị thứ 2 hoặc trên thứ 98 cần đánh giá về ăn uống và tăng trưởng (ngưỡng demo)"
+        },
+        "refer": "Đã đặt lịch đánh giá chế độ ăn trong 1 tuần.",
+        "follow": {
+          "refer": [
+            {
+              "title": "Đánh giá chế độ ăn",
+              "detail": "Đã thống nhất kế hoạch ăn uống; kiểm tra cân nặng sau 2 tuần."
+            },
+            {
+              "title": "Kiểm tra cân nặng",
+              "detail": "Đã trở lại đúng đường tăng trưởng."
+            },
+            {
+              "title": "Hộ chiếu",
+              "detail": "Đã đặt lịch khám 6 tháng."
+            }
+          ],
+          "ok": [
+            {
+              "title": "Hộ chiếu",
+              "detail": "Đã đặt lịch khám 6 tháng; một lời nhắc trước 3 ngày."
+            },
+            {
+              "title": "Hộ chiếu",
+              "detail": "Cả 14 lần khám được liệt kê bằng tiếng Anh, kèm nội dung kiểm tra của từng lần."
+            }
+          ]
+        }
+      },
+      "bone": {
+        "family": [
+          {
+            "name": "Mai, 78 tuổi",
+            "what": "Ngoài độ tuổi IFHAS; phòng khám đột quỵ theo dõi bà",
+            "state": "—"
+          },
+          {
+            "name": "Khang, 47 tuổi",
+            "what": "Sàng lọc IFHAS",
+            "state": "đã đặt lịch ✓"
+          }
+        ],
+        "slot": {
+          "access": "Thứ Hai 10:00 tại Al Bateen Family Health Centre; Noa đặt taxi đi và về và báo cho Khang",
+          "awareness": "Thứ Hai 10:00; Noa giải thích các lần kiểm tra xương và trí nhớ ở tuổi 74",
+          "trust": "Thứ Hai 10:00 với BS. Bùi Phương, người ông đã quen",
+          "value": "Thứ Hai 10:00: chụp đo mật độ xương có thể cho thấy xương yếu trước khi một cú ngã làm gãy xương",
+          "forgot": "Thứ Hai 10:00"
+        },
+        "visit": [
+          {
+            "title": "Đăng ký",
+            "detail": "Huyết áp 142/84."
+          },
+          {
+            "title": "Đo mật độ xương",
+            "detail": "Đã quét vùng hông và cột sống."
+          },
+          {
+            "title": "Kiểm tra trí nhớ",
+            "detail": "Bình thường so với tuổi."
+          },
+          {
+            "title": "Xét nghiệm máu",
+            "detail": "Chức năng thận, vitamin D, HbA1c."
+          }
+        ],
+        "result": {
+          "label": "Chỉ số T mật độ xương",
+          "rule": "−2,5 trở xuống là loãng xương; từ −1 đến −2,5 là mật độ xương thấp (định nghĩa của WHO)"
+        },
+        "refer": "Đã đặt lịch bác sĩ xem xét trong tuần này; đã sắp xếp kiểm tra an toàn tại nhà.",
+        "follow": {
+          "refer": [
+            {
+              "title": "Bác sĩ xem xét",
+              "detail": "Đã thống nhất điều trị làm chắc xương. Bác sĩ quyết định."
+            },
+            {
+              "title": "Kiểm tra an toàn tại nhà",
+              "detail": "Đã dọn tấm thảm lỏng; đã lắp tay vịn trong phòng tắm."
+            },
+            {
+              "title": "Đi bộ hằng ngày",
+              "detail": "Guardian thấy ông vẫn tiếp tục đi bộ đến nhà thờ Hồi giáo."
+            },
+            {
+              "title": "Hộ chiếu",
+              "detail": "Lần đo mật độ xương tiếp theo sau 2 năm."
+            }
+          ],
+          "ok": [
+            {
+              "title": "Hộ chiếu",
+              "detail": "Đã thêm lần kiểm tra IFHAS tiếp theo; một lời nhắc trước đó."
+            }
+          ]
+        }
+      }
+    },
+    "steps": [
+      {
+        "title": "Đặt lịch chỉ với một chạm",
+        "hold": "Navigator → gia đình",
+        "btn": "Đặt lịch",
+        "text": "Noa Voice: “{{voice}}”",
+        "done": "Đã đặt lịch: {{slot}}",
+        "decides": "{{addr}} quyết định: đặt lịch, đổi lịch hoặc từ chối.",
+        "agents": {
+          "navigator": [
+            "Tìm khung giờ gỡ được rào cản",
+            "Thêm vào lịch gia đình, chỉ kèm một lời nhắc"
+          ],
+          "voice": [
+            "Nói bằng tiếng Ả Rập hoặc tiếng Anh, tùy gia đình muốn"
+          ]
+        },
+        "phone": {
+          "title": "Đã đặt lịch",
+          "text": "{{slot}}"
+        },
+        "fam": {
+          "who": "{{f1s}}",
+          "text": "Đã đặt lịch: {{slot}}"
+        },
+        "packet": [
+          {
+            "title": "Dành cho",
+            "detail": "{{n}} · {{item}}"
+          },
+          {
+            "title": "Khung giờ",
+            "detail": "{{slot}}"
+          },
+          {
+            "title": "Hỗ trợ",
+            "detail": "{{enabler}}"
+          },
+          {
+            "title": "Lời nhắc",
+            "detail": "Một lần, trước 3 ngày"
+          }
+        ]
+      },
+      {
+        "title": "Buổi khám",
+        "hold": "Phòng khám",
+        "text": "Phòng khám đã có hộ chiếu sức khỏe và tiền sử {{poss}}, nên buổi khám bắt đầu ngay với những điều quan trọng.",
+        "done": "Đã khám xong.",
+        "decides": "Các bác sĩ thực hiện việc kiểm tra.",
+        "agents": {
+          "courier": [
+            "Gửi hộ chiếu sức khỏe và tiền sử trước buổi khám",
+            "Lưu từng kết quả vào hồ sơ"
+          ]
+        },
+        "phone": {
+          "title": "Tại {{hosp}}",
+          "text": "Noa cập nhật hộ chiếu sức khỏe theo từng bước."
+        },
+        "fam": {
+          "who": "{{f1s}}",
+          "text": "Đang ở phòng khám."
+        }
+      },
+      {
+        "title": "Kết quả được chuyển đi",
+        "hold": "Insight → đội ngũ",
+        "text": "Tự nhập kết quả và xem Noa Insight chuyển nó đến đâu.",
+        "decides": "Bác sĩ xác nhận kết quả có ý nghĩa gì.",
+        "agents": {
+          "insight": [
+            "Đối chiếu kết quả với ngưỡng",
+            "Chuyển đến đúng đội ngũ, hoặc lưu vào hộ chiếu sức khỏe nếu mọi thứ đều ổn"
+          ]
+        }
+      },
+      {
+        "title": "Từ kết quả đến chăm sóc",
+        "hold": "Navigator → đội ngũ",
+        "decides": "Đội ngũ quyết định kế hoạch.",
+        "agents": {
+          "navigator": [
+            "Đưa giấy chuyển tuyến vào danh sách công việc của đội ngũ cùng với kết quả"
+          ],
+          "courier": [
+            "Gửi hồ sơ"
+          ]
+        },
+        "textRefer": "Kết quả ngoài ngưỡng khỏe mạnh chỉ có ích khi đến được nơi chăm sóc. Noa đảm bảo điều đó.",
+        "textOk": "Không cần chuyển tuyến: kết quả bình thường."
+      },
+      {
+        "title": "Noa giải thích",
+        "hold": "Coach → {{addr}}",
+        "text": "Từng điều một, bằng ngôn ngữ của gia đình.",
+        "decides": "{{addr}} quyết định ai trong gia đình được xem.",
+        "agents": {
+          "coach": [
+            "Giải thích kết quả bằng lời, bằng tiếng Ả Rập hoặc tiếng Anh",
+            "Kiểm tra mức độ hiểu; dùng từ đơn giản hơn nếu cần"
+          ]
+        },
+        "phone": {
+          "title": "Noa Coach"
+        }
+      },
+      {
+        "title": "Cho đến khi hoàn tất",
+        "hold": "Navigator → hộ chiếu sức khỏe",
+        "text": "Vòng sàng lọc chỉ khép lại khi việc chăm sóc đã diễn ra và lần kiểm tra tiếp theo đã nằm trong hộ chiếu sức khỏe.",
+        "done": "Đã khép vòng. Lần kiểm tra tiếp theo đã có trong hộ chiếu sức khỏe.",
+        "decides": "Gia đình luôn nắm quyền quyết định mọi lịch hẹn.",
+        "agents": {
+          "navigator": [
+            "Theo dõi cho đến khi việc chăm sóc hoàn tất",
+            "Thêm các mục đến hạn tiếp theo vào hộ chiếu sức khỏe"
+          ],
+          "guardian": [
+            "Theo dõi hộ chiếu sức khỏe để biết ngày đến hạn tiếp theo"
+          ]
+        },
+        "phone": {
+          "title": "Hoàn tất",
+          "text": "Lần kiểm tra tiếp theo đã có trong hộ chiếu sức khỏe của bạn."
+        }
+      },
+      {
+        "title": "Báo cáo cho Sở Y tế",
+        "hold": "Analyst → DoH",
+        "decides": "Trung tâm y tế ký duyệt báo cáo.",
+        "agents": {
+          "analyst": [
+            "Thống kê mức độ tham gia, rào cản và lời nhắc cho mỗi lượt khám",
+            "Xoá tên: gia đình này chỉ là một trường hợp ẩn danh"
+          ]
+        }
+      }
+    ],
+    "route": {
+      "wellchild": {
+        "refer": {
+          "t": "dưới 3 từ: cần đo thính lực và đánh giá khả năng nói",
+          "tcap": "Dưới 3 từ: cần đo thính lực và đánh giá khả năng nói",
+          "team": "Phòng khám thính lực và ngôn ngữ trẻ em"
+        },
+        "ok": {
+          "t": "phát triển đúng tiến độ",
+          "tcap": "Phát triển đúng tiến độ",
+          "next": "lần khám lúc 2 tuổi vào tháng Ba"
+        }
+      },
+      "ifhas": {
+        "dm": {
+          "t": "HbA1c ở mức đái tháo đường: cần xét nghiệm lần hai và bác sĩ gia đình đánh giá lại",
+          "tcap": "HbA1c ở mức đái tháo đường: cần xét nghiệm lần hai và bác sĩ gia đình đánh giá lại",
+          "team": "Bác sĩ gia đình · BS. Tạ Ngọc"
+        },
+        "pre": {
+          "t": "tiền đái tháo đường: chương trình lối sống lành mạnh",
+          "tcap": "Tiền đái tháo đường: chương trình lối sống lành mạnh",
+          "team": "Chương trình lối sống lành mạnh"
+        },
+        "ok": {
+          "t": "trong giới hạn khỏe mạnh",
+          "tcap": "Trong giới hạn khỏe mạnh",
+          "next": "lần kiểm tra IFHAS tiếp theo sau 3 năm"
+        }
+      },
+      "expat": {
+        "refer": {
+          "t": "cân nặng ngoài mức thông thường: cần đánh giá việc ăn uống và tăng trưởng",
+          "tcap": "Cân nặng ngoài mức thông thường: cần đánh giá việc ăn uống và tăng trưởng",
+          "team": "Điều dưỡng sức khỏe trẻ em"
+        },
+        "ok": {
+          "t": "đang lớn tốt",
+          "tcap": "Đang lớn tốt",
+          "next": "lần khám lúc 6 tháng tuổi"
+        }
+      },
+      "bone": {
+        "osteo": {
+          "t": "loãng xương: điều trị và phòng ngừa té ngã",
+          "tcap": "Loãng xương: điều trị và phòng ngừa té ngã",
+          "team": "Bác sĩ gia đình · BS. Bùi Phương"
+        },
+        "low": {
+          "t": "mật độ xương thấp: bổ sung vitamin D, tập thể dục và kiểm tra lại sau 2 năm",
+          "tcap": "Mật độ xương thấp: bổ sung vitamin D, tập thể dục và kiểm tra lại sau 2 năm",
+          "team": "Bác sĩ gia đình · BS. Bùi Phương"
+        },
+        "ok": {
+          "t": "mật độ xương bình thường",
+          "tcap": "Mật độ xương bình thường",
+          "next": "lần kiểm tra tiếp theo sau 5 năm"
+        }
+      }
+    },
+    "ifhas": {
+      "metabolic": "Chuyển hóa: HbA1c, cholesterol",
+      "heart": "Tim mạch: huyết áp, điểm nguy cơ",
+      "bowel": "Ung thư: xét nghiệm đại tràng",
+      "breast": "Ung thư: vú",
+      "cervical": "Ung thư: cổ tử cung",
+      "bone": "Xương: chụp đo mật độ",
+      "memory": "Kiểm tra trí nhớ"
+    },
+    "wcMonth": "Lần khám {{m}} tháng tuổi",
+    "wcYear": "Lần khám {{y}} tuổi",
+    "itemChild": "{{visit}} ({{i}}/14)",
+    "listChild": "{{visit}} · tăng trưởng, phát triển, tiêm chủng",
+    "itemAdult": "Sàng lọc IFHAS ({{count}} nhóm đến hạn)",
+    "why": {
+      "tooOld": "Các lần khám trẻ khỏe mạnh diễn ra từ 1 tháng đến 6 tuổi, mà {{n}} đã lớn hơn, nên không cần nhắc.",
+      "tooYoung": "Lần khám trẻ khỏe mạnh đầu tiên là lúc 1 tháng tuổi. Chưa có gì đến hạn.",
+      "notEmirati": "Sàng lọc IFHAS dành cho người Emirati từ 18 đến 75 tuổi, nên Noa không nhắc {{n}} về việc này. Hộ chiếu sức khỏe chỉ hiển thị những gì phù hợp.",
+      "outsideAge": "Sàng lọc IFHAS dành cho độ tuổi từ 18 đến 75, nên Noa không nhắc {{n}} về việc này. {{Her}} có bác sĩ riêng theo dõi việc chăm sóc của {{her}}."
+    },
+    "forecast": {
+      "label": "Noa Forecast · với kết quả hôm nay",
+      "top": "{{pct}} nguy cơ tim mạch 10 năm ({{cat}}) · tuổi tim {{ha}}",
+      "detail": "Huyết áp tại phòng khám 142, cholesterol 6.4, HDL 0.9, hút thuốc{{dm}}. {{r5}} sau 5 năm nếu xu hướng tiếp diễn; {{p5}} nếu theo kế hoạch.",
+      "dmNote": ", mức đái tháo đường",
+      "dropDm": "Đặt HbA1c dưới 6.5 thì điểm số sẽ không còn tính đái tháo đường.",
+      "addDm": "Đặt HbA1c từ 6.5 trở lên thì điểm số sẽ tính thêm đái tháo đường."
+    }
+  },
+  "teach": {
+    "stroke": {
+      "facts": "Heart monitoring found paroxysmal atrial fibrillation, the likely cause of the clot. New blood thinner apixaban 5 mg twice a day replaces aspirin. Never stop it on your own. Call the care team for black stools, blood in urine or bad bruising. Call 998 for new face, arm or speech symptoms.",
+      "en": {
+        "explain": "{{n}}, the heart monitor in hospital found an uneven heartbeat called atrial fibrillation. It most likely caused the clot in your brain. Your new tablet, apixaban, stops new clots forming. Take it twice a day, morning and evening, and never stop it on your own. If you see black stools, blood in your urine or bad bruising, call your care team.",
+        "q": "How will you take your new blood thinner?",
+        "opts": [
+          "Only when I feel unwell",
+          "Twice a day, every day, and never stop it on my own",
+          "Once a week"
+        ],
+        "simpler": "One tablet in the morning and one in the evening, every day. It stops new clots.",
+        "wrong": [
+          "This tablet only protects you if you take it every day, even when you feel well.",
+          "Once a week is not enough to protect you. It is twice a day."
+        ]
+      },
+      "ar": {
+        "explain": "يا {{nar}}، وجد جهاز مراقبة القلب في المستشفى نبضًا غير منتظم يسمى الرجفان الأذيني، وهو على الأرجح سبب الجلطة في الدماغ. الدواء الجديد، أبيكسابان، يمنع تكوّن جلطات جديدة. يؤخذ مرتين يوميًا، صباحًا ومساءً، ولا يجوز إيقافه دون الطبيب. عند ملاحظة براز أسود أو دم في البول أو كدمات شديدة، يجب الاتصال بفريق الرعاية.",
+        "q": "كيف سيؤخذ دواء سيولة الدم الجديد؟",
+        "opts": [
+          "فقط عند الشعور بالتعب",
+          "مرتين يوميًا كل يوم، دون إيقافه",
+          "مرة في الأسبوع"
+        ],
+        "simpler": "قرص في الصباح وقرص في المساء، كل يوم. هذا الدواء يمنع الجلطات الجديدة.",
+        "wrong": [
+          "هذا الدواء يحمي فقط إذا أُخذ كل يوم، حتى عند الشعور بالتحسن.",
+          "مرة في الأسبوع لا تكفي للحماية. الجرعة مرتين يوميًا."
+        ]
+      }
+    },
+    "fall": {
+      "facts": "The fall was caused by blood pressure dropping on standing. Sit on the bed edge for a minute before standing, then use the walking frame. Motion lights were fitted on the way to the bathroom. Apixaban restarted after hip surgery; do not stop it.",
+      "en": {
+        "explain": "{{n}}, you fell because your blood pressure drops when you stand up quickly. When you wake at night, sit on the edge of the bed for a minute, then stand slowly with your frame. Motion lights now light the way to the bathroom. Your blood thinner, apixaban, has restarted after the operation, so don’t stop it.",
+        "q": "What will you do when you get up at night?",
+        "opts": [
+          "Stand up quickly",
+          "Sit on the edge of the bed for a minute, then stand with my frame",
+          "Walk in the dark so I don’t wake anyone"
+        ],
+        "simpler": "Sit for one minute first, then stand slowly with your frame.",
+        "wrong": [
+          "Standing up quickly drops your blood pressure and can cause another fall.",
+          "Walking in the dark is risky. The lights come on by themselves when you move."
+        ]
+      },
+      "ar": {
+        "explain": "يا {{nar}}، كان السقوط بسبب انخفاض ضغط الدم عند الوقوف بسرعة. عند الاستيقاظ في الليل، يجب الجلوس على حافة السرير دقيقة كاملة، ثم الوقوف ببطء باستخدام المشّاية. أضواء تعمل بالحركة تنير الآن الطريق إلى الحمّام. دواء سيولة الدم أبيكسابان أُعيد بعد العملية، فلا يجوز إيقافه.",
+        "q": "ماذا يجب أن يحدث عند الاستيقاظ في الليل؟",
+        "opts": [
+          "الوقوف بسرعة",
+          "الجلوس على حافة السرير دقيقة، ثم الوقوف بالمشّاية",
+          "المشي في الظلام حتى لا يستيقظ أحد"
+        ],
+        "simpler": "الجلوس دقيقة أولًا، ثم الوقوف ببطء بالمشّاية.",
+        "wrong": [
+          "الوقوف بسرعة يخفض الضغط وقد يسبب سقوطًا آخر.",
+          "المشي في الظلام خطر. الأضواء تعمل تلقائيًا عند الحركة."
+        ]
+      }
+    },
+    "hypo": {
+      "facts": "Night glucose went too low because the insulin dose was a little high for reduced kidney function. The doctor lowered night insulin glargine from 24 to 20 units. If shaky, sweaty or confused, take 15 g of fast sugar such as juice, then recheck in 15 minutes. Noa watches the glucose sensor every night.",
+      "en": {
+        "explain": "{{n}}, your sugar went too low in the night because your insulin dose was a little high for your kidneys. Your doctor lowered your night insulin to 20 units. If you feel shaky, sweaty or confused, take 15 g of fast sugar, like the juice by your bed, and check again after 15 minutes. Noa watches your sugar sensor every night.",
+        "q": "If your sugar is low at night, what do you do first?",
+        "opts": [
+          "Go back to sleep",
+          "Take 15 g of fast sugar, like juice, then check again in 15 minutes",
+          "Take more insulin"
+        ],
+        "simpler": "Low sugar: drink the juice first, then check again in 15 minutes.",
+        "wrong": [
+          "Sleeping with low sugar is dangerous. Take the juice first.",
+          "More insulin makes sugar go even lower. Take sugar, not insulin."
+        ]
+      },
+      "ar": {
+        "explain": "يا {{nar}}، انخفض السكر كثيرًا في الليل لأن جرعة الإنسولين كانت أعلى قليلًا مما تحتمله الكليتان. خفّض الطبيب جرعة إنسولين الليل إلى 20 وحدة. عند الشعور برجفة أو تعرّق أو ارتباك، يجب تناول 15 غرامًا من السكر السريع، مثل العصير بجانب السرير، ثم الفحص مرة أخرى بعد 15 دقيقة. يراقب نوا جهاز قياس السكر كل ليلة.",
+        "q": "عند انخفاض السكر في الليل، ما الخطوة الأولى؟",
+        "opts": [
+          "العودة إلى النوم",
+          "تناول 15 غرامًا من السكر السريع مثل العصير، ثم الفحص بعد 15 دقيقة",
+          "أخذ المزيد من الإنسولين"
+        ],
+        "simpler": "عند انخفاض السكر: العصير أولًا، ثم الفحص بعد 15 دقيقة.",
+        "wrong": [
+          "النوم مع انخفاض السكر خطر. العصير أولًا.",
+          "الإنسولين الإضافي يخفض السكر أكثر. السكر، لا الإنسولين."
+        ]
+      }
+    },
+    "hf": {
+      "facts": "Extra fluid is building up because the heart is under strain. For 3 days take furosemide 80 mg in the morning instead of 40 mg, then return to 40 mg. Weigh every morning after the toilet, before breakfast. If weight rises more than 1 kg or she cannot lie flat, Noa tells the heart failure nurse.",
+      "en": {
+        "explain": "{{n}}, extra fluid is building up because your heart is under strain. For the next 3 days, take two water tablets (furosemide 80 mg) in the morning, then go back to one. Weigh yourself every morning after the toilet, before breakfast. If your weight goes up by more than 1 kg, or you can’t lie flat, Noa will tell your nurse.",
+        "q": "When do you weigh yourself?",
+        "opts": [
+          "Only when I feel unwell",
+          "Every morning after the toilet, before breakfast",
+          "Once a week"
+        ],
+        "simpler": "Weigh every morning, before breakfast. Noa watches the numbers.",
+        "wrong": [
+          "Weight goes up days before you feel unwell, so weigh every day.",
+          "Once a week is too late to catch fluid building up."
+        ]
+      },
+      "ar": {
+        "explain": "يا {{nar}}، تتجمّع سوائل زائدة لأن القلب متعب. خلال الأيام الثلاثة القادمة، يؤخذ قرصان من مدرّ البول (فوروسيميد 80 ملغ) في الصباح، ثم العودة إلى قرص واحد. يجب الوزن كل صباح بعد الحمّام وقبل الفطور. إذا زاد الوزن أكثر من كيلوغرام واحد، أو صعب الاستلقاء، فسيخبر نوا الممرضة.",
+        "q": "متى يكون الوزن اليومي؟",
+        "opts": [
+          "فقط عند الشعور بالتعب",
+          "كل صباح بعد الحمّام وقبل الفطور",
+          "مرة في الأسبوع"
+        ],
+        "simpler": "الوزن كل صباح قبل الفطور. نوا يراقب الأرقام.",
+        "wrong": [
+          "الوزن يزيد قبل الشعور بالتعب بأيام، لذلك يجب الوزن كل يوم.",
+          "مرة في الأسبوع متأخرة جدًا لاكتشاف تجمّع السوائل."
+        ]
+      }
+    },
+    "child_speech": {
+      "facts": "At the 18-month visit the child said fewer than 3 words besides mama and dada. Many children catch up, but checking hearing and speech early is worthwhile. A hearing test is booked next week. Talk and read with her every day and name what she points at.",
+      "en": {
+        "explain": "{{addr}}, at {{n}}’s visit she said {{val}} words besides mama and dada. Many children catch up, but it’s worth checking her hearing and speech early. Noa booked a hearing test for next week. Talk and read with her every day, and name the things she points at.",
+        "q": "What helps {{n}}’s speech most at home?",
+        "opts": [
+          "Waiting for her to start on her own",
+          "Talking and reading with her every day, and naming what she points at",
+          "More time with cartoons"
+        ],
+        "simpler": "Talk and read with her every day.",
+        "wrong": [
+          "Waiting can delay help that works best early.",
+          "Screens don’t teach talking as well as you do."
+        ]
+      },
+      "ar": {
+        "explain": "يا {{addrar}}، في زيارة {{nar}} قالت {{val}} كلمات فقط إلى جانب ماما وبابا. كثير من الأطفال يلحقون بغيرهم، لكن من المفيد فحص السمع والنطق مبكرًا. حجز نوا فحص سمع للأسبوع القادم. التحدث معها والقراءة لها كل يوم، وتسمية الأشياء التي تشير إليها، يساعدها كثيرًا.",
+        "q": "ما أكثر ما يساعد نطق {{nar}} في البيت؟",
+        "opts": [
+          "انتظار أن تبدأ وحدها",
+          "التحدث والقراءة معها كل يوم وتسمية ما تشير إليه",
+          "مشاهدة المزيد من الرسوم المتحركة"
+        ],
+        "simpler": "التحدث والقراءة معها كل يوم.",
+        "wrong": [
+          "الانتظار قد يؤخر مساعدة تنفع أكثر في وقت مبكر.",
+          "الشاشات لا تعلّم الكلام كما يعلّمه الأهل."
+        ]
+      }
+    },
+    "dm": {
+      "facts": "The HbA1c is in the diabetes range. One test is not enough: a second test in 2 weeks confirms it. It is not an emergency. Starting early protects heart, eyes and kidneys, and the family history makes that more important.",
+      "en": {
+        "explain": "{{n}}, your HbA1c is {{val}}%. That is in the diabetes range, but one test isn’t enough: a second test in 2 weeks will confirm it. It is not an emergency. If it is diabetes, starting early protects your heart, eyes and kidneys, and your family history makes that more important.",
+        "q": "What happens next?",
+        "opts": [
+          "Nothing, I feel fine",
+          "A second test in 2 weeks, then the doctor explains the plan",
+          "Start insulin today"
+        ],
+        "simpler": "One more test in 2 weeks. Then the doctor explains.",
+        "wrong": [
+          "Feeling fine is common with high sugar; the second test matters.",
+          "No medicine starts today. The doctor decides after the second test."
+        ]
+      },
+      "ar": {
+        "explain": "يا {{nar}}، نتيجة HbA1c لديك {{val}}٪، وهي في نطاق السكري، لكن فحصًا واحدًا لا يكفي: فحص ثانٍ بعد أسبوعين سيؤكد ذلك. هذه ليست حالة طارئة. إذا كان سكريًا، فالبدء المبكر يحمي القلب والعينين والكليتين، وتاريخ العائلة يجعل ذلك أهم.",
+        "q": "ما الخطوة التالية؟",
+        "opts": [
+          "لا شيء، أشعر أنني بخير",
+          "فحص ثانٍ بعد أسبوعين، ثم يشرح الطبيب الخطة",
+          "البدء بالإنسولين اليوم"
+        ],
+        "simpler": "فحص آخر بعد أسبوعين، ثم يشرح الطبيب.",
+        "wrong": [
+          "الشعور بالراحة شائع مع ارتفاع السكر؛ الفحص الثاني مهم.",
+          "لا يبدأ أي دواء اليوم. يقرر الطبيب بعد الفحص الثاني."
+        ]
+      }
+    },
+    "bone": {
+      "facts": "The bone scan shows osteoporosis, so a fall could break a bone more easily. The doctor will discuss a bone-strengthening medicine. Noa helps with vitamin D, a daily walk and a home check for trip hazards.",
+      "en": {
+        "explain": "{{n}}, your bone scan shows thin bones (osteoporosis), so a fall could break a bone more easily. Your doctor will talk with you about a bone-strengthening medicine. Noa will help with vitamin D, your daily walk, and a home check for trip hazards.",
+        "q": "What lowers your risk of a broken bone?",
+        "opts": [
+          "Staying in bed more",
+          "The medicine your doctor agrees, daily walks and removing trip hazards",
+          "Stopping all exercise"
+        ],
+        "simpler": "Medicine from your doctor, a daily walk, and a safe home.",
+        "wrong": [
+          "Resting more weakens bones and muscles.",
+          "Gentle exercise keeps bones and balance strong."
+        ]
+      },
+      "ar": {
+        "explain": "يا {{nar}}، يُظهر فحص العظام أن العظام رقيقة (هشاشة العظام)، لذلك قد يكسر السقوط عظمة بسهولة أكبر. سيتحدث الطبيب عن دواء يقوّي العظام. وسيساعد نوا: فيتامين د، والمشي اليومي، وفحص المنزل لإزالة ما قد يسبب التعثر.",
+        "q": "ما الذي يقلل خطر كسر العظام؟",
+        "opts": [
+          "البقاء في السرير أكثر",
+          "الدواء الذي يقرره الطبيب، والمشي اليومي، وإزالة ما يسبب التعثر",
+          "التوقف عن كل الرياضة"
+        ],
+        "simpler": "دواء من الطبيب، ومشي يومي، وبيت آمن.",
+        "wrong": [
+          "الراحة الزائدة تُضعف العظام والعضلات.",
+          "الرياضة الخفيفة تحافظ على قوة العظام والتوازن."
+        ]
+      }
+    },
+    "prev_ok": {
+      "facts": "The results are in the healthy range. The next check is added to the Family Health Passport with one reminder before it, and can be changed or cancelled.",
+      "en": {
+        "explain": "{{addr}}, {{poss}} results are in the healthy range. Noa added {{next}} to the Family Health Passport and will send one reminder before it. You can change or cancel it any time.",
+        "q": "When will Noa remind you?",
+        "opts": [
+          "Every day until the visit",
+          "Once, a few days before the next check",
+          "Never"
+        ],
+        "simpler": "One reminder before the next check.",
+        "wrong": [
+          "Noa doesn’t nag: one reminder is enough when nothing stands in the way.",
+          "Noa sends one reminder, and you can turn it off."
+        ]
+      },
+      "ar": {
+        "explain": "يا {{addrar}}، النتائج في النطاق الصحي. أضاف نوا الفحص التالي إلى جواز صحة العائلة، وسيرسل تذكيرًا واحدًا قبله. يمكن تغييره أو إلغاؤه في أي وقت.",
+        "q": "متى سيرسل نوا التذكير؟",
+        "opts": [
+          "كل يوم حتى الزيارة",
+          "مرة واحدة قبل الفحص التالي بأيام قليلة",
+          "أبدًا"
+        ],
+        "simpler": "تذكير واحد قبل الفحص التالي.",
+        "wrong": [
+          "نوا لا يُلحّ: تذكير واحد يكفي عندما لا يوجد عائق.",
+          "يرسل نوا تذكيرًا واحدًا، ويمكن إيقافه."
+        ]
+      }
+    },
+    "prev_ref": {
+      "facts": "The result needs a closer look. It is not an emergency. An appointment is booked and added to the Family Health Passport.",
+      "en": {
+        "explain": "{{addr}}, {{poss}} result needs a closer look: {{finding}}. It is not an emergency. Noa booked it with {{team}} and added it to the Family Health Passport.",
+        "q": "What happens next?",
+        "opts": [
+          "Nothing, it can wait a year",
+          "Go to the appointment Noa booked and ask any questions",
+          "Stop all medicines"
+        ],
+        "simpler": "Go to the appointment Noa booked.",
+        "wrong": [
+          "Waiting may miss the best time to act.",
+          "Don’t stop anything; the appointment is to check and advise."
+        ]
+      },
+      "ar": {
+        "explain": "يا {{addrar}}، النتيجة تحتاج إلى نظرة أدق. هذه ليست حالة طارئة. حجز نوا موعدًا وأضافه إلى جواز صحة العائلة.",
+        "q": "ما الخطوة التالية؟",
+        "opts": [
+          "لا شيء، يمكن الانتظار سنة",
+          "حضور الموعد الذي حجزه نوا وطرح الأسئلة",
+          "إيقاف كل الأدوية"
+        ],
+        "simpler": "حضور الموعد الذي حجزه نوا.",
+        "wrong": [
+          "الانتظار قد يفوّت أفضل وقت للتصرف.",
+          "لا يجب إيقاف أي شيء؛ الموعد للفحص والنصيحة."
+        ]
+      }
+    }
+  },
+  "daily": {
+    "stroke": {
+      "label": "Huyết áp buổi sáng, trung bình 5 ngày",
+      "target": "dưới 130",
+      "finding": "Huyết áp cao hơn mục tiêu trong 5 ngày: trung bình {{v}} mmHg, dù đã uống đủ liều",
+      "team": "Phòng khám đột quỵ · BS. Hồ Quân",
+      "act": "Xem lại liều perindopril"
+    },
+    "fall": {
+      "label": "Huyết áp tụt khi đứng dậy",
+      "target": "dưới 20",
+      "finding": "Huyết áp tụt {{v}} mmHg khi {{she}} đứng dậy, vẫn là nguyên nhân có khả năng gây té ngã",
+      "team": "Bác sĩ gia đình · BS. Bùi Phương",
+      "act": "Xem lại amlodipine (có thể ngưng thuốc)"
+    },
+    "hypo": {
+      "label": "Đường huyết thấp nhất ban đêm, 7 đêm qua",
+      "target": "từ 4.0 trở lên",
+      "finding": "Đường huyết ban đêm tụt xuống {{v}} mmol/L trong tuần này, dù đã giảm liều insulin",
+      "team": "Phòng khám đái tháo đường · BS. Tạ Ngọc",
+      "act": "Xem lại liều insulin một lần nữa"
+    },
+    "hf": {
+      "label": "Cân nặng buổi sáng so với cân nặng khô",
+      "target": "tối đa +1.0",
+      "finding": "Cân nặng cao hơn cân nặng khô {{v}} kg trong 3 buổi sáng",
+      "team": "Điều dưỡng suy tim Rania",
+      "act": "Điều chỉnh liều thuốc lợi tiểu"
+    }
+  },
+  "report": {
+    "stroke": {
+      "title": "Lộ trình đột quỵ",
+      "kpi": [
+        {
+          "label": "Đến viện có báo trước",
+          "value": "64%",
+          "note": "+ ca này"
+        },
+        {
+          "label": "Thời gian từ cửa đến kim trung vị",
+          "value": "41 phút",
+          "note": "mục tiêu ≤ 60"
+        },
+        {
+          "label": "Phát hiện rung nhĩ → có thuốc chống đông khi xuất viện",
+          "value": "92%"
+        },
+        {
+          "label": "Cảnh báo tại nhà được xử lý trong 24 giờ",
+          "value": "88%"
+        },
+        {
+          "label": "Tái nhập viện trong 30 ngày",
+          "value": "6.1%",
+          "note": "mục tiêu < 8%"
+        },
+        {
+          "label": "Hồi phục (mRS 0–2) sau 90 ngày",
+          "value": "71%",
+          "note": "báo cáo vào tháng Một"
+        }
+      ]
+    },
+    "fall": {
+      "title": "Lộ trình té ngã",
+      "kpi": [
+        {
+          "label": "Thời gian nằm trên sàn trung vị",
+          "value": "14 phút",
+          "note": "ca này: {{floor}} phút"
+        },
+        {
+          "label": "Phẫu thuật hông trong 36 giờ",
+          "value": "87%",
+          "note": "mục tiêu 90%"
+        },
+        {
+          "label": "Chụp CT đầu nếu đang dùng thuốc chống đông",
+          "value": "96%",
+          "note": "ca này: có"
+        },
+        {
+          "label": "Ca té ngã được khắc phục an toàn tại nhà",
+          "value": "64%",
+          "note": "ca này: đèn cảm biến chuyển động"
+        },
+        {
+          "label": "Tái nhập viện trong 30 ngày",
+          "value": "8.2%"
+        },
+        {
+          "label": "Về nhà trong 30 ngày",
+          "value": "71%"
+        }
+      ]
+    },
+    "fallm": {
+      "title": "Lộ trình té ngã",
+      "kpi": [
+        {
+          "label": "Tự đứng dậy nhờ hướng dẫn của Noa",
+          "value": "58%",
+          "note": "+ ca này"
+        },
+        {
+          "label": "Đánh giá nguy cơ té ngã trong 7 ngày",
+          "value": "83%",
+          "note": "ca này: đã đặt lịch"
+        },
+        {
+          "label": "Số cuộc gọi xe cấp cứu được tránh",
+          "value": "212",
+          "note": "tháng này"
+        },
+        {
+          "label": "Té ngã lặp lại trong 30 ngày",
+          "value": "11%",
+          "note": "mục tiêu < 15%"
+        }
+      ]
+    },
+    "hypo": {
+      "title": "Đái tháo đường: hạ đường huyết ban đêm",
+      "kpi": [
+        {
+          "label": "Hạ đường huyết ban đêm xử trí tại nhà",
+          "value": "74%",
+          "note": "+ ca này"
+        },
+        {
+          "label": "Insulin được xem lại trong 24 giờ",
+          "value": "88%",
+          "note": "ca này: có"
+        },
+        {
+          "label": "Hạ đường huyết cần xe cấp cứu",
+          "value": "19",
+          "note": "tháng này"
+        },
+        {
+          "label": "Hạ đường huyết nặng tái diễn trong 30 ngày",
+          "value": "4%"
+        }
+      ]
+    },
+    "hypoe": {
+      "title": "Đái tháo đường: hạ đường huyết ban đêm",
+      "kpi": [
+        {
+          "label": "Hạ đường huyết nặng được xử trí bằng glucagon tại nhà",
+          "value": "61%",
+          "note": "ca này: có"
+        },
+        {
+          "label": "Insulin được xem lại trước khi xuất viện",
+          "value": "93%",
+          "note": "ca này: có"
+        },
+        {
+          "label": "Hạ đường huyết cần xe cấp cứu",
+          "value": "19",
+          "note": "+ ca này"
+        },
+        {
+          "label": "Hạ đường huyết nặng tái diễn trong 30 ngày",
+          "value": "4%"
+        }
+      ]
+    },
+    "hf": {
+      "title": "Suy tim",
+      "kpi": [
+        {
+          "label": "Cảnh báo ứ dịch được xử lý trong ngày",
+          "value": "91%",
+          "note": "ca này: trong ngày"
+        },
+        {
+          "label": "Số ca nhập viện được tránh (ước tính)",
+          "value": "37",
+          "note": "tháng này"
+        },
+        {
+          "label": "Ghi cân nặng từ 6 ngày trở lên mỗi tuần",
+          "value": "79%"
+        },
+        {
+          "label": "Tái nhập viện trong 30 ngày",
+          "value": "14.5%",
+          "note": "mục tiêu < 18%"
+        }
+      ]
+    },
+    "hfe": {
+      "title": "Suy tim",
+      "kpi": [
+        {
+          "label": "Đến viện có báo trước",
+          "value": "71%",
+          "note": "+ ca này"
+        },
+        {
+          "label": "Cảnh báo bị bỏ sót trước khi nhập viện",
+          "value": "22%",
+          "note": "ca này: cân nặng tăng sớm 3 ngày"
+        },
+        {
+          "label": "Tái nhập viện trong 30 ngày",
+          "value": "14.5%",
+          "note": "mục tiêu < 18%"
+        },
+        {
+          "label": "Ghi cân nặng từ 6 ngày trở lên mỗi tuần",
+          "value": "79%"
+        }
+      ]
+    },
+    "wc": {
+      "title": "Khám trẻ khỏe mạnh (1 tháng đến 6 tuổi)",
+      "kpi": [
+        {
+          "label": "Lần khám đúng hẹn",
+          "value": "78%",
+          "note": "+ bé này"
+        },
+        {
+          "label": "Hoàn tất sau khi được hỗ trợ đúng rào cản",
+          "value": "64%",
+          "note": "so với 31% chỉ nhờ lời nhắc"
+        },
+        {
+          "label": "Số lời nhắc cho mỗi lần khám hoàn tất",
+          "value": "1.4",
+          "note": "giảm từ 3.2"
+        },
+        {
+          "label": "Gia đình người nước ngoài khám đúng lịch",
+          "value": "69%",
+          "note": "mọi quốc tịch"
+        },
+        {
+          "label": "Rào cản phổ biến nhất",
+          "value": "Giờ làm việc của phòng khám",
+          "note": "41% lần khám trễ hẹn"
+        },
+        {
+          "label": "Mối lo về phát triển được xem xét trong 2 tuần",
+          "value": "86%"
+        }
+      ]
+    },
+    "ifhas": {
+      "title": "Sàng lọc IFHAS (người Emirati 18–75 tuổi)",
+      "kpi": [
+        {
+          "label": "Tỷ lệ tham gia",
+          "value": "47%",
+          "note": "+ người này"
+        },
+        {
+          "label": "Người lớn chưa từng sàng lọc được tiếp cận",
+          "value": "2,140",
+          "note": "tháng này"
+        },
+        {
+          "label": "Kết quả ngoài giới hạn được xem xét trong 2 tuần",
+          "value": "91%",
+          "note": "ca này: có"
+        },
+        {
+          "label": "Rào cản phổ biến nhất",
+          "value": "“Tôi thấy khỏe mà”",
+          "note": "38%"
+        },
+        {
+          "label": "Lần khám của cả gia đình gộp trong một chuyến đi",
+          "value": "23%"
+        },
+        {
+          "label": "Từ chối, lựa chọn được ghi nhận",
+          "value": "6%",
+          "note": "không nhắc lại"
+        }
+      ]
+    },
+    "ifhas2": {
+      "title": "Sàng lọc IFHAS (người Emirati 18–75 tuổi)",
+      "kpi": [
+        {
+          "label": "Tỷ lệ tham gia, độ tuổi 65–75",
+          "value": "39%",
+          "note": "+ người này"
+        },
+        {
+          "label": "Đã sắp xếp phương tiện đi lại",
+          "value": "312",
+          "note": "tháng này"
+        },
+        {
+          "label": "Bắt đầu điều trị loãng xương",
+          "value": "84%"
+        },
+        {
+          "label": "Rào cản phổ biến nhất, từ 65 tuổi",
+          "value": "Đi lại",
+          "note": "44%"
+        },
+        {
+          "label": "Té ngã sau kết quả xương, 12 tháng",
+          "value": "giảm 18%",
+          "note": "ước tính"
+        },
+        {
+          "label": "Từ chối, lựa chọn được ghi nhận",
+          "value": "5%",
+          "note": "không nhắc lại"
+        }
+      ]
+    },
+    "fam": {
+      "title": "Hộ chiếu sức khỏe gia đình",
+      "kpi": [
+        {
+          "label": "Gia đình được cập nhật đầy đủ",
+          "value": "41%",
+          "note": "+ gia đình này"
+        },
+        {
+          "label": "Lần kiểm tra hoàn tất trong một chuyến đi của gia đình",
+          "value": "2.6",
+          "note": "mỗi chuyến"
+        },
+        {
+          "label": "Lần sàng lọc được kích hoạt do chẩn đoán của người thân",
+          "value": "1,180",
+          "note": "tháng này"
+        },
+        {
+          "label": "Người lớn có dự báo tim mạch",
+          "value": "64%",
+          "note": "tín hiệu tại nhà + xét nghiệm"
+        },
+        {
+          "label": "Nguy cơ tim mạch cao được bác sĩ xem trong 2 tuần",
+          "value": "82%",
+          "note": "gia đình này: có"
+        },
+        {
+          "label": "Số lời nhắc cho mỗi lần kiểm tra hoàn tất",
+          "value": "1.3",
+          "note": "giảm từ 3.2"
+        },
+        {
+          "label": "Hộ chiếu sức khỏe bao phủ từ 3 thế hệ",
+          "value": "18%",
+          "note": "theo dõi suốt đời"
+        }
+      ]
+    }
+  },
+  "cases": {
+    "stroke": {
+      "title": "Đột quỵ ban đêm",
+      "teaser": "Tim đập nhanh khi nghỉ, rồi nói ngọng"
+    },
+    "fall": {
+      "title": "Té ngã ban đêm",
+      "teaser": "Té mạnh trên đường vào nhà vệ sinh, đang dùng thuốc chống đông"
+    },
+    "hypo": {
+      "title": "Hạ đường huyết ban đêm",
+      "teaser": "Cảm biến đường huyết tụt xuống 2.7 khi đang ngủ"
+    },
+    "hf": {
+      "title": "Ứ dịch",
+      "teaser": "Tăng 2.4 kg trong 3 ngày, hơi khó thở"
+    },
+    "own": {
+      "title": "Tự nhập",
+      "teaser": "Chọn một người và đặt các chỉ số tùy ý"
+    },
+    "wellchild": {
+      "title": "Trễ lần khám trẻ khỏe mạnh",
+      "teaser": "Lần khám 18 tháng trễ 3 tuần sau 3 lần nhắc"
+    },
+    "ifhas": {
+      "title": "Người lớn chưa từng sàng lọc",
+      "teaser": "Đến hạn IFHAS; “Tôi thấy khỏe, xét nghiệm làm gì?”"
+    },
+    "expat": {
+      "title": "Mới đến Abu Dhabi",
+      "teaser": "Bé người nước ngoài: đến hạn khám 4 tháng tuổi, bố mẹ chưa rõ cần làm gì"
+    },
+    "bone": {
+      "title": "Kiểm tra xương và trí nhớ",
+      "teaser": "Trễ hạn IFHAS từ 2019; không còn lái xe"
+    },
+    "family": {
+      "title": "Cả gia đình",
+      "teaser": "4 thế hệ, 6 bệnh viện, 1 hộ chiếu sức khỏe · chỉnh sửa cho bất kỳ ai"
+    }
+  },
+  "agents": {
+    "guardian": {
+      "n": "Guardian",
+      "role": "Agent giám sát",
+      "can": "Theo dõi chỉ số, áp dụng quy tắc, phát cảnh báo",
+      "cannot": "Chẩn đoán, hoặc tự gọi 998",
+      "story": "Guardian theo dõi mức bình thường của riêng từng người, không phải mức trung bình. Nó biết tim của Mai nghỉ ở 58–64 khi ngủ, đường huyết của Sơn thường ở 5–8 qua đêm, và cân nặng khô của Hạnh là 61 kg. Một lần tăng vọt vì leo cầu thang sẽ không bao giờ đánh thức ai."
+    },
+    "voice": {
+      "n": "Voice",
+      "role": "Agent hỏi thăm và giọng nói",
+      "can": "Trò chuyện với người dùng, thực hiện kiểm tra giọng nói",
+      "cannot": "Quyết định điều trị",
+      "story": "Voice nói tiếng Ả Rập Emirati và tiếng Anh, và gọi mọi người bằng cách gia đình họ vẫn gọi: bà Mai, ông Sơn. Nó biết điểm giọng nói thường ngày của mỗi người, nên nhận ra được khi tối nay có gì khác."
+    },
+    "responder": {
+      "n": "Responder",
+      "role": "Agent điều phối cấp cứu",
+      "can": "Gọi 998 và gia đình, giữ máy",
+      "cannot": "Thay đổi kịch bản hoặc đưa ra lời khuyên y tế",
+      "story": "Responder gọi 998 và đồng thời làm theo danh sách gọi mà mỗi gia đình đã thống nhất từ trước: ai giữ chìa khóa, ai ở gần nhất. Nó đọc một kịch bản cố định đã được bác sĩ duyệt và chuyển mọi cuộc gọi 998 cho điều hành viên là người thật. Nó không bao giờ tự ứng biến."
+    },
+    "courier": {
+      "n": "Courier",
+      "role": "Agent hồ sơ và bàn giao",
+      "can": "Lập gói hồ sơ, lưu ghi chú, chuyển bản tóm tắt thành kế hoạch",
+      "cannot": "Sửa những gì bác sĩ đã viết",
+      "story": "Courier nói FHIR, ngôn ngữ mà hệ thống bệnh viện dùng. Nó gom tiền sử của một người từ nhiều nơi thành một trang mà đội ngũ có thể đọc trong hai phút, và mang ghi chú của bệnh viện trở lại hồ sơ."
+    },
+    "insight": {
+      "n": "Insight",
+      "role": "Agent bối cảnh lâm sàng",
+      "can": "Liên kết kết quả với tiền sử tại nhà, gợi ý sàng lọc",
+      "cannot": "Đưa ra chẩn đoán",
+      "story": "Insight kết nối những gì bệnh viện phát hiện với những gì đã xảy ra ở nhà: cảnh báo từ thiết bị đeo trước cơn đột quỵ, những lần đi vệ sinh thêm trước khi té ngã, kết quả thận giải thích vì sao đường huyết thấp."
+    },
+    "forecast": {
+      "n": "Forecast",
+      "role": "Agent dự đoán nguy cơ",
+      "can": "Kết hợp các tín hiệu thành điểm nguy cơ đã được kiểm chứng và dự báo “nếu như”",
+      "cannot": "Chẩn đoán, hoặc chấm điểm người mà mô hình không được xây dựng cho",
+      "story": "Forecast biến các tín hiệu rời rạc thành một con số mà gia đình có thể hành động: huyết áp từ máy đo, cân nặng từ cân, hút thuốc từ lần hỏi thăm, cholesterol từ phòng xét nghiệm. Nó dùng nguy cơ tim mạch 10 năm Framingham, cho biết đã dùng tín hiệu nào và còn thiếu tín hiệu nào, và vẽ ra những gì có thể xảy ra sau 5 năm nếu xu hướng hôm nay tiếp diễn. Nó từ chối chấm điểm người dưới 30 tuổi, trên 74 tuổi, hoặc đã từng bị nhồi máu cơ tim hay đột quỵ, và nói rõ lý do."
+    },
+    "coach": {
+      "n": "Coach",
+      "role": "Agent giáo dục và nhắc lại",
+      "can": "Giải thích, hướng dẫn, kiểm tra mức độ hiểu, đặt lời nhắc",
+      "cannot": "Thay đổi liều thuốc",
+      "story": "Coach giải thích từng điều một, bằng lời, bằng ngôn ngữ của người dùng, và không chuyển sang điều khác cho đến khi họ nhắc lại được. Nếu họ nhắc sai, nó dùng từ đơn giản hơn chứ không dùng nhiều từ hơn."
+    },
+    "navigator": {
+      "n": "Navigator",
+      "role": "Agent theo dõi sau đó",
+      "can": "Đặt lịch, theo dõi công việc, chuyển cảnh báo kèm bằng chứng",
+      "cannot": "Kê đơn thuốc",
+      "story": "Navigator giữ cho vòng chăm sóc luôn khép kín: một giấy chuyển tuyến chưa xong cho đến khi người bệnh được chăm sóc. Nó phân biệt được giữa quên một liều (cần nhắc) và một liều không hiệu quả (câu hỏi dành cho bác sĩ)."
+    },
+    "analyst": {
+      "n": "Analyst",
+      "role": "Agent báo cáo dân số",
+      "can": "Đếm các chỉ số, soạn báo cáo",
+      "cannot": "Biết ai là ai",
+      "story": "Analyst không bao giờ thấy tên; nó chỉ đếm. Nhiệm vụ của nó là cho Sở Y tế thấy liệu sàng lọc có dẫn đến chăm sóc hay không, và vòng chăm sóc còn đứt ở đâu."
+    }
+  },
+  "modes": {
+    "ind": "Cá nhân",
+    "hosp": "Bệnh viện",
+    "gov": "Chính phủ"
+  },
+  "nodes": [
+    {
+      "who": "Cá nhân",
+      "name": "Cảm biến và giọng nói"
+    },
+    {
+      "who": "Cá nhân",
+      "name": "Ứng dụng điện thoại"
+    },
+    {
+      "who": "Cá nhân",
+      "name": "Đám mây"
+    },
+    {
+      "who": "Sự đồng ý",
+      "name": "Quy tắc của họ"
+    },
+    {
+      "who": "Noa",
+      "name": "Đội agent"
+    },
+    {
+      "who": "Bệnh viện",
+      "name": "Đội ngũ chăm sóc"
+    },
+    {
+      "who": "Chính phủ",
+      "name": "Sở Y tế"
+    }
+  ],
+  "journeys": {
+    "stroke_em": {
+      "name": "Cấp cứu: nghi đột quỵ",
+      "steps": [
+        {
+          "title": "Noa gọi trợ giúp",
+          "hold": "Responder → 998",
+          "text": "Noa gọi 998 và đồng thời làm theo danh sách gọi mà {{n}} và gia đình {{her}} đã thống nhất khi {{she}} tham gia. Quy tắc khẩn cấp của {{Her}} ghi: luôn chia sẻ.",
+          "done": "Trợ giúp đang trên đường đến.",
+          "decides": "Điều hành viên 998 điều xe cấp cứu.",
+          "agents": {
+            "responder": [
+              "Gọi 998 theo kịch bản cố định; điều hành viên là người thật tiếp nhận",
+              "Đồng thời gọi theo danh sách đã thống nhất: {{f1s}}, rồi người ở gần nhất"
+            ],
+            "voice": [
+              "Giữ máy: “Hãy ngồi yên, trợ giúp đang đến”"
+            ]
+          },
+          "items": [
+            {
+              "title": "Responder gọi 998 · điều hành viên tiếp nhận",
+              "detail": "Đã điều xe cấp cứu"
+            },
+            {
+              "title": "Responder gọi {{f1}}",
+              "detail": "Không bắt máy"
+            },
+            {
+              "title": "Responder gọi {{f2}}, cách {{f2d}}",
+              "detail": "Đang trên đường đến"
+            },
+            {
+              "title": "Voice nói với {{n}}",
+              "detail": "“Trợ giúp đang đến. Hãy ngồi yên. Đừng ăn hoặc uống.”"
+            }
+          ],
+          "phone": {
+            "title": "Trợ giúp đang đến",
+            "text": "Hãy ngồi yên. Đừng ăn hoặc uống. {{f2s}} đang trên đường đến."
+          },
+          "fam": {
+            "who": "{{f2s}}",
+            "text": "“Con đang đến.” ({{f2d}})"
+          }
+        },
+        {
+          "title": "Gói hồ sơ gửi trước",
+          "hold": "Courier → Khoa cấp cứu",
+          "btn": "Kích hoạt đội đột quỵ",
+          "text": "Trong lúc xe cấp cứu đang chạy, Noa Courier gửi trước thông tin của {{her}}. Không ai ở cửa phải đoán thuốc {{her}} đang dùng hay thời điểm khởi phát.",
+          "done": "Đã kích hoạt đội đột quỵ. Phòng chụp CT đã sẵn sàng.",
+          "decides": "Bác sĩ cấp cứu kích hoạt đội đột quỵ.",
+          "agents": {
+            "courier": [
+              "Lập gói hồ sơ từ hồ sơ chia sẻ của {{her}}",
+              "Đánh dấu thuốc chống đông để đội biết điều gì an toàn",
+              "Gửi trước khi đến 17 phút"
+            ]
+          },
+          "packet": [
+            {
+              "title": "Lần cuối còn bình thường",
+              "detail": "{{lkw}} (nhịp tim trên 120 khi nghỉ)"
+            },
+            {
+              "title": "Triệu chứng",
+              "detail": "Kiểm tra giọng nói không đạt lúc {{chk}}"
+            },
+            {
+              "title": "Thuốc chống đông",
+              "detail": "Không có",
+              "anticoag": {
+                "detail": "Apixaban: thuốc tiêu huyết khối không an toàn, cân nhắc lấy huyết khối"
+              }
+            },
+            {
+              "title": "Thuốc đang dùng",
+              "detail": "{{meds}}"
+            },
+            {
+              "title": "Tiền sử bệnh",
+              "detail": "{{hist}}"
+            },
+            {
+              "title": "Gia đình",
+              "detail": "{{f2s}} đi cùng {{herO}} · đã báo cho {{f1s}}"
+            },
+            {
+              "title": "Chia sẻ",
+              "detail": "Quy tắc khẩn cấp: luôn chia sẻ"
+            }
+          ],
+          "phone": {
+            "title": "Đang đến {{hosp}}",
+            "text": "Đội đột quỵ đã sẵn sàng đón bạn."
+          },
+          "fam": {
+            "who": "Gia đình",
+            "text": "Bệnh viện đã có thông tin của {{n}}. Xe cấp cứu sắp đến."
+          }
+        },
+        {
+          "title": "Điều trị cấp cứu",
+          "hold": "Đội đột quỵ",
+          "text": "Ghi chú của chính bệnh viện được đưa ngay vào hồ sơ chia sẻ của {{her}} khi sự việc diễn ra.",
+          "done": "Đã điều trị trong vòng một giờ.",
+          "decides": "Bác sĩ dẫn dắt. Bác sĩ quyết định chụp chiếu và dùng thuốc.",
+          "agents": {
+            "courier": [
+              "Lưu ghi chú của bệnh viện vào hồ sơ của {{her}} ngay khi có"
+            ],
+            "voice": [
+              "Báo cho {{f1s}} và {{f2s}} bằng lời dễ hiểu: “Đã điều trị, đang tiến triển tốt”"
+            ]
+          },
+          "items": [
+            {
+              "title": "Nhập viện · NIHSS 6",
+              "detail": "Yếu tay phải, nói ngọng. Huyết áp 168/96, đường huyết {{glu}}."
+            },
+            {
+              "title": "CT sọ não và chụp mạch CT",
+              "detail": "Không xuất huyết. Tắc nhánh M2 bên trái."
+            },
+            {
+              "title": "Tenecteplase",
+              "detail": "Thuốc tiêu huyết khối, do bác sĩ quyết định. Từ cửa đến kim 28 phút.",
+              "anticoag": {
+                "title": "Lấy huyết khối (can thiệp cơ học)",
+                "detail": "Đang dùng apixaban nên không dùng thuốc tiêu huyết khối. Đội can thiệp sẽ lấy huyết khối ra. Do bác sĩ quyết định."
+              }
+            },
+            {
+              "title": "NIHSS 3",
+              "detail": "Điểm đột quỵ đã cải thiện. Noa Voice báo cho gia đình."
+            }
+          ],
+          "phone": {
+            "title": "Đơn vị đột quỵ",
+            "text": "Noa cập nhật tin tức cho {{f1s}} và {{f2s}}."
+          },
+          "fam": {
+            "who": "Gia đình",
+            "text": "Đã điều trị và đang tiến triển tốt. Đơn vị đột quỵ."
+          }
+        },
+        {
+          "title": "Sàng lọc tại bệnh viện",
+          "hold": "Đơn vị đột quỵ + Insight",
+          "text": "Bệnh viện sàng lọc nguyên nhân và những gì có thể xảy ra tiếp theo, kể cả với gia đình.",
+          "done": "Đã tìm ra và điều trị nguyên nhân.",
+          "decides": "Bác sĩ đưa ra chẩn đoán.",
+          "agents": {
+            "courier": [
+              "Lưu từng kết quả vào hồ sơ của {{her}}"
+            ],
+            "insight": [
+              "Liên kết các kết quả với tiền sử tại nhà của {{her}}",
+              "Chuẩn bị đề nghị sàng lọc cho gia đình {{her}} (khi được đồng ý)"
+            ]
+          },
+          "items": [
+            {
+              "title": "Kiểm tra nuốt",
+              "detail": "Đạt: ăn uống bình thường an toàn."
+            },
+            {
+              "title": "Theo dõi nhịp tim",
+              "detail": "Phát hiện rung nhĩ kịch phát. Điểm nguy cơ đột quỵ (CHA₂DS₂-VASc) {{chads}}.",
+              "anticoag": {
+                "detail": "Đã biết có rung nhĩ; đã kiểm tra nồng độ apixaban."
+              }
+            },
+            {
+              "title": "MRI não và siêu âm tim",
+              "detail": "Ổ nhồi máu nhỏ. Tim bơm máu bình thường."
+            },
+            {
+              "title": "Sàng lọc gia đình",
+              "detail": "Noa Insight đề nghị {{f1s}} đo huyết áp và nhịp tim ngay trong ứng dụng của anh ấy."
+            }
+          ],
+          "phone": {
+            "title": "Đơn vị đột quỵ",
+            "text": "Noa cập nhật tin tức cho gia đình bạn."
+          }
+        },
+        {
+          "title": "Về nhà với một kế hoạch",
+          "hold": "Coach → {{n}}",
+          "text": "Thuốc mới: apixaban 5 mg ngày hai lần, perindopril 4 mg, atorvastatin 40 mg. Vật lý trị liệu, ngôn ngữ trị liệu ×6, tái khám phòng khám đột quỵ sau 6 tuần.",
+          "decides": "Bác sĩ chọn thuốc. {{n}} quyết định ai được xem kế hoạch của {{her}}.",
+          "agents": {
+            "courier": [
+              "Chuyển tóm tắt xuất viện thành kế hoạch trong ứng dụng của {{her}}"
+            ],
+            "coach": [
+              "Giải thích về thuốc chống đông bằng lời, bằng tiếng Ả Rập hoặc tiếng Anh",
+              "Kiểm tra xem {{she}} đã hiểu chưa; dùng từ đơn giản hơn nếu cần"
+            ]
+          },
+          "phone": {
+            "title": "Noa Coach"
+          }
+        },
+        {
+          "title": "Hồi phục tại nhà",
+          "hold": "Navigator → phòng khám",
+          "text": "Ngày thứ 11 ở nhà. Tự nhập chỉ số hôm nay và xem Noa Navigator xử lý ra sao.",
+          "decides": "Navigator gửi bằng chứng. Nó không bao giờ thay đổi thuốc.",
+          "agents": {
+            "guardian": [
+              "Đọc máy đo huyết áp và hộp thuốc của {{her}} mỗi sáng"
+            ],
+            "voice": [
+              "Thực hiện kiểm tra giọng nói hằng ngày, chính bài kiểm tra đã phát hiện cơn đột quỵ"
+            ],
+            "navigator": [
+              "So sánh chỉ số với mục tiêu của {{her}}",
+              "Chỉ chuyển đến phòng khám khi cần bác sĩ"
+            ]
+          }
+        },
+        {
+          "title": "Bệnh viện hành động",
+          "hold": "Phòng khám → Coach",
+          "decides": "BS. Hồ Quân quyết định liều mới.",
+          "agents": {
+            "navigator": [
+              "Đưa cảnh báo vào danh sách công việc của phòng khám cùng bằng chứng"
+            ],
+            "coach": [
+              "Sau khi bác sĩ thay đổi: báo cho {{n}} và kiểm tra xem {{she}} đã hiểu chưa"
+            ]
+          }
+        },
+        {
+          "title": "Báo cáo cho Sở Y tế",
+          "hold": "Analyst → DoH",
+          "decides": "Bệnh viện ký duyệt báo cáo trước khi gửi đi.",
+          "agents": {
+            "analyst": [
+              "Thống kê các chỉ số lộ trình từ hồ sơ của bệnh viện",
+              "Xoá tên: {{n}} chỉ là một trường hợp ẩn danh"
+            ]
+          }
+        }
+      ]
+    },
+    "fall_em": {
+      "name": "Cấp cứu: té ngã, không đứng dậy được",
+      "steps": [
+        {
+          "title": "Noa gọi trợ giúp",
+          "hold": "Responder → 998",
+          "text": "{{n}} không đứng dậy được. Mỗi phút nằm trên sàn đều quan trọng, nên Noa Responder gọi trợ giúp ngay lập tức.",
+          "done": "Trợ giúp đang trên đường đến.",
+          "decides": "Điều hành viên 998 điều xe cấp cứu.",
+          "agents": {
+            "responder": [
+              "Gọi 998 theo kịch bản cố định; điều hành viên là người thật tiếp nhận",
+              "Đồng thời gọi theo danh sách: {{f1s}}, rồi người ở gần nhất có chìa khóa"
+            ],
+            "voice": [
+              "Ở bên {{n}}: “Đừng cố đứng dậy. Hãy giữ ấm.”"
+            ]
+          },
+          "items": [
+            {
+              "title": "Responder gọi 998 · điều hành viên tiếp nhận",
+              "detail": "Đã điều xe cấp cứu"
+            },
+            {
+              "title": "Responder gọi {{f1}}",
+              "detail": "Không bắt máy"
+            },
+            {
+              "title": "Responder gọi {{f2}}, cách {{f2d}}",
+              "detail": "Đang đến, mang theo chìa khóa"
+            },
+            {
+              "title": "Voice nói với {{n}}",
+              "detail": "“Đừng cố đứng dậy. {{f2s}} đang đến. Hãy giữ ấm.”"
+            }
+          ],
+          "phone": {
+            "title": "Trợ giúp đang đến",
+            "text": "Đừng cố đứng dậy. {{f2s}} đang đến."
+          },
+          "fam": {
+            "who": "{{f2s}}",
+            "text": "“Đang đến ngay, con có chìa khóa.”"
+          }
+        },
+        {
+          "title": "Gói hồ sơ gửi trước",
+          "hold": "Courier → Khoa cấp cứu",
+          "btn": "Chuẩn bị chụp CT đầu và X-quang hông",
+          "text": "Noa Courier báo cho bệnh viện những điều quan trọng trước khi {{she}} đến: thời điểm té, thời gian nằm trên sàn và thuốc chống đông.",
+          "done": "CT đầu và X-quang hông sẵn sàng khi đến nơi.",
+          "decides": "Bác sĩ cấp cứu chỉ định chụp chiếu.",
+          "agents": {
+            "courier": [
+              "Lập gói hồ sơ từ hồ sơ của {{her}} và dữ liệu đêm nay",
+              "Đánh dấu thuốc chống đông: cần chụp CT đầu sau mọi lần té ngã"
+            ]
+          },
+          "packet": [
+            {
+              "title": "Té ngã",
+              "detail": "{{t0}}, được đồng hồ phát hiện"
+            },
+            {
+              "title": "Thời gian nằm trên sàn",
+              "detail": "{{floor}} phút trước khi Noa hành động · {{f2s}} đến sau đó 4 phút"
+            },
+            {
+              "title": "Thuốc chống đông",
+              "detail": "Không có",
+              "anticoag": {
+                "detail": "Apixaban: cần chụp CT đầu"
+              }
+            },
+            {
+              "title": "Triệu chứng",
+              "detail": "Không đứng dậy được, đau hông phải"
+            },
+            {
+              "title": "Kiểm tra giọng nói",
+              "detail": "{{speech}}"
+            },
+            {
+              "title": "Thuốc đang dùng",
+              "detail": "{{meds}}"
+            },
+            {
+              "title": "Tiền sử bệnh",
+              "detail": "{{hist}}"
+            },
+            {
+              "title": "Đường huyết",
+              "detail": "{{glu}} mmol/L, dưới 4.0"
+            }
+          ],
+          "phone": {
+            "title": "Đang đến {{hosp}}",
+            "text": "Đội ngũ đã biết về cú té của bạn."
+          },
+          "fam": {
+            "who": "Gia đình",
+            "text": "Bệnh viện đã có thông tin của {{n}}."
+          }
+        },
+        {
+          "title": "Điều trị cấp cứu",
+          "hold": "Đội cấp cứu",
+          "text": "Ghi chú của bệnh viện được đưa trở lại hồ sơ của {{her}}.",
+          "done": "Phát hiện gãy xương hông; đã lên kế hoạch phẫu thuật.",
+          "decides": "Các bác sĩ quyết định chụp chiếu, giảm đau và phẫu thuật.",
+          "agents": {
+            "courier": [
+              "Lưu báo cáo chụp chiếu vào hồ sơ của {{her}}"
+            ],
+            "voice": [
+              "Báo cho {{f1s}} bằng lời dễ hiểu về những gì đã phát hiện"
+            ]
+          },
+          "items": [
+            {
+              "title": "Nhập viện",
+              "detail": "Chân phải ngắn và xoay ra ngoài. Đau 8 trên 10."
+            },
+            {
+              "title": "CT đầu",
+              "detail": "Không xuất huyết (quan trọng khi đang dùng thuốc chống đông)."
+            },
+            {
+              "title": "X-quang hông",
+              "detail": "Gãy xương hông phải."
+            },
+            {
+              "title": "Giảm đau và kế hoạch",
+              "detail": "Gây tê thần kinh để giảm đau. Phẫu thuật trong 36 giờ; bác sĩ phẫu thuật quyết định. Tạm ngưng apixaban."
+            }
+          ],
+          "phone": {
+            "title": "Khoa chỉnh hình",
+            "text": "Noa cập nhật tin tức cho {{f1s}}."
+          },
+          "fam": {
+            "who": "Gia đình",
+            "text": "Gãy xương hông. Đã lên kế hoạch phẫu thuật; không xuất huyết trên phim chụp đầu."
+          }
+        },
+        {
+          "title": "Sàng lọc tại bệnh viện",
+          "hold": "Khoa + Insight",
+          "text": "Bệnh viện tìm lý do vì sao {{she}} té, để việc này không xảy ra lần nữa.",
+          "done": "Đã tìm ra nguyên nhân: huyết áp tụt khi đứng dậy.",
+          "decides": "Các bác sĩ quyết định nguyên nhân và cách điều trị.",
+          "agents": {
+            "courier": [
+              "Lưu từng kết quả"
+            ],
+            "insight": [
+              "Liên kết cú té với dữ liệu tại nhà: tuần này đi vệ sinh 3 lần mỗi đêm (thường là 1)",
+              "Gợi ý lắp đèn cảm biến chuyển động và kiểm tra huyết áp khi đứng"
+            ]
+          },
+          "items": [
+            {
+              "title": "Phẫu thuật hông",
+              "detail": "Thực hiện vào ngày 1. Tập đi với khung vào ngày 2."
+            },
+            {
+              "title": "Sàng lọc lú lẫn",
+              "detail": "Tỉnh táo."
+            },
+            {
+              "title": "Huyết áp khi nằm và khi đứng",
+              "detail": "Tụt 24 mmHg khi đứng: nguyên nhân có khả năng gây té ngã."
+            },
+            {
+              "title": "Sức khỏe xương và nhà ở",
+              "detail": "Đã xem lại điều trị loãng xương. Noa Insight đặt lắp đèn cảm biến chuyển động trên đường vào nhà vệ sinh."
+            }
+          ],
+          "phone": {
+            "title": "Khoa chỉnh hình",
+            "text": "Vật lý trị liệu hai lần mỗi ngày."
+          }
+        },
+        {
+          "title": "Về nhà với một kế hoạch",
+          "hold": "Coach → {{n}}",
+          "text": "Về nhà với khung tập đi, vật lý trị liệu tại nhà 3 lần mỗi tuần, dùng lại apixaban, đã lắp đèn cảm biến chuyển động.",
+          "decides": "Các bác sĩ chọn kế hoạch. {{n}} quyết định ai được xem.",
+          "agents": {
+            "courier": [
+              "Chuyển tóm tắt xuất viện thành kế hoạch trong ứng dụng của {{her}}"
+            ],
+            "coach": [
+              "Giải thích cách đứng dậy an toàn bằng lời",
+              "Kiểm tra xem {{she}} đã hiểu chưa"
+            ]
+          },
+          "phone": {
+            "title": "Noa Coach"
+          }
+        },
+        {
+          "title": "Hồi phục tại nhà",
+          "hold": "Navigator → bác sĩ",
+          "text": "Hai tuần ở nhà. Nhập mức huyết áp tụt khi đứng hôm nay và xem Noa làm gì.",
+          "decides": "Navigator gửi bằng chứng. Nó không bao giờ thay đổi thuốc.",
+          "agents": {
+            "guardian": [
+              "Theo dõi vận động và số lần đi vệ sinh ban đêm"
+            ],
+            "voice": [
+              "Thực hiện kiểm tra giọng nói hằng ngày"
+            ],
+            "navigator": [
+              "Kiểm tra chỉ số huyết áp khi đứng",
+              "Chỉ chuyển đi khi cần bác sĩ"
+            ]
+          }
+        },
+        {
+          "title": "Bác sĩ hành động",
+          "hold": "Bác sĩ → Coach",
+          "decides": "BS. Bùi Phương quyết định về thuốc.",
+          "agents": {
+            "navigator": [
+              "Đưa cảnh báo vào danh sách công việc của bác sĩ gia đình"
+            ],
+            "coach": [
+              "Giải thích thay đổi cho {{n}} và kiểm tra xem {{she}} đã hiểu chưa"
+            ]
+          }
+        },
+        {
+          "title": "Báo cáo cho Sở Y tế",
+          "hold": "Analyst → DoH",
+          "decides": "Bệnh viện ký duyệt báo cáo.",
+          "agents": {
+            "analyst": [
+              "Thống kê các chỉ số lộ trình té ngã",
+              "Xoá tên"
+            ]
+          }
+        }
+      ]
+    },
+    "fall_minor": {
+      "name": "Té ngã, đã đứng dậy an toàn",
+      "steps": [
+        {
+          "title": "Noa hướng dẫn {{herO}} đứng dậy",
+          "hold": "Voice → {{n}}",
+          "text": "{{n}} có thể đứng dậy và giọng nói của {{her}} bình thường, nên Noa không gọi 998. Thay vào đó, Noa hướng dẫn {{herO}}.",
+          "done": "An toàn, và không ai bị đánh thức vô ích.",
+          "decides": "Không cần xe cấp cứu: {{n}} đã đứng dậy, nói rõ ràng và không đau.",
+          "agents": {
+            "voice": [
+              "Hướng dẫn {{herO}} từng bước đứng dậy an toàn",
+              "Lặp lại kiểm tra giọng nói khi {{she}} đã ngồi"
+            ],
+            "guardian": [
+              "Theo dõi sát vận động trong suốt phần còn lại của đêm"
+            ]
+          },
+          "items": [
+            {
+              "title": "Voice hướng dẫn {{n}}",
+              "detail": "“Lăn nghiêng người, bò đến ghế, nghỉ một lát rồi ngồi lên.”"
+            },
+            {
+              "title": "{{n}} đã ngồi",
+              "detail": "Không đau. Kiểm tra giọng nói bình thường."
+            },
+            {
+              "title": "{{f1s}} nhận được tin nhắn",
+              "detail": "Bị té, đã đứng dậy với sự giúp đỡ của Noa, ổn. Không cần đến ngay."
+            },
+            {
+              "title": "Guardian theo dõi sát",
+              "detail": "Kiểm tra vận động mỗi 15 phút cho đến sáng."
+            }
+          ],
+          "phone": {
+            "title": "Bạn an toàn rồi",
+            "text": "Noa đang trông chừng suốt phần còn lại của đêm."
+          },
+          "fam": {
+            "who": "{{f1s}}",
+            "text": "Bị té, đã đứng dậy với sự giúp đỡ của Noa, ổn."
+          }
+        },
+        {
+          "title": "Đánh giá nguy cơ té ngã",
+          "hold": "Navigator → phòng khám",
+          "btn": "Đặt lịch đánh giá nguy cơ té ngã",
+          "text": "Dù không bị thương, một cú té vẫn là lời cảnh báo. Noa đảm bảo có người tìm hiểu lý do.",
+          "done": "Đã đặt lịch đánh giá vào tuần sau.",
+          "decides": "Phòng khám quyết định cần thay đổi gì.",
+          "agents": {
+            "navigator": [
+              "Đặt lịch đánh giá nguy cơ té ngã trong 7 ngày",
+              "Gửi dữ liệu đêm qua: thời gian nằm trên sàn, số lần đi vệ sinh"
+            ],
+            "insight": [
+              "Gợi ý kiểm tra huyết áp khi đứng"
+            ]
+          },
+          "packet": [
+            {
+              "title": "Té ngã",
+              "detail": "{{t0}}, đứng dậy sau 4 phút"
+            },
+            {
+              "title": "Thuốc chống đông",
+              "detail": "Không có",
+              "anticoag": {
+                "detail": "Apixaban (không có triệu chứng ở đầu, giọng nói bình thường)"
+              }
+            },
+            {
+              "title": "Diễn tiến",
+              "detail": "Tuần này đi vệ sinh 3 lần mỗi đêm (thường là 1)"
+            },
+            {
+              "title": "Yêu cầu",
+              "detail": "Đánh giá nguy cơ té ngã và huyết áp khi đứng"
+            }
+          ],
+          "phone": {
+            "title": "Đánh giá nguy cơ té ngã",
+            "text": "Đã đặt lịch vào thứ Ba tuần sau, 10:00."
+          }
+        },
+        {
+          "title": "Tại nhà",
+          "hold": "Navigator → bác sĩ",
+          "text": "Nhập mức huyết áp tụt khi đứng hôm nay và xem Noa làm gì.",
+          "decides": "Navigator gửi bằng chứng. Nó không bao giờ thay đổi thuốc.",
+          "agents": {
+            "guardian": [
+              "Theo dõi vận động ban đêm"
+            ],
+            "voice": [
+              "Thực hiện kiểm tra giọng nói hằng ngày"
+            ],
+            "navigator": [
+              "Kiểm tra chỉ số huyết áp khi đứng"
+            ]
+          }
+        },
+        {
+          "title": "Bác sĩ hành động",
+          "hold": "Bác sĩ → Coach",
+          "decides": "Bác sĩ gia đình quyết định về thuốc.",
+          "agents": {
+            "navigator": [
+              "Đưa cảnh báo vào danh sách công việc của bác sĩ gia đình"
+            ],
+            "coach": [
+              "Giải thích thay đổi cho {{n}}"
+            ]
+          }
+        },
+        {
+          "title": "Báo cáo cho Sở Y tế",
+          "hold": "Analyst → DoH",
+          "decides": "Trung tâm y tế ký duyệt báo cáo.",
+          "agents": {
+            "analyst": [
+              "Thống kê các ca té ngã được xử trí tại nhà",
+              "Xoá tên"
+            ]
+          }
+        }
+      ]
+    },
+    "hypo_home": {
+      "name": "Hạ đường huyết, xử trí tại nhà",
+      "steps": [
+        {
+          "title": "Xử trí tại nhà",
+          "hold": "Coach → {{n}}",
+          "text": "{{n}} trả lời rõ ràng, nên Noa xử trí hạ đường huyết tại nhà trước. Bạn nhập đường huyết sau 15 phút.",
+          "decides": "{{n}} đang trả lời rõ ràng, nên chưa cần xe cấp cứu. Nếu hai lần kiểm tra lại đều không cải thiện, Responder sẽ gọi 998.",
+          "agents": {
+            "coach": [
+              "Nói với {{herO}} chính xác cần dùng gì: 15 g đường hấp thu nhanh",
+              "Kiểm tra lại sau 15 phút"
+            ],
+            "guardian": [
+              "Theo dõi cảm biến đường huyết từng phút"
+            ],
+            "responder": [
+              "Sẵn sàng: gọi 998 nếu đường huyết không tăng sau hai lần thử"
+            ]
+          },
+          "phone": {
+            "title": "Noa Coach",
+            "text": "Uống ly nước ép cạnh giường ngay bây giờ. Tôi sẽ kiểm tra lại sau 15 phút."
+          },
+          "fam": {
+            "who": "{{f1s}}",
+            "text": "Noa đã đánh thức {{n}}: đường huyết thấp, đang uống nước ép. Noa đang theo dõi."
+          }
+        },
+        {
+          "title": "Bác sĩ xem lại insulin",
+          "hold": "Navigator → bác sĩ",
+          "btn": "Xem lại liều insulin",
+          "text": "Hạ đường huyết ban đêm là dấu hiệu liều thuốc chưa phù hợp. Noa đảm bảo bác sĩ xem ngay trong buổi sáng hôm đó.",
+          "done": "Đã giảm insulin ban đêm từ 24 xuống 20 đơn vị.",
+          "decides": "Bác sĩ quyết định liều insulin mới.",
+          "agents": {
+            "navigator": [
+              "Gửi đường cong đường huyết ban đêm cho bác sĩ gia đình trước khi phòng khám mở cửa"
+            ],
+            "insight": [
+              "Lưu ý chức năng thận đã giảm, nên insulin tồn tại lâu hơn"
+            ]
+          },
+          "packet": [
+            {
+              "title": "Đêm qua",
+              "detail": "Đường huyết {{glu}} lúc {{t0}}; hồi phục sau khi dùng đường hấp thu nhanh"
+            },
+            {
+              "title": "Insulin",
+              "detail": "{{meds}}"
+            },
+            {
+              "title": "Thận",
+              "detail": "eGFR 52: insulin tồn tại lâu hơn"
+            },
+            {
+              "title": "Yêu cầu",
+              "detail": "Xem lại insulin ban đêm ngay hôm nay"
+            }
+          ],
+          "phone": {
+            "title": "Bác sĩ đã có các chỉ số của bạn",
+            "text": "Hãy chờ cuộc gọi vào sáng nay."
+          }
+        },
+        {
+          "title": "Noa giải thích thay đổi",
+          "hold": "Coach → {{n}}",
+          "text": "Insulin glargine ban đêm đã giảm xuống 20 đơn vị.",
+          "decides": "Bác sĩ chọn liều. {{n}} quyết định ai được xem.",
+          "agents": {
+            "coach": [
+              "Giải thích liều mới và các dấu hiệu cảnh báo bằng lời",
+              "Kiểm tra xem {{he}} đã hiểu chưa"
+            ]
+          },
+          "phone": {
+            "title": "Noa Coach"
+          }
+        },
+        {
+          "title": "Những đêm ở nhà",
+          "hold": "Navigator → phòng khám",
+          "text": "Một tuần sau. Nhập đường huyết thấp nhất ban đêm và xem Noa có cần hành động không.",
+          "decides": "Navigator gửi bằng chứng. Nó không bao giờ thay đổi insulin.",
+          "agents": {
+            "guardian": [
+              "Theo dõi cảm biến đường huyết mỗi đêm"
+            ],
+            "voice": [
+              "Thực hiện kiểm tra giọng nói hằng ngày"
+            ],
+            "navigator": [
+              "Kiểm tra đường huyết thấp nhất ban đêm trong tuần này"
+            ]
+          }
+        },
+        {
+          "title": "Phòng khám hành động",
+          "hold": "Phòng khám → Coach",
+          "decides": "Bác sĩ đái tháo đường quyết định liều.",
+          "agents": {
+            "navigator": [
+              "Đưa cảnh báo vào danh sách công việc của phòng khám đái tháo đường"
+            ],
+            "coach": [
+              "Giải thích mọi thay đổi cho {{n}}"
+            ]
+          }
+        },
+        {
+          "title": "Báo cáo cho Sở Y tế",
+          "hold": "Analyst → DoH",
+          "decides": "Trung tâm y tế ký duyệt báo cáo.",
+          "agents": {
+            "analyst": [
+              "Thống kê các ca hạ đường huyết ban đêm xử trí tại nhà",
+              "Xoá tên"
+            ]
+          }
+        }
+      ]
+    },
+    "hypo_em": {
+      "name": "Cấp cứu: hạ đường huyết nặng",
+      "steps": [
+        {
+          "title": "Noa gọi trợ giúp",
+          "hold": "Responder → 998",
+          "text": "Đường huyết thấp và không trả lời rõ ràng: đây là tình huống cấp cứu. Noa gọi 998 và đồng thời đánh thức người ở nhà bên.",
+          "done": "Đã tiêm glucagon; xe cấp cứu đang đến.",
+          "decides": "Điều hành viên 998 điều xe cấp cứu. {{f1s}} tiêm glucagon.",
+          "agents": {
+            "responder": [
+              "Gọi 998 theo kịch bản cố định; điều hành viên là người thật tiếp nhận",
+              "Đồng thời đánh thức {{f1s}} bằng chuông báo to trên điện thoại"
+            ],
+            "coach": [
+              "Hướng dẫn {{f1s}} dùng bút tiêm glucagon trong ngăn kéo"
+            ]
+          },
+          "items": [
+            {
+              "title": "Responder gọi 998 · điều hành viên tiếp nhận",
+              "detail": "Đã điều xe cấp cứu"
+            },
+            {
+              "title": "Responder đánh thức {{f1}}",
+              "detail": "“{{She}} không tỉnh hẳn được.”"
+            },
+            {
+              "title": "Coach hướng dẫn {{f1s}}",
+              "detail": "“Đừng cho ăn hay uống nếu {{she}} không nuốt được. Dùng bút tiêm glucagon trong ngăn kéo.”"
+            },
+            {
+              "title": "{{f1s}} tiêm glucagon",
+              "detail": "Noa ghi lại thời gian cho nhân viên cấp cứu."
+            }
+          ],
+          "phone": {
+            "title": "Trợ giúp đang đến",
+            "text": "{{f1s}} đang ở bên bạn."
+          },
+          "fam": {
+            "who": "{{f2s}}",
+            "text": "Noa: đường huyết của {{n}} rất thấp; đã gọi xe cấp cứu, {{f1s}} đang ở bên {{herO}}."
+          }
+        },
+        {
+          "title": "Gói hồ sơ gửi trước",
+          "hold": "Courier → Khoa cấp cứu",
+          "btn": "Chuẩn bị glucose tiêm tĩnh mạch",
+          "text": "Đội ngũ biết nguyên nhân trước khi {{he}} đến, nên không ai mất thời gian kiểm tra đột quỵ.",
+          "done": "Glucose tiêm tĩnh mạch đã sẵn sàng khi đến nơi.",
+          "decides": "Bác sĩ cấp cứu quyết định điều trị.",
+          "agents": {
+            "courier": [
+              "Gửi đường cong đường huyết, liều insulin và thời điểm tiêm glucagon"
+            ]
+          },
+          "packet": [
+            {
+              "title": "Đường huyết",
+              "detail": "{{glu}} mmol/L lúc {{t0}}, giảm liên tục trong 3 giờ"
+            },
+            {
+              "title": "Glucagon",
+              "detail": "{{f1s}} tiêm, 6 phút sau cảnh báo"
+            },
+            {
+              "title": "Insulin",
+              "detail": "{{meds}}"
+            },
+            {
+              "title": "Thận",
+              "detail": "eGFR 52: insulin tồn tại lâu hơn"
+            },
+            {
+              "title": "Kiểm tra giọng nói",
+              "detail": "{{speech}}"
+            }
+          ],
+          "phone": {
+            "title": "Đang đến {{hosp}}",
+            "text": "Đội ngũ biết đường huyết của bạn đang thấp."
+          }
+        },
+        {
+          "title": "Điều trị cấp cứu",
+          "hold": "Đội cấp cứu",
+          "text": "Ghi chú của bệnh viện được đưa trở lại hồ sơ của {{her}}.",
+          "done": "Đã hồi phục; đã giảm insulin.",
+          "decides": "Các bác sĩ quyết định điều trị.",
+          "agents": {
+            "courier": [
+              "Lưu ghi chú của bệnh viện"
+            ],
+            "voice": [
+              "Cập nhật tin tức cho {{f1s}} và {{f2s}}"
+            ]
+          },
+          "items": [
+            {
+              "title": "Nhập viện",
+              "detail": "Đường huyết 3.4 sau khi tiêm glucagon. Lơ mơ."
+            },
+            {
+              "title": "Glucose tiêm tĩnh mạch",
+              "detail": "Đường huyết 7.8. Tỉnh táo và nói chuyện được."
+            },
+            {
+              "title": "Nguyên nhân",
+              "detail": "Liều insulin quá cao so với chức năng thận của {{her}}."
+            },
+            {
+              "title": "Theo dõi trong 6 giờ",
+              "detail": "Ổn định. Bác sĩ giảm insulin ban đêm xuống 20 đơn vị."
+            }
+          ],
+          "phone": {
+            "title": "Khoa cấp cứu",
+            "text": "Gia đình bạn đã được cập nhật tin tức."
+          },
+          "fam": {
+            "who": "Gia đình",
+            "text": "Tỉnh táo và nói chuyện được. Về nhà trong hôm nay."
+          }
+        },
+        {
+          "title": "Về nhà với một kế hoạch",
+          "hold": "Coach → {{n}}",
+          "text": "Insulin ban đêm đã giảm xuống 20 đơn vị. Đã thay bút tiêm glucagon.",
+          "decides": "Bác sĩ chọn liều. {{n}} quyết định ai được xem.",
+          "agents": {
+            "courier": [
+              "Chuyển thư xuất viện thành kế hoạch trong ứng dụng của {{her}}"
+            ],
+            "coach": [
+              "Giải thích liều mới và các dấu hiệu cảnh báo",
+              "Kiểm tra xem {{he}} đã hiểu chưa"
+            ]
+          },
+          "phone": {
+            "title": "Noa Coach"
+          }
+        },
+        {
+          "title": "Những đêm ở nhà",
+          "hold": "Navigator → phòng khám",
+          "text": "Nhập đường huyết thấp nhất ban đêm trong tuần này.",
+          "decides": "Navigator gửi bằng chứng. Nó không bao giờ thay đổi insulin.",
+          "agents": {
+            "guardian": [
+              "Theo dõi cảm biến đường huyết mỗi đêm"
+            ],
+            "voice": [
+              "Thực hiện kiểm tra giọng nói hằng ngày"
+            ],
+            "navigator": [
+              "Kiểm tra đường huyết thấp nhất ban đêm trong tuần này"
+            ]
+          }
+        },
+        {
+          "title": "Phòng khám hành động",
+          "hold": "Phòng khám → Coach",
+          "decides": "Bác sĩ đái tháo đường quyết định liều.",
+          "agents": {
+            "navigator": [
+              "Đưa cảnh báo vào danh sách công việc của phòng khám đái tháo đường"
+            ],
+            "coach": [
+              "Giải thích mọi thay đổi cho {{n}}"
+            ]
+          }
+        },
+        {
+          "title": "Báo cáo cho Sở Y tế",
+          "hold": "Analyst → DoH",
+          "decides": "Bệnh viện ký duyệt báo cáo.",
+          "agents": {
+            "analyst": [
+              "Thống kê các ca hạ đường huyết nặng và cách xử trí",
+              "Xoá tên"
+            ]
+          }
+        }
+      ]
+    },
+    "hf_clinic": {
+      "name": "Ứ dịch: điều dưỡng khám trong ngày",
+      "steps": [
+        {
+          "title": "Điều dưỡng khám trong ngày",
+          "hold": "Navigator → điều dưỡng",
+          "btn": "Chấp nhận khung giờ trong ngày",
+          "text": "Tăng cân và chỉ khó thở khi nằm ngửa: một cảnh báo sớm. Nếu xử trí ngay hôm nay, thường tránh được nhập viện.",
+          "done": "Được khám lúc 11:30 hôm nay.",
+          "decides": "Điều dưỡng quyết định có thay đổi điều trị hay không.",
+          "agents": {
+            "navigator": [
+              "Đặt lịch điều dưỡng suy tim trong hôm nay, không gọi 998"
+            ],
+            "courier": [
+              "Gửi dữ liệu 7 ngày về cân nặng, oxy và câu trả lời của {{her}}"
+            ]
+          },
+          "packet": [
+            {
+              "title": "Cân nặng",
+              "detail": "Tăng {{wt}} kg trong 3 ngày"
+            },
+            {
+              "title": "Oxy",
+              "detail": "{{spo2}}%"
+            },
+            {
+              "title": "{{n}} cho biết",
+              "detail": "{{answer}}"
+            },
+            {
+              "title": "Thuốc đang dùng",
+              "detail": "{{meds}}"
+            },
+            {
+              "title": "Tiền sử bệnh",
+              "detail": "{{hist}}"
+            }
+          ],
+          "phone": {
+            "title": "Điều dưỡng đến khám hôm nay",
+            "text": "Rania sẽ khám cho bạn lúc 11:30."
+          },
+          "fam": {
+            "who": "{{f1s}}",
+            "text": "Noa đã đặt lịch điều dưỡng khám cho {{n}} hôm nay lúc 11:30."
+          }
+        },
+        {
+          "title": "Được khám trong ngày",
+          "hold": "Điều dưỡng",
+          "text": "Ghi chú của điều dưỡng được đưa trở lại hồ sơ của {{her}}.",
+          "done": "Đã điều trị tại nhà.",
+          "decides": "Điều dưỡng và bác sĩ tim mạch quyết định liều thuốc.",
+          "agents": {
+            "courier": [
+              "Lưu ghi chú của điều dưỡng"
+            ],
+            "voice": [
+              "Báo cho {{f1s}} kế hoạch bằng lời dễ hiểu"
+            ]
+          },
+          "items": [
+            {
+              "title": "Điều dưỡng thăm khám",
+              "detail": "Sưng mắt cá chân, nghe phổi có ran ở đáy phổi, tăng {{wt}} kg."
+            },
+            {
+              "title": "Kế hoạch cùng bác sĩ tim mạch",
+              "detail": "Furosemide 40 → 80 mg trong 3 ngày."
+            },
+            {
+              "title": "Xét nghiệm máu",
+              "detail": "Chức năng thận và kali; kiểm tra lại sau 3 ngày."
+            },
+            {
+              "title": "Về nhà trong ngày",
+              "detail": "Không phải nhập viện."
+            }
+          ],
+          "phone": {
+            "title": "Đã được khám hôm nay",
+            "text": "Uống gấp đôi thuốc lợi tiểu trong 3 ngày."
+          },
+          "fam": {
+            "who": "Gia đình",
+            "text": "Đã điều trị tại nhà: thêm thuốc lợi tiểu trong 3 ngày."
+          }
+        },
+        {
+          "title": "Noa giải thích kế hoạch",
+          "hold": "Coach → {{n}}",
+          "text": "Furosemide 80 mg trong 3 ngày, sau đó trở lại 40 mg. Cân mỗi sáng.",
+          "decides": "Điều dưỡng chọn liều. {{n}} quyết định ai được xem.",
+          "agents": {
+            "coach": [
+              "Giải thích liều gấp đôi và việc cân mỗi ngày bằng lời",
+              "Kiểm tra xem {{she}} đã hiểu chưa"
+            ]
+          },
+          "phone": {
+            "title": "Noa Coach"
+          }
+        },
+        {
+          "title": "Những buổi sáng ở nhà",
+          "hold": "Navigator → điều dưỡng",
+          "text": "Bốn ngày sau. Nhập cân nặng hôm nay so với cân nặng khô.",
+          "decides": "Navigator gửi bằng chứng. Nó không bao giờ thay đổi thuốc.",
+          "agents": {
+            "guardian": [
+              "Đọc cân và chỉ số oxy mỗi sáng"
+            ],
+            "voice": [
+              "Thực hiện kiểm tra giọng nói hằng ngày"
+            ],
+            "navigator": [
+              "Kiểm tra cân nặng so với cân nặng khô"
+            ]
+          }
+        },
+        {
+          "title": "Điều dưỡng hành động",
+          "hold": "Điều dưỡng → Coach",
+          "decides": "Điều dưỡng quyết định liều.",
+          "agents": {
+            "navigator": [
+              "Đưa cảnh báo vào danh sách công việc của điều dưỡng"
+            ],
+            "coach": [
+              "Giải thích mọi thay đổi cho {{n}}"
+            ]
+          }
+        },
+        {
+          "title": "Báo cáo cho Sở Y tế",
+          "hold": "Analyst → DoH",
+          "decides": "Bệnh viện ký duyệt báo cáo.",
+          "agents": {
+            "analyst": [
+              "Thống kê các cảnh báo được xử lý trong ngày và số ca nhập viện được tránh",
+              "Xoá tên"
+            ]
+          }
+        }
+      ]
+    },
+    "hf_em": {
+      "name": "Cấp cứu: khó thở khi nghỉ ngơi",
+      "steps": [
+        {
+          "title": "Noa gọi trợ giúp",
+          "hold": "Responder → 998",
+          "text": "Khó thở khi nghỉ ngơi là tình huống cấp cứu. Noa gọi 998 ngay lập tức.",
+          "done": "Trợ giúp đang trên đường đến.",
+          "decides": "Điều hành viên 998 điều xe cấp cứu.",
+          "agents": {
+            "responder": [
+              "Gọi 998 theo kịch bản cố định; điều hành viên là người thật tiếp nhận",
+              "Đồng thời gọi {{f1s}}"
+            ],
+            "voice": [
+              "“Hãy ngồi thẳng lưng, thả chân xuống. Trợ giúp đang đến.”"
+            ]
+          },
+          "items": [
+            {
+              "title": "Responder gọi 998 · điều hành viên tiếp nhận",
+              "detail": "Đã điều xe cấp cứu"
+            },
+            {
+              "title": "Voice nói với {{n}}",
+              "detail": "“Hãy ngồi thẳng lưng, thả chân xuống. Trợ giúp đang đến.”"
+            },
+            {
+              "title": "Responder gọi {{f1}}",
+              "detail": "Đang trên đường đến"
+            },
+            {
+              "title": "Courier chuẩn bị gói hồ sơ",
+              "detail": "Tăng {{wt}} kg trong 3 ngày, oxy {{spo2}}%"
+            }
+          ],
+          "phone": {
+            "title": "Trợ giúp đang đến",
+            "text": "Hãy ngồi thẳng lưng, thả chân xuống."
+          },
+          "fam": {
+            "who": "{{f1s}}",
+            "text": "“Con đang đến.”"
+          }
+        },
+        {
+          "title": "Gói hồ sơ gửi trước",
+          "hold": "Courier → Khoa cấp cứu",
+          "btn": "Báo cho đội tim mạch",
+          "text": "Đội ngũ thấy được tình trạng ứ dịch tích tụ trong 3 ngày trước khi {{she}} đến.",
+          "done": "Đã báo cho đội tim mạch.",
+          "decides": "Bác sĩ cấp cứu quyết định điều trị.",
+          "agents": {
+            "courier": [
+              "Gửi dữ liệu 7 ngày về cân nặng và oxy, thuốc đang dùng và tiền sử bệnh"
+            ]
+          },
+          "packet": [
+            {
+              "title": "Cân nặng",
+              "detail": "Tăng {{wt}} kg trong 3 ngày"
+            },
+            {
+              "title": "Oxy",
+              "detail": "{{spo2}}%"
+            },
+            {
+              "title": "{{n}} cho biết",
+              "detail": "{{answer}}"
+            },
+            {
+              "title": "Thuốc đang dùng",
+              "detail": "{{meds}}"
+            },
+            {
+              "title": "Tiền sử bệnh",
+              "detail": "{{hist}}"
+            },
+            {
+              "title": "Đường huyết",
+              "detail": "{{glu}} mmol/L, dưới 4.0"
+            }
+          ],
+          "phone": {
+            "title": "Đang đến {{hosp}}",
+            "text": "Đội ngũ biết bạn đang đến."
+          }
+        },
+        {
+          "title": "Điều trị cấp cứu",
+          "hold": "Đội cấp cứu",
+          "text": "Ghi chú của bệnh viện được đưa trở lại hồ sơ của {{her}}.",
+          "done": "Đã điều trị và nhập viện.",
+          "decides": "Các bác sĩ quyết định điều trị.",
+          "agents": {
+            "courier": [
+              "Lưu ghi chú của bệnh viện"
+            ],
+            "voice": [
+              "Cập nhật tin tức cho gia đình"
+            ]
+          },
+          "items": [
+            {
+              "title": "Nhập viện",
+              "detail": "Oxy thấp, có dịch ở phổi."
+            },
+            {
+              "title": "Điều trị",
+              "detail": "Thở oxy và truyền thuốc lợi tiểu qua đường tĩnh mạch. Do bác sĩ quyết định."
+            },
+            {
+              "title": "X-quang ngực",
+              "detail": "Có dịch ở cả hai phổi."
+            },
+            {
+              "title": "Nhập viện nội trú",
+              "detail": "Khoa tim mạch trong 3 ngày."
+            }
+          ],
+          "phone": {
+            "title": "Khoa tim mạch",
+            "text": "Gia đình bạn đã được cập nhật tin tức."
+          },
+          "fam": {
+            "who": "Gia đình",
+            "text": "Nhập khoa tim mạch trong 3 ngày."
+          }
+        },
+        {
+          "title": "Về nhà với một kế hoạch",
+          "hold": "Coach → {{n}}",
+          "text": "Đã điều chỉnh thuốc lợi tiểu, cân mỗi sáng, điều dưỡng gọi lại sau 48 giờ.",
+          "decides": "Bác sĩ chọn kế hoạch. {{n}} quyết định ai được xem.",
+          "agents": {
+            "courier": [
+              "Chuyển thư xuất viện thành kế hoạch trong ứng dụng của {{her}}"
+            ],
+            "coach": [
+              "Giải thích liều thuốc và việc cân mỗi ngày",
+              "Kiểm tra xem {{she}} đã hiểu chưa"
+            ]
+          },
+          "phone": {
+            "title": "Noa Coach"
+          }
+        },
+        {
+          "title": "Những buổi sáng ở nhà",
+          "hold": "Navigator → điều dưỡng",
+          "text": "Nhập cân nặng hôm nay so với cân nặng khô.",
+          "decides": "Navigator gửi bằng chứng. Nó không bao giờ thay đổi thuốc.",
+          "agents": {
+            "guardian": [
+              "Đọc cân và chỉ số oxy mỗi sáng"
+            ],
+            "voice": [
+              "Thực hiện kiểm tra giọng nói hằng ngày"
+            ],
+            "navigator": [
+              "Kiểm tra cân nặng so với cân nặng khô"
+            ]
+          }
+        },
+        {
+          "title": "Điều dưỡng hành động",
+          "hold": "Điều dưỡng → Coach",
+          "decides": "Điều dưỡng quyết định liều.",
+          "agents": {
+            "navigator": [
+              "Đưa cảnh báo vào danh sách công việc của điều dưỡng"
+            ],
+            "coach": [
+              "Giải thích mọi thay đổi cho {{n}}"
+            ]
+          }
+        },
+        {
+          "title": "Báo cáo cho Sở Y tế",
+          "hold": "Analyst → DoH",
+          "decides": "Bệnh viện ký duyệt báo cáo.",
+          "agents": {
+            "analyst": [
+              "Thống kê số ca nhập viện và các cảnh báo sớm bị bỏ sót",
+              "Xoá tên"
+            ]
+          }
+        }
+      ]
+    },
+    "fam": {
+      "name": "Hộ chiếu sức khỏe gia đình"
+    }
+  },
+  "stepLabel": {
+    "help": "Trợ giúp",
+    "pre_arrival": "Trước khi đến",
+    "treatment": "Điều trị",
+    "screening": "Sàng lọc",
+    "discharge": "Xuất viện",
+    "monitor": "Theo dõi",
+    "hospital": "Bệnh viện",
+    "department": "Sở Y tế",
+    "doctor": "Bác sĩ",
+    "guide": "Hướng dẫn",
+    "review": "Xem lại",
+    "treat": "Xử trí",
+    "explain": "Giải thích",
+    "clinic": "Phòng khám",
+    "same_day": "Trong ngày",
+    "nurse": "Điều dưỡng",
+    "alert": "Cảnh báo",
+    "passport": "Hộ chiếu sức khỏe",
+    "book": "Đặt lịch",
+    "visit": "Khám",
+    "result": "Kết quả",
+    "care": "Chăm sóc",
+    "follow_up": "Theo dõi sau đó",
+    "visits": "Lượt khám",
+    "results": "Kết quả"
+  },
+  "flow": {
+    "998_operator": "Điều hành viên 998",
+    "f2s": "{{f2s}}",
+    "emergency_stroke_team": "Đội đột quỵ cấp cứu",
+    "stroke_team": "Đội đột quỵ",
+    "family": "Gia đình",
+    "stroke_unit": "Đơn vị đột quỵ",
+    "family_screening": "Sàng lọc gia đình",
+    "hospital": "Bệnh viện",
+    "n": "{{n}}",
+    "stroke_clinic": "Phòng khám đột quỵ",
+    "department_of_health": "Sở Y tế",
+    "emergency_team": "Đội cấp cứu",
+    "ward": "Khoa",
+    "home_safety": "An toàn tại nhà",
+    "family_doctor": "Bác sĩ gia đình",
+    "falls_clinic": "Phòng khám té ngã",
+    "health_centre": "Trung tâm y tế",
+    "doctor": "Bác sĩ",
+    "diabetes_clinic": "Phòng khám đái tháo đường",
+    "f1s": "{{f1s}}",
+    "heart_failure_nurse": "Điều dưỡng suy tim",
+    "nurse": "Điều dưỡng",
+    "sensors": "Cảm biến",
+    "passport": "Hộ chiếu sức khỏe",
+    "addr": "{{addr}}",
+    "clinic_team": "Đội ngũ phòng khám",
+    "clinic": "Phòng khám",
+    "team_or_passport": "Đội ngũ hoặc hộ chiếu sức khỏe",
+    "team": "{{team}}",
+    "signals": "Tín hiệu",
+    "clinics": "Các phòng khám",
+    "teams_and_family": "Đội ngũ và gia đình",
+    "khalid": "Khang",
+    "sultan": "Tùng",
+    "teams": "Các đội ngũ",
+    "health_centres": "Các trung tâm y tế"
+  },
+  "pipe": {
+    "emergency_always_share": "khẩn cấp: luôn chia sẻ",
+    "call_list_run": "đã gọi theo danh sách",
+    "packet_built": "đã lập gói hồ sơ",
+    "pre_alert_sent": "đã gửi báo trước",
+    "stroke_team": "đội đột quỵ",
+    "stroke_unit_results": "kết quả đơn vị đột quỵ",
+    "record_updated": "đã cập nhật hồ sơ",
+    "plan_app": "kế hoạch → ứng dụng",
+    "routine_clinic_family": "thường quy: phòng khám + gia đình",
+    "plan_received": "đã nhận kế hoạch",
+    "bp_cuff_pill_box": "máy đo huyết áp, hộp thuốc",
+    "speech_check": "kiểm tra giọng nói",
+    "reading_checked": "đã kiểm tra chỉ số",
+    "clinic_acts": "phòng khám hành động",
+    "monthly_report": "báo cáo hằng tháng",
+    "report_received": "đã nhận báo cáo",
+    "ed_results": "kết quả khoa cấp cứu",
+    "ward_results": "kết quả khoa điều trị",
+    "bp_cuff_motion_sensors": "máy đo huyết áp, cảm biến chuyển động",
+    "doctor_acts": "bác sĩ hành động",
+    "routine_family_note": "thường quy: tin nhắn cho gia đình",
+    "guided_at_home": "hướng dẫn tại nhà",
+    "review_booked": "đã đặt lịch xem lại",
+    "bp_cuff": "máy đo huyết áp",
+    "treat_at_home": "xử trí tại nhà",
+    "doctor_reviews": "bác sĩ xem lại",
+    "glucose_sensor": "cảm biến đường huyết",
+    "routine_shared": "thường quy: chia sẻ",
+    "routed": "đã chuyển đi",
+    "same_day_slot": "khung giờ trong ngày",
+    "nurse_notes": "ghi chú của điều dưỡng",
+    "scale_oxygen": "cân, oxy",
+    "nurse_acts": "điều dưỡng hành động",
+    "family_consent": "sự đồng ý của gia đình",
+    "slot_found": "đã tìm được khung giờ",
+    "booking_sent": "đã gửi lịch hẹn",
+    "visit_recorded": "đã ghi nhận lượt khám",
+    "result_routed": "đã chuyển kết quả",
+    "referral_accepted": "đã chấp nhận chuyển tuyến",
+    "explained": "đã giải thích",
+    "loop_closed": "đã khép vòng",
+    "visits_recorded": "đã ghi nhận các lượt khám",
+    "results_routed": "đã chuyển các kết quả",
+    "loops_closed": "đã khép các vòng",
+    "working": "đang xử lý…",
+    "ruleMet": "đạt quy tắc {{rule}}",
+    "voiceCheck": "kiểm tra giọng nói",
+    "stored": "đã lưu",
+    "decided": "đã quyết định: {{rule}}"
+  },
+  "stepZero": {
+    "home": {
+      "title": "Tại nhà",
+      "hold": "Guardian → Voice",
+      "decides": "Tại nhà, các agent chỉ quyết định cách phản ứng. Chúng không bao giờ chẩn đoán.",
+      "agents": {
+        "guardian": [
+          "Theo dõi nhịp tim, vận động, té ngã, đường huyết, cân nặng và oxy so với mức bình thường của riêng {{her}}",
+          "Áp dụng các quy tắc R1 đến R4 và chỉ bắt đầu kiểm tra bằng giọng nói khi một quy tắc được đáp ứng"
+        ],
+        "voice": [
+          "Gọi {{n}} và thực hiện kiểm tra giọng nói",
+          "Hỏi một câu về những gì Guardian phát hiện"
+        ]
+      }
+    },
+    "passport": {
+      "title": "Hộ chiếu sức khỏe gia đình",
+      "hold": "Guardian → Voice",
+      "decides": "Gia đình quyết định: đặt lịch, đổi lịch hoặc từ chối.",
+      "agents": {
+        "guardian": [
+          "Theo dõi Hộ chiếu sức khỏe gia đình: việc gì đến hạn, của ai, trễ bao lâu",
+          "Kiểm tra điều kiện trước: tuổi, quốc tịch, giai đoạn cuộc sống"
+        ],
+        "voice": [
+          "Hỏi một câu để tìm ra rào cản, thay vì gửi thêm một lời nhắc"
+        ],
+        "insight": [
+          "Đưa vào điều khiến lần kiểm tra này quan trọng với gia đình này"
+        ]
+      }
+    }
+  },
+  "family": {
+    "members": {
+      "moza": {
+        "n": "Mai",
+        "rel": "Bà",
+        "relLower": "bà",
+        "sub": "Mẹ của Khang",
+        "src": [
+          "Corniche Stroke Centre",
+          "Al Bateen Family Health Centre"
+        ],
+        "how": "Gọi thoại bằng tiếng Ả Rập; gọi bà là bà Mai",
+        "dev": "Đồng hồ và máy đo huyết áp; Noa Voice gọi điện",
+        "fh": "Em trai bà Hùng: loãng xương"
+      },
+      "saeed": {
+        "n": "Sơn",
+        "rel": "Ông",
+        "relLower": "ông",
+        "sub": "Bố của An",
+        "src": [
+          "Capital General Hospital"
+        ],
+        "how": "Gọi điện thoại; con trai ông là Đạt hỗ trợ",
+        "dev": "Cảm biến đường huyết, máy đo huyết áp",
+        "fh": "Chưa ghi nhận tiền sử gia đình"
+      },
+      "khalid": {
+        "n": "Khang",
+        "rel": "Bố",
+        "relLower": "bố",
+        "sub": "giám sát hậu cần",
+        "src": [
+          "Al Khalidiya Family Health Centre"
+        ],
+        "how": "Tin nhắn ngắn: điều này có ý nghĩa gì với anh ấy",
+        "dev": "Ứng dụng InsideSync: đồng hồ, máy đo huyết áp, cân",
+        "fh": "Mẹ: đột quỵ và rung nhĩ lúc 77 tuổi · bố (cố Abdullah): nhồi máu cơ tim lúc 62 tuổi"
+      },
+      "amna": {
+        "n": "An",
+        "rel": "Mẹ",
+        "relLower": "mẹ",
+        "sub": "giáo viên",
+        "src": [
+          "Al Khalidiya Family Health Centre",
+          "Capital Women’s Hospital"
+        ],
+        "how": "Trong ứng dụng, một chạm, lịch gia đình",
+        "dev": "Ứng dụng InsideSync: đồng hồ",
+        "fh": "Bố (Sơn): đái tháo đường típ 2 · bản thân từng bị đái tháo đường thai kỳ"
+      },
+      "maitha": {
+        "n": "Thảo",
+        "rel": "Con gái",
+        "relLower": "con gái",
+        "sub": "điều dưỡng làm theo ca",
+        "src": [
+          "Al Khalidiya Family Health Centre",
+          "Capital Women’s Hospital"
+        ],
+        "how": "Trong ứng dụng, sau các ca đêm",
+        "dev": "Chỉ dùng điện thoại",
+        "fh": "Ông ngoại Sơn: đái tháo đường típ 2 · mẹ: đái tháo đường thai kỳ"
+      },
+      "sultan": {
+        "n": "Tùng",
+        "rel": "Con trai",
+        "relLower": "con trai",
+        "sub": "sinh viên đại học",
+        "src": [
+          "Al Khalidiya Family Health Centre",
+          "Phòng khám của trường đại học"
+        ],
+        "how": "Chỉ nhắn tin ngắn, vào buổi tối",
+        "dev": "Chỉ dùng điện thoại",
+        "fh": "Ông nội Abdullah: nhồi máu cơ tim lúc 62 tuổi · ông ngoại Sơn: đái tháo đường típ 2"
+      },
+      "hind": {
+        "n": "Hà",
+        "rel": "Cháu gái",
+        "relLower": "cháu gái",
+        "sub": "Con gái của Thảo",
+        "src": [
+          "Al Khalidiya Family Health Centre",
+          "Capital Women’s Hospital"
+        ],
+        "how": "Thông qua Thảo",
+        "dev": "—",
+        "fh": "—"
+      },
+      "hamdan": {
+        "n": "Huy",
+        "rel": "Cháu trai",
+        "relLower": "cháu trai",
+        "sub": "Con trai của Thảo",
+        "src": [
+          "Al Khalidiya Family Health Centre",
+          "Y tế học đường"
+        ],
+        "how": "Thông qua Thảo",
+        "dev": "—",
+        "fh": "—"
+      }
+    },
+    "sources": [
+      {
+        "name": "Corniche Stroke Centre",
+        "note": "Mai: đột quỵ, kế hoạch xuất viện"
+      },
+      {
+        "name": "Al Bateen Family Health Centre",
+        "note": "Mai: huyết áp, các lần sàng lọc trước đây"
+      },
+      {
+        "name": "Capital General Hospital",
+        "note": "Sơn: phòng khám đái tháo đường, cảm biến đường huyết"
+      },
+      {
+        "name": "Al Khalidiya Family Health Centre",
+        "note": "Khang, An, Thảo, Tùng, Hà, Huy: lượt khám, tiêm chủng, IFHAS"
+      },
+      {
+        "name": "Capital Women’s Hospital",
+        "note": "An và Thảo: thai kỳ và sinh nở"
+      },
+      {
+        "name": "Y tế học đường",
+        "note": "Huy: kiểm tra thị lực và tăng trưởng"
+      }
+    ],
+    "connections": {
+      "C1": {
+        "from": "Mai",
+        "t": "Mẹ của anh ấy bị đột quỵ và rung nhĩ",
+        "a": "Thêm đo huyết áp và nhịp tim vào các lần kiểm tra của Khang"
+      },
+      "C7": {
+        "from": "Cố Abdullah",
+        "t": "Bố của Khang bị nhồi máu cơ tim lúc 62 tuổi",
+        "a": "Không nằm trong điểm Framingham, nên Noa Insight hiển thị cạnh bảng dự báo"
+      },
+      "C2": {
+        "from": "Sơn",
+        "t": "Ông bị đái tháo đường típ 2",
+        "a": "Đưa HbA1c của An lên sớm hơn; làm HbA1c lần đầu cho Thảo và Tùng"
+      },
+      "C3": {
+        "from": "An (2001, 2005)",
+        "t": "Mẹ của chị bị đái tháo đường thai kỳ",
+        "a": "Kiểm tra đường huyết của Thảo trong mọi thai kỳ; theo dõi sự phát triển của Hà"
+      },
+      "C6": {
+        "from": "Al Khalidiya Family Health Centre",
+        "t": "Bốn lần kiểm tra tại cùng một phòng khám",
+        "a": "Một chuyến đi vào thứ Bảy thay vì bốn"
+      },
+      "C8": {
+        "from": "Khang",
+        "t": "Hai bố con đều hút thuốc (medwakh, vape)",
+        "a": "Hỗ trợ cai thuốc cho cả hai, cùng nhau nếu muốn"
+      },
+      "C4": {
+        "from": "Khang",
+        "t": "Bố của họ có cholesterol rất cao",
+        "a": "Xét nghiệm cholesterol cho các con của anh ấy: có thể bị cholesterol cao di truyền"
+      },
+      "C5": {
+        "from": "Khang",
+        "t": "Kết quả HbA1c mới của bố",
+        "a": "Một kế hoạch ăn uống và vận động cho cả gia đình; An tham gia chương trình lối sống lành mạnh"
+      }
+    },
+    "results": {
+      "hind": {
+        "label": "Hà: số từ ngoài mama và dada",
+        "unit": "từ"
+      },
+      "maitha_a1c": {
+        "label": "Thảo: HbA1c",
+        "unit": "%"
+      },
+      "khalid_a1c": {
+        "label": "Khang: HbA1c",
+        "unit": "%"
+      },
+      "khalid_tc": {
+        "label": "Khang: cholesterol toàn phần",
+        "unit": "mmol/L"
+      },
+      "khalid_hdl": {
+        "label": "Khang: cholesterol HDL (“tốt”)",
+        "unit": "mmol/L"
+      },
+      "khalid_sbp": {
+        "label": "Khang: huyết áp đo tại phòng khám (số trên)",
+        "unit": "mmHg"
+      },
+      "amna_a1c": {
+        "label": "An: HbA1c",
+        "unit": "%"
+      },
+      "saeed_acr": {
+        "label": "Sơn: albumin niệu (ACR)",
+        "unit": "mg/mmol"
+      },
+      "sultan_sbp": {
+        "label": "Tùng: huyết áp (số trên)",
+        "unit": "mmHg"
+      }
+    },
+    "badges": {
+      "hamdan": "Huy đã cập nhật đầy đủ",
+      "trip": "Một chuyến đi, bốn lần kiểm tra",
+      "first": "Lần sàng lọc đầu tiên của Khang",
+      "sultan": "Lần sàng lọc đầu tiên của Tùng",
+      "hind8": "Hà: 8 trên 14 lần khám",
+      "bp": "Đã cập nhật kế hoạch huyết áp của Mai",
+      "plan": "Đã bắt đầu kế hoạch gia đình",
+      "heart": "Đã biết nguy cơ tim mạch của mọi người lớn"
+    },
+    "alerts": {
+      "moza": {
+        "t": "Huyết áp cao hơn mục tiêu trong 5 ngày",
+        "why": "Trung bình buổi sáng 146 mmHg dù đã uống đủ liều. Noa Navigator đã gửi đến phòng khám đột quỵ của bà lúc 08:12.",
+        "acts": [
+          "Phòng khám đã chấp nhận (bệnh viện)"
+        ]
+      },
+      "hind": {
+        "overdueN": "{{visit}} đã trễ {{n}} tuần",
+        "why": "3 lời nhắc bị bỏ qua, nên Noa Voice hỏi Thảo lý do thay vì gửi lời nhắc thứ 4: “Giờ phòng khám trùng với ca làm của tôi.”",
+        "acts": [
+          "Đặt lịch thứ Bảy 09:00 (chuyến đi của cả nhà)",
+          "Để sau"
+        ],
+        "done": "Đã hoàn tất cả 14 lần khám",
+        "due": "{{visit}} đã đến hạn",
+        "overdue1": "{{visit}} đã trễ {{n}} tuần"
+      },
+      "maitha": {
+        "t": "Đến hạn sàng lọc IFHAS (lần cuối năm 2021)",
+        "why": "Dù sao chị ấy cũng đưa Hà đi vào thứ Bảy: thêm 15 phút tại cùng phòng khám. Ông ngoại bị đái tháo đường nên HbA1c lần đầu của chị được đưa lên sớm.",
+        "acts": [
+          "Thêm vào thứ Bảy 09:15",
+          "Để sau"
+        ]
+      },
+      "khalid": {
+        "t": "Chưa kiểm tra sức khỏe trong 4 năm; chưa từng sàng lọc IFHAS",
+        "why": "Anh ấy thấy khỏe. Noa Forecast ước tính nguy cơ tim mạch của anh từ các tín hiệu tại nhà, và tiền sử của cả bố lẫn mẹ càng làm nguy cơ cao hơn.",
+        "acts": [
+          "Thêm vào thứ Bảy 09:30",
+          "Để sau"
+        ]
+      },
+      "amna": {
+        "t": "Đến hạn kiểm tra lại HbA1c sau 6 tuần",
+        "why": "Tiền đái tháo đường (5.9%) hồi tháng Ba, và bố chị là Sơn bị đái tháo đường típ 2.",
+        "acts": [
+          "Làm sớm, thứ Bảy 09:45",
+          "Giữ nguyên ngày hẹn"
+        ]
+      },
+      "saeed": {
+        "t": "Trễ kiểm tra mắt và thận 14 tháng",
+        "why": "Dù sao ông cũng đến phòng khám đái tháo đường vào thứ Ba, nên Noa Navigator đề nghị phòng khám bổ sung các kiểm tra này: không phải đi thêm chuyến nào.",
+        "acts": [
+          "Thêm vào lần khám đái tháo đường hôm thứ Ba",
+          "Để sau"
+        ]
+      },
+      "sultan": {
+        "t": "Chưa từng sàng lọc; vape mỗi ngày",
+        "why": "Ba lời nhắc không được mở. Noa Voice đã hỏi một lần, bằng tin nhắn ngắn: “Em 21 tuổi, em khỏe mà.” Vì vậy Noa đề xuất khung giờ buổi tối và hỗ trợ cai thuốc, thay vì thêm một lời nhắc.",
+        "acts": [
+          "Thứ Tư 19:00 + hỗ trợ cai thuốc",
+          "Để sau"
+        ]
+      },
+      "hamdan": {
+        "t": "Đã khám lúc 5 tuổi",
+        "why": "Đã cập nhật đầy đủ. Tiếp theo: lần khám lúc 6 tuổi vào tháng Ba, nhắc trước một lần."
+      },
+      "fc": {
+        "t": "Nguy cơ tim mạch cao: {{pct}} trong 10 năm",
+        "review": "Đánh giá nguy cơ tim mạch",
+        "why": "Noa Forecast đã kết hợp các tín hiệu trong bảng dự báo. Đề nghị bác sĩ đánh giá trong vòng 2 tuần; bác sĩ quyết định mọi điều trị.",
+        "acts": [
+          "Đặt lịch bác sĩ đánh giá",
+          "Để sau"
+        ],
+        "doneRouted": "Noa Navigator đã gửi đến {{team}} kèm các tín hiệu đã dùng. Bác sĩ quyết định điều trị."
+      },
+      "fcb": {
+        "done": "Đã đặt lịch bác sĩ đánh giá: Chủ nhật 10:00 với BS. Tạ Ngọc. Các tín hiệu được gửi kèm.",
+        "task": "đánh giá nguy cơ tim mạch"
+      },
+      "fcn": {
+        "done": "Đã tôn trọng lựa chọn: không nhắc trong 3 tháng; dự báo vẫn được lưu trong hộ chiếu sức khỏe."
+      }
+    },
+    "visits": {
+      "hind": [
+        {
+          "title": "Hà · {{visit}}",
+          "detail": "Đã cân, đo, tiêm chủng. Bác sĩ ghi lại những từ bé nói được.",
+          "titleNone": "Hà · lần khám"
+        }
+      ],
+      "maitha": [
+        {
+          "title": "Thảo · IFHAS",
+          "detail": "Đã đo huyết áp 114/72, lấy mẫu HbA1c. Ghi nhận mẹ từng bị đái tháo đường thai kỳ để lưu ý cho thai kỳ sau này."
+        }
+      ],
+      "khalid": [
+        {
+          "title": "Khang · sàng lọc IFHAS",
+          "detail": "Đã đo huyết áp. HbA1c và cholesterol (lúc đói). Đã đưa bộ xét nghiệm đại tràng. Đã đề nghị hỗ trợ cai thuốc. Đã ghi tiền sử gia đình: mẹ bị đột quỵ, bố bị nhồi máu cơ tim lúc 62 tuổi."
+        }
+      ],
+      "amna": [
+        {
+          "title": "An · HbA1c, sớm 6 tuần",
+          "detail": "5 phút trong lúc các cháu chờ cùng Khang."
+        }
+      ],
+      "saeed": [
+        {
+          "title": "Sơn · trong lần khám đái tháo đường",
+          "detail": "Thêm chụp ảnh đáy mắt và xét nghiệm albumin niệu. Không phải đi thêm chuyến nào."
+        }
+      ],
+      "sultan": [
+        {
+          "title": "Tùng · tối thứ Tư",
+          "detail": "Huyết áp, BMI, HbA1c. Một bác sĩ trẻ đã trò chuyện với cậu về việc vape; đã cài ứng dụng cai thuốc."
+        }
+      ],
+      "none": [
+        {
+          "title": "Chưa đặt lịch khám nào",
+          "detail": "Gia đình chọn “để sau” cho mọi việc. Hộ chiếu sức khỏe vẫn lưu tất cả, không nhắc trong 3 tháng."
+        }
+      ]
+    },
+    "follow": {
+      "hind": [
+        {
+          "title": "Hà · kiểm tra thính lực",
+          "detail": "Thính lực bình thường; 6 buổi ngôn ngữ trị liệu vào các ngày thứ Bảy gần nhà."
+        }
+      ],
+      "khalid": [
+        {
+          "title": "Khang · bác sĩ xem xét",
+          "detail": "BS. Tạ Ngọc xem xét HbA1c, cholesterol và nguy cơ tim mạch của anh; đã thống nhất kế hoạch chăm sóc. Bác sĩ quyết định điều trị."
+        }
+      ],
+      "khalid_fc": [
+        {
+          "title": "Khang · nguy cơ tim mạch",
+          "detail": "Dự báo đã chia sẻ với Khang: bỏ medwakh và hạ huyết áp sẽ làm đường nguy cơ 5 năm của anh đi xuống."
+        }
+      ],
+      "amna": [
+        {
+          "title": "An · chương trình lối sống",
+          "detail": "Tham gia cùng Khang: 8 buổi hằng tuần, vào buổi tối."
+        }
+      ],
+      "maitha": [
+        {
+          "title": "Thảo · chương trình lối sống",
+          "detail": "Các buổi trực tuyến phù hợp với ca làm của cô."
+        }
+      ],
+      "saeed": [
+        {
+          "title": "Sơn · bảo vệ thận",
+          "detail": "Bác sĩ tiểu đường điều chỉnh thuốc của ông; kiểm tra lại sau 3 tháng."
+        }
+      ],
+      "sultan": [
+        {
+          "title": "Tùng · huyết áp",
+          "detail": "Đo huyết áp tại nhà trong 7 ngày, sau đó bác sĩ xem xét."
+        }
+      ],
+      "C4": [
+        {
+          "title": "Thảo và Tùng · cholesterol",
+          "detail": "Đã đặt lịch xét nghiệm sau kết quả rất cao của bố."
+        }
+      ],
+      "C5": [
+        {
+          "title": "Kế hoạch gia đình",
+          "detail": "Tuần 1: cả nhà đi bộ vào thứ Sáu, thay đồ uống có đường ở nhà. Theo dõi sự phát triển của Hà và Huy."
+        }
+      ],
+      "passport": [
+        {
+          "title": "Hộ chiếu",
+          "detail": "Các lần kiểm tra tiếp theo của cả tám người đều nằm trong hộ chiếu, mỗi lần chỉ có một lời nhắc. Noa Forecast tính lại khi có chỉ số mới."
+        }
+      ]
+    },
+    "steps": [
+      {
+        "title": "Hộ chiếu sức khỏe gia đình",
+        "hold": "Guardian + Forecast",
+        "decides": "Mỗi người trưởng thành tự quyết định cho mình; cha mẹ quyết định cho con. “Để sau” được tôn trọng.",
+        "agents": {
+          "courier": [
+            "Đưa hồ sơ từ 6 bệnh viện và phòng khám vào một hộ chiếu duy nhất, với sự đồng ý của từng người lớn"
+          ],
+          "guardian": [
+            "Thu thập các tín hiệu tại nhà: huyết áp, cân nặng, nhịp tim, đường huyết",
+            "Theo dõi những gì đến hạn của cả tám người, từ 18 tháng đến 78 tuổi"
+          ],
+          "forecast": [
+            "Biến tín hiệu của mỗi người lớn thành nguy cơ tim mạch 10 năm và kịch bản “nếu như” 5 năm"
+          ],
+          "insight": [
+            "Tìm ra các mối liên hệ trong gia đình: chẩn đoán của một người làm thay đổi các lần kiểm tra của người khác"
+          ],
+          "voice": [
+            "Hỏi một câu để tìm ra trở ngại: Thảo qua ứng dụng, Tùng qua tin nhắn ngắn, Mai qua cuộc gọi bằng tiếng Ả Rập"
+          ],
+          "navigator": [
+            "Gộp các lần kiểm tra thành một chuyến đi chung của gia đình"
+          ]
+        }
+      },
+      {
+        "title": "Chuyến đi của gia đình",
+        "hold": "Phòng khám",
+        "text": "Một chuyến đi, nhiều lần kiểm tra. Phòng khám đã có sẵn hộ chiếu của từng người.",
+        "done": "Đã khám xong.",
+        "decides": "Các bác sĩ lâm sàng thực hiện việc kiểm tra.",
+        "agents": {
+          "courier": [
+            "Gửi hộ chiếu của từng người, kèm dự báo và tín hiệu, đến phòng khám trước buổi khám",
+            "Lưu mọi kết quả trở lại hộ chiếu gia đình"
+          ]
+        },
+        "phone": {
+          "title": "Chuyến đi thứ Bảy",
+          "text": "Hà 09:00 · Thảo 09:15 · Khang 09:30 · An 09:45"
+        },
+        "fam": {
+          "who": "Gia đình",
+          "text": "Đã xong chuyến đi thứ Bảy."
+        }
+      },
+      {
+        "title": "Kết quả, nguy cơ và các mối liên hệ",
+        "hold": "Insight + Forecast → các nhóm",
+        "text": "Tự nhập kết quả. Xem Noa Forecast tính lại nguy cơ tim mạch của Khang với cholesterol thực của anh, và hộ chiếu tìm ra các mối liên hệ mới.",
+        "decides": "Các bác sĩ lâm sàng xác nhận ý nghĩa của từng kết quả.",
+        "agents": {
+          "insight": [
+            "Đối chiếu từng kết quả với ngưỡng của nó",
+            "Tìm xem một kết quả có ý nghĩa gì với những người còn lại trong gia đình"
+          ],
+          "forecast": [
+            "Tính lại nguy cơ tim mạch với cholesterol và huyết áp thực"
+          ],
+          "navigator": [
+            "Chuyển từng kết quả đến đúng nhóm chăm sóc trong vòng 2 tuần"
+          ]
+        }
+      },
+      {
+        "title": "Noa giải thích cho từng người",
+        "hold": "Coach → Khang",
+        "text": "Mỗi người nghe kết quả của mình theo cách riêng. Kế hoạch gia đình chỉ được chia sẻ khi có sự đồng ý.",
+        "decides": "Khang quyết định ai trong gia đình được xem kết quả của anh.",
+        "agents": {
+          "coach": [
+            "Giải thích kết quả và dự báo tim mạch của Khang bằng tiếng Ả Rập hoặc tiếng Anh",
+            "Kiểm tra xem anh đã hiểu chưa"
+          ],
+          "voice": [
+            "Báo kết quả cho Tùng qua tin nhắn ngắn, đúng cách cậu thích"
+          ]
+        },
+        "phone": {
+          "title": "Noa Coach"
+        }
+      },
+      {
+        "title": "Cho đến khi mọi kết quả đến được nơi chăm sóc",
+        "hold": "Navigator → gia đình",
+        "text": "Vòng khép kín cho cả gia đình, chứ không phải từng người một.",
+        "done": "Mọi kết quả đã đến được nơi chăm sóc.",
+        "decides": "Gia đình giữ quyền kiểm soát mọi lịch hẹn.",
+        "agents": {
+          "navigator": [
+            "Theo dõi mọi giấy chuyển tuyến cho đến khi được thực hiện"
+          ],
+          "guardian": [
+            "Tiếp tục thu thập các tín hiệu tại nhà"
+          ],
+          "forecast": [
+            "Cập nhật từng dự báo khi có chỉ số mới"
+          ]
+        },
+        "phone": {
+          "title": "Hộ chiếu gia đình",
+          "text": "Mọi người đều đã đặt lịch, đang được chăm sóc hoặc đã cập nhật."
+        }
+      },
+      {
+        "title": "Báo cáo gửi Sở Y tế",
+        "hold": "Analyst → DoH",
+        "decides": "Các trung tâm y tế duyệt báo cáo.",
+        "agents": {
+          "analyst": [
+            "Đếm mức tham gia theo cấp gia đình, các lần sàng lọc liên kết và các dự báo đã được hành động",
+            "Xóa tên: gia đình này là một ca ẩn danh"
+          ]
+        }
+      }
+    ],
+    "routes": {
+      "hind": {
+        "refer": {
+          "t": "Kiểm tra thính lực và đánh giá lời nói",
+          "low": "kiểm tra thính lực và đánh giá lời nói",
+          "team": "Phòng khám thính học và ngôn ngữ trẻ em"
+        },
+        "ok": {
+          "t": "Đúng tiến độ; khám lúc 2 tuổi vào tháng Ba",
+          "low": "đúng tiến độ; khám lúc 2 tuổi vào tháng ba"
+        }
+      },
+      "maitha_a1c": {
+        "dm": {
+          "t": "Ngưỡng tiểu đường: xét nghiệm lần hai và bác sĩ xem xét",
+          "low": "ngưỡng tiểu đường: xét nghiệm lần hai và bác sĩ xem xét",
+          "team": "Bác sĩ gia đình"
+        },
+        "pre": {
+          "t": "Tiền tiểu đường: chương trình lối sống, kiểm tra lại sau 6 tháng",
+          "low": "tiền tiểu đường: chương trình lối sống, kiểm tra lại sau 6 tháng",
+          "team": "Chương trình lối sống lành mạnh"
+        },
+        "ok": {
+          "t": "Khỏe mạnh; IFHAS tiếp theo sau 3 năm",
+          "low": "khỏe mạnh; ifhas tiếp theo sau 3 năm"
+        }
+      },
+      "khalid_a1c": {
+        "dm": {
+          "t": "Ngưỡng tiểu đường: xét nghiệm lần hai và bác sĩ xem xét",
+          "low": "ngưỡng tiểu đường: xét nghiệm lần hai và bác sĩ xem xét",
+          "team": "Bác sĩ gia đình · BS. Tạ Ngọc"
+        },
+        "pre": {
+          "t": "Tiền tiểu đường: chương trình lối sống lành mạnh",
+          "low": "tiền tiểu đường: chương trình lối sống lành mạnh",
+          "team": "Chương trình lối sống lành mạnh"
+        },
+        "ok": {
+          "t": "HbA1c khỏe mạnh",
+          "low": "hba1c khỏe mạnh"
+        }
+      },
+      "amna_a1c": {
+        "dm": {
+          "t": "Ngưỡng tiểu đường: xét nghiệm lần hai và bác sĩ xem xét",
+          "low": "ngưỡng tiểu đường: xét nghiệm lần hai và bác sĩ xem xét",
+          "team": "Bác sĩ gia đình"
+        },
+        "pre": {
+          "t": "Tiền tiểu đường: chương trình lối sống, kiểm tra lại sau 6 tháng",
+          "low": "tiền tiểu đường: chương trình lối sống, kiểm tra lại sau 6 tháng",
+          "team": "Chương trình lối sống lành mạnh"
+        },
+        "ok": {
+          "t": "Khỏe mạnh; kiểm tra lại sau một năm",
+          "low": "khỏe mạnh; kiểm tra lại sau một năm"
+        }
+      },
+      "khalid_tc": {
+        "refer": {
+          "t": "Cholesterol rất cao: bác sĩ xem xét và xét nghiệm cho gia đình",
+          "low": "cholesterol rất cao: bác sĩ xem xét và xét nghiệm cho gia đình",
+          "team": "Bác sĩ gia đình · BS. Tạ Ngọc"
+        },
+        "ok": {
+          "t": "Được dùng trong nguy cơ tim mạch của anh",
+          "low": "được dùng trong nguy cơ tim mạch của anh"
+        }
+      },
+      "khalid_hdl": {
+        "ok": {
+          "t": "Được dùng trong nguy cơ tim mạch của anh",
+          "low": "được dùng trong nguy cơ tim mạch của anh"
+        }
+      },
+      "khalid_sbp": {
+        "refer": {
+          "t": "Huyết áp cao: bác sĩ xem xét trong tuần này",
+          "low": "huyết áp cao: bác sĩ xem xét trong tuần này",
+          "team": "Bác sĩ gia đình · BS. Tạ Ngọc"
+        },
+        "ok": {
+          "t": "Được dùng trong nguy cơ tim mạch của anh",
+          "low": "được dùng trong nguy cơ tim mạch của anh"
+        }
+      },
+      "saeed_acr": {
+        "refer": {
+          "t": "Thay đổi thận giai đoạn sớm: xem xét bảo vệ thận",
+          "low": "thay đổi thận giai đoạn sớm: xem xét bảo vệ thận",
+          "team": "Phòng khám tiểu đường · Capital General Hospital"
+        },
+        "ok": {
+          "t": "Thận được bảo vệ; kiểm tra lại sau một năm",
+          "low": "thận được bảo vệ; kiểm tra lại sau một năm"
+        }
+      },
+      "sultan_sbp": {
+        "refer": {
+          "t": "Huyết áp cao ở tuổi 21: đo lại và bác sĩ xem xét",
+          "low": "huyết áp cao ở tuổi 21: đo lại và bác sĩ xem xét",
+          "team": "Bác sĩ gia đình"
+        },
+        "ok": {
+          "t": "Khỏe mạnh; IFHAS tiếp theo sau 3 năm, tiếp tục hỗ trợ bỏ thuốc",
+          "low": "khỏe mạnh; ifhas tiếp theo sau 3 năm, tiếp tục hỗ trợ bỏ thuốc"
+        }
+      }
+    },
+    "doneBooked": "Đã đặt lịch: {{slot}}",
+    "doneMoza": "BS. Hồ Quân đã đổi liều; Noa Coach đã giải thích cho Mai bằng tiếng Ả Rập.",
+    "doneKeep": "Giữ trong 6 tuần; một lời nhắc trước đó.",
+    "doneDecline": "Đã tôn trọng lựa chọn: không nhắc nhở trong 3 tháng; vẫn lưu trong hộ chiếu.",
+    "routedWhy": "Đã gửi đến {{team}} trong vòng 2 tuần. Noa theo dõi cho đến khi được thực hiện.",
+    "routedDone": "Đã chuyển đến {{team}}",
+    "c5": {
+      "t": "Đề xuất kế hoạch gia đình",
+      "why": "{{conn}}. {{action}}.",
+      "done": "Đã đề xuất cho Khang và An; chỉ chia sẻ khi họ đồng ý."
+    },
+    "status": {
+      "ok": "Đã cập nhật",
+      "care": "Đang được chăm sóc",
+      "booked": "Đã đặt lịch",
+      "due": "Đến hạn",
+      "overdue": "Quá hạn",
+      "alert": "Cảnh báo",
+      "declined": "Để sau"
+    },
+    "slots": {
+      "hind": "Thứ Bảy 09:00, Al Khalidiya Family Health Centre",
+      "maitha": "Thứ Bảy 09:15, cùng phòng khám",
+      "khalid": "Thứ Bảy 09:30, cùng phòng khám",
+      "amna": "Thứ Bảy 09:45, cùng phòng khám",
+      "saeed": "Thứ Ba 10:00, buổi khám tại phòng khám tiểu đường của ông",
+      "sultan": "Thứ Tư 19:00, Al Khalidiya Family Health Centre, kèm hỗ trợ bỏ thuốc"
+    },
+    "c4": {
+      "t": "Đề xuất xét nghiệm cholesterol",
+      "why": "{{conn}}. {{action}}.",
+      "done": "Đã đề xuất cho Thảo và Tùng; tùy họ chọn."
+    },
+    "teams": {
+      "diabetes": "Phòng khám tiểu đường · Capital General Hospital",
+      "doctor": "Bác sĩ gia đình · BS. Tạ Ngọc"
+    },
+    "next": {
+      "booked": "Đã đặt lịch: {{slot}}",
+      "declined": "Tôn trọng “Để sau” trong 3 tháng",
+      "review": "Bác sĩ xem xét trong vòng 2 tuần",
+      "cholesterol": "Đo cholesterol ở lần kiểm tra tới",
+      "ifhas": "Sàng lọc IFHAS",
+      "noIfhas": "IFHAS dành cho người Emirati 18–75 tuổi: không nhắc IFHAS",
+      "none": "Hiện chưa có gì đến hạn"
+    },
+    "ageMonths": "{{n}} tháng",
+    "signals": {
+      "records": "Hồ sơ của Al Khalidiya Family Health Centre",
+      "schedule": "Lịch trong hộ chiếu (độ tuổi minh họa)",
+      "askedParent": "Đã hỏi phụ huynh một lần",
+      "visitsDone": "Số lần khám đã xong: {{n}} trên 14",
+      "allDone": "Đã khám đủ các lần",
+      "nextVisit": "Tiếp theo: {{visit}}",
+      "nextVisitOverdue": "Tiếp theo: {{visit}}, trễ {{n}} tuần",
+      "barrierClinic": "Trở ngại: giờ phòng khám trùng giờ làm ca",
+      "barrierNone": "Trở ngại: không có",
+      "bp": {
+        "app": "Máy đo huyết áp qua ứng dụng InsideSync",
+        "cuff": "Máy đo huyết áp tại nhà",
+        "clinic": "Số đo tại phòng khám"
+      },
+      "wt": {
+        "scale": "Cân thông minh qua ứng dụng InsideSync",
+        "clinic": "Lần khám gần nhất tại phòng khám"
+      },
+      "checkin": "Hỏi thăm nhanh 1 phút",
+      "labs": "Hồ sơ phòng khám và xét nghiệm",
+      "links": "Liên kết gia đình",
+      "framingham": "Nguy cơ tim mạch 10 năm theo Framingham",
+      "next": "Hành động tiếp theo",
+      "bpValue": "Chỉ số trên {{sbp}} mmHg{{trend}}{{tx}}",
+      "rising": " · tăng {{n}} mỗi năm",
+      "falling": " · giảm {{n}} mỗi năm",
+      "onTablets": " · đang dùng thuốc huyết áp",
+      "bmiValue": "BMI {{bmi}}{{trend}}",
+      "bmiTrend": " · {{n}} mỗi năm",
+      "checkinValue": "Hút thuốc: {{smoker}} · tiểu đường: {{dm}}",
+      "labsValue": "Cholesterol {{tc}}, HDL {{hdl}} mmol/L",
+      "labsMissing": "Chưa đo cholesterol: dùng BMI thay thế",
+      "fcValue": "{{pct}} ({{cat}}) · tuổi tim {{ha}}",
+      "fcNone": "Không chấm điểm: {{why}}"
+    },
+    "pfl": {
+      "age": "Tuổi",
+      "sbp": "Huyết áp (chỉ số trên)",
+      "bmi": "BMI",
+      "tc": "Cholesterol toàn phần",
+      "hdl": "Cholesterol HDL",
+      "sbpTrend": "Xu hướng huyết áp",
+      "bmiTrend": "Xu hướng BMI",
+      "ageM": "Tuổi",
+      "overdueW": "Số tuần trễ",
+      "bpTx": "Đang dùng thuốc huyết áp",
+      "smoker": "Hút thuốc lá hoặc vape",
+      "dm": "Tiểu đường",
+      "emirati": "Người Emirati",
+      "cvd": "Từng bị nhồi máu cơ tim hoặc đột quỵ"
+    },
+    "fmt": {
+      "age": "{{v}} tuổi",
+      "sbp": "{{v}} mmHg",
+      "mmol": "{{v}} mmol/L",
+      "sbpTrend": "{{v}} mmHg/năm",
+      "bmiTrend": "{{v}}/năm",
+      "ageM": "{{v}} tháng",
+      "overdueW": "{{v}} tuần"
+    }
+  },
+  "common": {
+    "dotPair": "{{a}} · {{b}}",
+    "pair": "{{a}}, {{b}}",
+    "colon": "{{a}}: {{b}}",
+    "list": "{{list}}",
+    "yes": "có",
+    "no": "không"
+  },
+  "actor": {
+    "guardian": "Noa Guardian",
+    "voice": "Noa Voice",
+    "responder": "Noa Responder",
+    "courier": "Noa Courier",
+    "insight": "Noa Insight",
+    "coach": "Noa Coach",
+    "navigator": "Noa Navigator",
+    "analyst": "Noa Analyst",
+    "noa": "Noa",
+    "system": "hệ thống",
+    "hospital": "Bệnh viện",
+    "forecast": "Noa Forecast"
+  },
+  "status": {
+    "new": "mới",
+    "accepted": "đã chấp nhận",
+    "bookingOffered": "đã đề xuất đặt lịch",
+    "routed": "đã chuyển tuyến"
+  },
+  "source": {
+    "glucose": "Cảm biến đường huyết",
+    "scale": "Cân và máy đo oxy",
+    "watch": "Đồng hồ và cảm biến trong nhà",
+    "passport": "Hộ chiếu sức khỏe gia đình",
+    "phoneApp": "Ứng dụng điện thoại",
+    "clinic": "Phòng khám"
+  },
+  "teams": {
+    "emergency": "Dịch vụ cấp cứu và bệnh viện",
+    "hfNurse": "Điều dưỡng suy tim",
+    "fallsClinic": "Phòng khám té ngã",
+    "familyDoctor": "Bác sĩ gia đình",
+    "emergencyServices": "Dịch vụ cấp cứu"
+  },
+  "reading": {
+    "R1": "nhịp tim trên 120 trong 10 phút khi đang nghỉ",
+    "R2": "phát hiện té ngã, vẫn nằm trên sàn sau 2 phút",
+    "R3": "đường huyết {{glu}} mmol/L",
+    "R4": "cân nặng tăng {{wt}} kg / oxy {{spo2}}%"
+  },
+  "decision": {
+    "noAction": "Không cần hành động",
+    "standDown": "Dừng cảnh báo",
+    "standDownWhy": "{{n}} trả lời rõ ràng và lời nói của {{her}} bình thường. Noa dừng cảnh báo và báo cho {{f1s}} và {{f2s}} biết {{she}} vẫn ổn.",
+    "nothingToNudge": "Không cần nhắc nhở",
+    "declineWhy": "{{addr}} nói để sau. Noa ghi nhận lựa chọn này, không gửi thêm lời nhắc nào trong 3 tháng và lưu trong hộ chiếu để khi nào {{addr}} sẵn sàng."
+  },
+  "audit": {
+    "caseLoaded": "Đã tải ca",
+    "noAction": "Không cần hành động",
+    "ruleMet": "Đạt quy tắc {{rule}}",
+    "standDown": "Dừng cảnh báo",
+    "checkPassed": "Đạt kiểm tra",
+    "decision": "Quyết định {{rule}}",
+    "call998": "Cuộc gọi 998",
+    "operatorTook": "Tổng đài viên tiếp nhận",
+    "monthlyReport": "Đã gửi báo cáo hằng tháng"
+  },
+  "feed": {
+    "safetyAlert": "Cảnh báo an toàn: “Noa đang kiểm tra {{n}} ngay bây giờ.”",
+    "allClear": "An toàn: {{n}} trả lời rõ ràng. {{She}} vẫn ổn.",
+    "sugarBack": "Đường huyết đã về {{v}}. {{n}} đang ăn nhẹ.",
+    "family": "Gia đình",
+    "sentReadings": "Noa đã gửi các chỉ số của {{n}} đến {{team}}.",
+    "planChanged": "Nhóm chăm sóc của {{n}} đã thay đổi kế hoạch; Noa đã giải thích cho {{herO}}."
+  },
+  "log": {
+    "start": "Đã tải ca · {{person}} · {{title}}",
+    "watching": "Noa Guardian · đang theo dõi {{n}} từ {{at}}",
+    "noticed": {
+      "fastMoving": "nhịp tim nhanh khi vận động (bình thường)",
+      "settled": "nhịp tim nhanh đã ổn định sau {{min}} phút",
+      "fallUp": "té ngã, nhưng đã đứng dậy trong vòng 2 phút",
+      "some": "Ghi nhận: {{notes}}. Chưa đạt quy tắc nào nên không đánh thức ai.",
+      "none": "Mọi chỉ số đều trong ngưỡng bình thường của {{her}}. Chưa đạt quy tắc nào nên không đánh thức ai."
+    },
+    "noRuleMet": "Noa Guardian · chưa đạt quy tắc nào · {{why}}",
+    "detect": "Noa Guardian · đạt quy tắc {{rule}}: {{reading}} → chuyển giao cho Noa Voice",
+    "alertFamily": "Noa Guardian → {{f1s}} và {{f2s}}: “Noa đang kiểm tra {{n}}.”",
+    "ask": "Noa Voice gọi {{n}}: “{{q}}”",
+    "standDown": "Noa Voice · lời nói bình thường, trả lời rõ ràng → dừng cảnh báo; đã báo gia đình",
+    "decide": "Các tác nhân Noa quyết định · {{rule}} → {{name}}",
+    "speechScored": "Noa Voice · kiểm tra giọng nói: {{level}} (điểm {{score}})",
+    "speechNone": "Noa Voice · kiểm tra giọng nói: không có câu trả lời",
+    "answers": "{{n}} trả lời Noa Voice: {{a}}",
+    "passportWhy": "Noa Guardian · {{why}}",
+    "passportDue": "Noa Guardian · {{item}} · đã gửi {{rem}} lời nhắc",
+    "passportDueOverdue": "Noa Guardian · {{item}}, trễ {{n}} tuần · đã gửi {{rem}} lời nhắc",
+    "askBarrier": "Noa Voice → {{addr}}: một câu hỏi để tìm ra trở ngại, thay vì lời nhắc thứ {{next}}",
+    "barrierAnswer": "{{addr}}: {{a}}",
+    "noaPickedRoute": "Noa Navigator · {{rule}} ← {{name}}, chọn dựa trên tiền sử gia đình; không cần hỏi thêm",
+    "choiceRecorded": "Noa Navigator · đã ghi nhận lựa chọn; tạm dừng nhắc nhở 3 tháng",
+    "decidePrev": "Các tác nhân Noa quyết định · {{rule}} → {{name}} (không phải thêm một lời nhắc)",
+    "routeTo": "Noa Insight · {{label}} {{v}} → {{team}}",
+    "routeHealthy": "Noa Insight · {{label}} {{v}} → khỏe mạnh · hộ chiếu: {{next}}",
+    "routeFamilyHealthy": "Noa Insight · {{label}} {{v}} → khỏe mạnh · hộ chiếu",
+    "accepted": "{{team}} đã chấp nhận · {{what}}",
+    "badge": "Huy hiệu gia đình: {{b}}",
+    "booked": "Noa Navigator · {{n}} đã đặt lịch: {{slot}}",
+    "strokeClinicAccepted": "Phòng khám đột quỵ đã chấp nhận cảnh báo của Mai",
+    "amnaKeeps": "An giữ nguyên ngày hẹn ban đầu; một lời nhắc trước đó",
+    "notNow": "Noa Navigator · {{n}}: để sau · tạm dừng nhắc nhở 3 tháng",
+    "score": "Hộ chiếu gia đình {{score}}% ({{d}})",
+    "connectC5": "Noa Insight · liên kết gia đình mới: kết quả của Khang → kế hoạch ăn uống và vận động cho gia đình",
+    "chosePlan": "{{n}} đã chọn ai được xem kế hoạch: {{who}}",
+    "aiWrote": "Noa Coach · phần giải thích được mô hình AI viết trực tiếp",
+    "aiRejected": "Noa Coach · không dùng phần giải thích trực tiếp · giữ văn bản soạn sẵn",
+    "teachBackPassed": "Noa Coach · đã đạt phần nhắc lại",
+    "teachBackPassedAuto": "Noa Coach · đã đạt phần nhắc lại",
+    "teachBackSecond": "Noa Coach · đạt phần nhắc lại ở lần thử thứ hai",
+    "teachBackNotYet": "Noa Coach · phần nhắc lại: chưa đạt · giải thích đơn giản hơn",
+    "recheckOk": "Noa Coach · đo lại {{v}} mmol/L → đã hồi phục; ăn nhẹ ngay; gặp bác sĩ vào buổi sáng",
+    "recheckLow": "Noa Coach · đo lại {{v}} mmol/L → vẫn thấp: thêm 15 g nữa, đo lại sau 15 phút",
+    "escalate": "Hai lần đo lại vẫn thấp → chuyển giao cho Noa Responder: 998",
+    "dailyOk": "Noa Navigator · {{label}} {{v}} {{unit}} đạt mục tiêu ({{target}}) → không cảnh báo",
+    "dailyRoute": "Noa Navigator · {{finding}} → {{team}}",
+    "clinicAccepted": "{{team}} đã chấp nhận cảnh báo · {{act}}",
+    "reportSent": "Noa Analyst soạn thảo, bệnh viện duyệt · báo cáo {{title}} → Sở Y tế",
+    "connectC4": "Noa Insight · liên kết gia đình mới: cholesterol rất cao của Khang → xét nghiệm cho Thảo và Tùng",
+    "connectC8": "Noa Insight · liên kết gia đình mới: bố và con trai đều hút thuốc → hỗ trợ bỏ thuốc cho cả hai",
+    "editField": "Bạn đã thay đổi hồ sơ · {{n}}: {{label}} {{value}}",
+    "editToggle": "Bạn đã thay đổi hồ sơ · {{n}}: {{label}} {{yn}}",
+    "editLabsOn": "Bạn đã thay đổi hồ sơ · {{n}}: đã đo cholesterol",
+    "editLabsOff": "Bạn đã thay đổi hồ sơ · {{n}}: chưa đo cholesterol",
+    "editSex": "Bạn đã thay đổi hồ sơ · {{n}}: giới tính {{sex}}",
+    "editReset": "Đã đặt lại hồ sơ gia đình",
+    "fcHighOffered": "Noa Forecast · {{n}}: nguy cơ tim mạch 10 năm {{pct}} (cao) → đề xuất bác sĩ xem xét",
+    "fcHighRouted": "Noa Forecast · {{n}}: nguy cơ tim mạch 10 năm {{pct}} (cao) → chuyển đến {{team}}",
+    "fcWithdrawn": "Noa Forecast · {{n}}: nguy cơ hiện là {{risk}}, dưới mức cao · đã rút cảnh báo",
+    "fcNotScored": "không chấm điểm",
+    "fcRecalc": "Noa Forecast · tính lại cho Khang với cholesterol: {{pct}} ({{cat}}), tuổi tim {{ha}}",
+    "fcBooked": "Noa Navigator · {{n}}: bác sĩ xem xét nguy cơ tim mạch",
+    "fcNotNow": "Noa Navigator · {{n}}: để sau (xem xét tim mạch)"
+  },
+  "db": {
+    "agentName": "Noa {{n}}",
+    "callList": "{{f1}} → {{f2}}",
+    "consent": {
+      "emergency": "Dịch vụ cấp cứu và bệnh viện",
+      "alwaysShare": "luôn chia sẻ",
+      "familyDoctor": "Bác sĩ gia đình",
+      "share": "chia sẻ",
+      "granted": "đã cấp quyền",
+      "malaffi": "Hồ sơ dùng chung của Abu Dhabi",
+      "planned": "liên kết dự kiến",
+      "private": "riêng tư",
+      "parent": "phụ huynh"
+    },
+    "famName": "{{n}} ({{rel}})",
+    "famChildren": "Hà, Huy",
+    "malaffi": "Malaffi",
+    "linked": "đã liên kết",
+    "source": "Nguồn",
+    "famPatient": "FAM-1 · {{n}}",
+    "speechCheck": "kiểm tra giọng nói",
+    "noAnswer": "không trả lời",
+    "speechDetailTimed": "điểm {{score}} · {{matched}}/{{total}} từ · {{secs}} giây",
+    "speechDetailTyped": "điểm {{score}} · {{matched}}/{{total}} từ · gõ tay",
+    "due": "Đến hạn: {{item}}",
+    "dueOverdue": "Đến hạn: {{item}} · trễ {{n}} tuần",
+    "choiceRecorded": "Đã ghi nhận lựa chọn: để sau",
+    "noRemindersUntil": "không nhắc nhở đến {{date}}",
+    "itemDue": "{{item}} đến hạn",
+    "ruleName": "{{rule}} {{name}}",
+    "readingUnit": "{{label}}: {{v}} {{unit}}",
+    "reading": "{{label}}: {{v}}",
+    "bookedSlot": "Đã đặt lịch {{slot}}",
+    "mozaDose": "Mai: xem xét liều thuốc",
+    "doneArabic": "đã xong, giải thích bằng tiếng Ả Rập",
+    "nobody": "không ai",
+    "planInApp": "Kế hoạch trong ứng dụng điện thoại: {{text}}",
+    "deliveredTo": "đã gửi · {{who}} có thể xem",
+    "teachBack": "nhắc lại để xác nhận hiểu",
+    "passed": "đạt",
+    "firstTry": "lần thử đầu",
+    "secondTry": "lần thử thứ hai",
+    "glucoseRecheck": "đo lại đường huyết {{v}} mmol/L",
+    "lowNotRecovering": "Đường huyết thấp không hồi phục sau hai lần thử",
+    "dailyReading": "{{label}}: {{v}} {{unit}}",
+    "target": "mục tiêu {{t}}",
+    "actClinician": "{{act}} (bác sĩ quyết định)",
+    "explainedChange": "đã xong; Noa Coach đã giải thích thay đổi và kiểm tra mức độ hiểu",
+    "doh": "Sở Y tế",
+    "measuresOnly": "Chỉ có các chỉ số, không có tên",
+    "yesAnonymous": "có, ẩn danh",
+    "notes": {
+      "agents": "Các tác nhân Noa: mỗi tác nhân được làm gì và không bao giờ được làm gì.",
+      "patients": "Người trong ca này.",
+      "consents": "Những gì người đó chọn chia sẻ, và với ai.",
+      "observations": "Các chỉ số bạn đã nhập và cảm biến đã ghi lại.",
+      "checkins": "Các lần hỏi thăm của Noa Voice và Coach: kiểm tra giọng nói và nhắc lại để xác nhận hiểu.",
+      "alerts": "Được tạo khi một quy tắc yêu cầu ai đó phải hành động.",
+      "tasks": "Cuộc gọi, kế hoạch và theo dõi, cho đến khi hoàn tất.",
+      "encounters": "Các sự kiện ở bệnh viện và phòng khám, từng bước một.",
+      "reports": "Những gì bệnh viện gửi cho Sở Y tế, không kèm tên.",
+      "audit": "Ai đã làm gì, và vào lúc nào."
+    },
+    "famConsent": {
+      "moza": "Hồ sơ của bà, chia sẻ với Khang",
+      "saeed": "Hồ sơ của ông, chia sẻ với An",
+      "khalid": "Hồ sơ và dự báo của anh; kết quả chia sẻ với An",
+      "amna": "Hồ sơ của cô; kết quả chia sẻ với Khang",
+      "maitha": "Hồ sơ của cô; chia sẻ với An",
+      "sultan": "Hồ sơ của cậu; chưa chia sẻ gì",
+      "children": "Hồ sơ của các con, do Thảo quản lý",
+      "malaffi": "Hồ sơ dùng chung của Abu Dhabi",
+      "circle": "An, Mai",
+      "signals": "Noa Forecast (ứng dụng InsideSync: máy đo huyết áp, cân, đồng hồ)"
+    },
+    "famReading": "Huyết áp {{sbp}} mmHg · BMI {{bmi}}",
+    "famReadingChol": "Huyết áp {{sbp}} mmHg · BMI {{bmi}} · cholesterol {{tc}}/{{hdl}}",
+    "fcFindingLab": "Nguy cơ tim mạch 10 năm {{pct}} (Framingham, có cholesterol)",
+    "fcFindingBmi": "Nguy cơ tim mạch 10 năm {{pct}} (Framingham, theo BMI)",
+    "bookedSunday": "Đã đặt lịch Chủ nhật 10:00"
+  },
+  "checks": {
+    "noRule": "Chưa đạt quy tắc nào nên không đánh thức ai trong đêm",
+    "fastWhileMoving": "Nhịp tim nhanh khi vận động (leo cầu thang) là bình thường, nên không cảnh báo",
+    "ruleMet": "Đạt quy tắc {{rule}} lúc {{at}}; Noa Voice kiểm tra lúc {{check}} ({{lag}} phút, mục tiêu ≤ 1)",
+    "waitedTen": "Đã chờ đủ 10 phút trước khi đánh thức {{n}}, nên một cơn tăng vọt ngắn sẽ không đánh thức ai",
+    "standDown": "Lời nói bình thường và trả lời rõ ràng: không gọi xe cứu thương, đã báo gia đình {{she}} vẫn ổn",
+    "called998": "Đã gọi 998 lúc {{at}}, {{min}} phút sau lần kiểm tra (mục tiêu ≤ 3)",
+    "called998Recheck": "Đã gọi 998 lúc {{at}}, {{min}} phút sau lần đo lại thấp thứ hai (mục tiêu ≤ 3)",
+    "hypoNotStroke": "Đường huyết thấp có thể giống đột quỵ, nên Noa kiểm tra đường huyết trước và không kích hoạt cảnh báo đột quỵ",
+    "hypoHome": "Trả lời rõ ràng nên không gọi xe cứu thương: bổ sung đường nhanh ngay, đo lại lúc {{at}}",
+    "headCt": "Đang dùng thuốc chống đông: đã báo trước chụp CT đầu trước khi đến nơi",
+    "fallMinor": "Đã đứng dậy và nói rõ ràng: không gọi xe cứu thương, đã đặt lịch xem xét nguy cơ té ngã",
+    "hfClinic": "Chỉ khó thở khi nằm ngửa: điều dưỡng trong ngày, không gọi 998",
+    "hfClinicFine": "{{n}} nói “tôi thấy ổn”, nhưng chỉ số cân nặng hoặc oxy đạt R4: điều dưỡng trong ngày, không gọi 998",
+    "lastKnownWell": "Thời điểm cuối cùng còn bình thường là {{at}} đã được gửi trước cho nhóm đột quỵ",
+    "escalated": "Hai lần đo lại vẫn dưới 4,0, nên Responder gọi 998 ngay",
+    "p2Eligibility": "Đã kiểm tra điều kiện trước khi gửi bất cứ điều gì",
+    "p2NoNudge": "Không nhắc nhở về chương trình không áp dụng",
+    "askedAfterOne": "Đã hỏi về trở ngại sau {{n}} lời nhắc thay vì gửi lời nhắc thứ {{next}}",
+    "askedAfterMany": "Đã hỏi về trở ngại sau {{n}} lời nhắc thay vì gửi lời nhắc thứ {{next}}",
+    "askedBefore": "Đã hỏi về trở ngại trước khi gửi bất kỳ lời nhắc nào",
+    "p8Recorded": "Đã ghi nhận lựa chọn: không nhắc thêm trong 3 tháng",
+    "p8Kept": "Hộ chiếu vẫn giữ mục đó; không có gì bị che giấu",
+    "matched": "Đã ghép hỗ trợ phù hợp với trở ngại: {{name}}",
+    "oneTap": "Đề xuất đặt lịch chỉ với một chạm, gần nhà",
+    "choicePreserved": "Giữ nguyên lựa chọn: {{addr}} có thể thay đổi hoặc hủy",
+    "expatNoNudge": "Không nhắc Quỳnh hay Vĩnh về IFHAS: chương trình dành cho người Emirati từ 18–75 tuổi",
+    "oneTrip": "Một chuyến cho cả gia đình: lần sàng lọc quá hạn của Khang được đặt muộn hơn 30 phút",
+    "fam": [
+      "Hỏi Thảo lý do, sau 3 lời nhắc bị bỏ qua, thay vì gửi lời nhắc thứ 4",
+      "Nêu việc sàng lọc của Khang dựa trên tín hiệu tại nhà và tiền sử của bố mẹ anh, trước khi anh cảm thấy gì",
+      "Chỉ chấm điểm khi Framingham hợp lệ: không chấm Mai (sau đột quỵ), không chấm Thảo hay Tùng (dưới 30 tuổi)",
+      "Thêm các lần kiểm tra của Sơn vào buổi khám ông đã có, thay vì một chuyến mới",
+      "Chúc mừng Huy đã cập nhật đầy đủ thay vì nhắc nhở cậu bé"
+    ]
+  },
+  "tokens": {
+    "normal": "bình thường",
+    "possChild": "của {{n}}",
+    "possAdult": "của bạn",
+    "nextCheck": "lần kiểm tra tiếp theo",
+    "nextIfhas": "lần kiểm tra IFHAS tiếp theo sau 3 năm",
+    "speech": {
+      "scored": "điểm {{score}} ({{level}})",
+      "none": "không trả lời"
+    },
+    "voice": {
+      "awareness": "Đây là những gì đến hạn và lý do, nói đơn giản: {{list}}. Tôi có thể đặt lịch {{slot}}.",
+      "access": "Tôi tìm được lịch {{slot}}. Tôi đặt giúp bạn nhé?",
+      "trust": "Lịch {{slot}} có phù hợp với bạn không? Bạn cứ thoải mái đưa người thân đi cùng.",
+      "value": "{{why}} Tôi đặt lịch {{slot}} nhé?",
+      "valueDefault": "Những lần kiểm tra này phát hiện vấn đề nhiều năm trước khi bạn cảm thấy gì.",
+      "other": "Không sao cả. Tôi đặt lịch {{slot}} nhé?"
+    },
+    "she_m": "anh ấy",
+    "she_f": "cô ấy",
+    "She_m": "Anh ấy",
+    "She_f": "Cô ấy",
+    "her_m": "anh ấy",
+    "her_f": "cô ấy",
+    "Her_m": "Anh ấy",
+    "Her_f": "Cô ấy",
+    "herO_m": "anh ấy",
+    "herO_f": "cô ấy"
+  },
+  "speech": {
+    "level": {
+      "green": "như thường lệ",
+      "amber": "hơi khác",
+      "red": "thay đổi rõ rệt"
+    },
+    "sample": {
+      "usual": "Dùng giọng nói bình thường của {{n}}",
+      "slurred": "Dùng giọng nói ngọng",
+      "none": "Không trả lời"
+    },
+    "sentence": {
+      "en": "My name is {{n}} and I live in Abu Dhabi",
+      "ar": "اسمي {{nar}} وأعيش في أبوظبي"
+    },
+    "slurred": {
+      "en": "my … nay … {{n2}} … abu",
+      "ar": "اسـ … {{nar2}} … بوظ"
+    }
+  },
+  "forecast": {
+    "cat": {
+      "high": "Cao",
+      "mid": "Trung bình",
+      "low": "Thấp"
+    },
+    "catLower": {
+      "high": "cao",
+      "mid": "trung bình",
+      "low": "thấp"
+    },
+    "na": {
+      "child": "Trẻ em được theo dõi qua các lần khám trẻ khỏe, không dùng điểm tim mạch.",
+      "cvd": "Từng bị nhồi máu cơ tim hoặc đột quỵ nên không áp dụng điểm nguy cơ: phòng khám của họ quản lý trực tiếp nguy cơ tim mạch.",
+      "under30": "Điểm Framingham chỉ hợp lệ từ 30 tuổi. Cho đến lúc đó Noa hiển thị các thói quen quyết định nguy cơ suốt đời.",
+      "over74": "Điểm Framingham chỉ hợp lệ đến 74 tuổi. Bác sĩ của họ sẽ quyết định."
+    },
+    "naShort": {
+      "child": "Trẻ em được theo dõi qua các lần khám trẻ khỏe",
+      "cvd": "Từng bị nhồi máu cơ tim hoặc đột quỵ",
+      "under30": "Điểm Framingham chỉ hợp lệ từ 30 tuổi. Cho đến lúc đó Noa hiển thị các thói quen quyết định nguy cơ suốt đời.",
+      "over74": "Điểm Framingham chỉ hợp lệ đến 74 tuổi. Bác sĩ của họ sẽ quyết định."
+    },
+    "evidence": {
+      "lab": "Dùng cholesterol toàn phần và HDL",
+      "bmiUsed": "Dùng BMI vì chưa đo cholesterol"
+    },
+    "ha": {
+      "atMost30": "30 hoặc dưới",
+      "over100": "trên 100"
+    }
+  },
+  "inputs": {
+    "missing": "Cần nhập {{label}}. Hãy nhập một số.",
+    "clamped": "{{label}}: {{value}} nằm ngoài khoảng {{min}} đến {{max}}, nên dùng {{applied}}.",
+    "rejected": "{{label}}: {{value}} nằm ngoài khoảng hợp lý từ {{min}} đến {{max}} và không được chấp nhận. Hãy nhập giá trị trong khoảng đó.",
+    "outOfRange": "{{label}}: {{value}} nằm ngoài khoảng hợp lý từ {{min}} đến {{max}}. Hãy sửa trước khi Noa quyết định.",
+    "rec": {
+      "glucose": "Chưa có chỉ số đường huyết: Noa không thể kiểm tra đường huyết thấp (quy tắc R3) cho đến khi bật cảm biến.",
+      "cholesterol": "Chưa đo cholesterol nên Noa dùng BMI để tính điểm tim mạch.",
+      "cholesterolPair": "Chỉ nhập một trong hai chỉ số cholesterol toàn phần và HDL nên Noa dùng BMI để tính điểm tim mạch."
+    },
+    "field": {
+      "hr": "Nhịp tim",
+      "dur": "Kéo dài bao lâu",
+      "floor": "Thời gian nằm trên sàn",
+      "glu": "Đường huyết",
+      "spo2": "Oxy trong máu",
+      "wt": "Thay đổi cân nặng trong 3 ngày",
+      "age": "Tuổi",
+      "overdue": "Số tuần trễ",
+      "rem": "Số lời nhắc đã gửi"
+    }
+  }
+}

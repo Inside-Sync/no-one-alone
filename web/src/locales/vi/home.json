@@ -1,0 +1,38 @@
+{
+  "mapControls": {
+    "left": "Xoay trái",
+    "right": "Xoay phải",
+    "reset": "Đặt lại góc nhìn"
+  },
+  "condition": {
+    "since": "Từ",
+    "rightNow": "Hiện tại"
+  },
+  "drawer": {
+    "mini": [
+      [
+        "Hỏi bà về việc này",
+        "Đã thêm vào cuộc trò chuyện tiếp theo lúc 18:00",
+        "Đã thêm"
+      ],
+      [
+        "Xem xu hướng 30 ngày",
+        "Chế độ xem xu hướng sẽ có trong ứng dụng đầy đủ",
+        "Đã ghi nhận"
+      ]
+    ],
+    "kpi": [
+      [
+        "Hỏi bà về việc này",
+        "Đã thêm vào cuộc trò chuyện tiếp theo lúc 18:00",
+        "Đã thêm"
+      ],
+      [
+        "Chia sẻ với gia đình",
+        "Đã chia sẻ với Hùng và Lan",
+        "Đã chia sẻ"
+      ]
+    ]
+  },
+  "mapAttribution": "© OpenStreetMap contributors"
+}

@@ -1,0 +1,1144 @@
+{
+  "margaret": {
+    "id": "margaret",
+    "name": "Trần Mai",
+    "initials": "MH",
+    "color": "#0b7f71",
+    "nickname": "Bà Mai",
+    "born": "3 tháng 3 năm 1948",
+    "age": 78,
+    "gender": "Nữ",
+    "suburb": "Al Bateen",
+    "postcode": "",
+    "heightCm": 162,
+    "weightKg": 61.2,
+    "bmi": 23.4,
+    "bloodType": "O dương",
+    "mobilityAid": "Dùng gậy khi ra ngoài",
+    "hearingAids": "Có máy trợ thính, cả hai tai",
+    "advanceCarePlan": "Đã có kế hoạch chăm sóc trước",
+    "allergies": [
+      "Penicillin"
+    ],
+    "medicineCount": 4,
+    "conditions": [
+      {
+        "icon": "stethoscope",
+        "title": "Huyết áp cao",
+        "since": "Từ năm 61 tuổi (2009)",
+        "now": "Gần đây kiểm soát chưa tốt",
+        "color": "#d9443f",
+        "detail": "Huyết áp của mẹ tăng dần trong 6 tuần qua. Mẹ uống amlodipine mỗi buổi tối; tuần này đã bỏ lỡ 3 liều. Mục tiêu: dưới 135 vào buổi sáng."
+      },
+      {
+        "icon": "ear",
+        "title": "Giảm thính lực",
+        "since": "Cả hai tai · từ năm 72 tuổi (2020)",
+        "now": "Hôm nay không đeo máy trợ thính",
+        "color": "#c88a05",
+        "detail": "Giảm thính lực do tuổi tác. Máy trợ thính giúp nghe rõ hơn, và đeo máy cũng làm giảm nguy cơ suy giảm trí nhớ về sau. Đã đặt lịch kiểm tra thính lực ngày 22 Oct."
+      },
+      {
+        "icon": "bean",
+        "title": "Thận hoạt động chậm hơn một chút",
+        "since": "Giai đoạn 3a · phát hiện năm 2025",
+        "now": "Ổn định, kiểm tra hằng năm",
+        "color": "#c88a05",
+        "detail": "Chức năng thận (eGFR) là 58; mức bình thường là từ 60 trở lên. Điều này khá phổ biến ở tuổi của mẹ. Bác sĩ gia đình kiểm tra hằng năm và tránh các thuốc gây hại cho thận."
+      },
+      {
+        "icon": "candy",
+        "title": "Đường huyết ở mức cao",
+        "since": "HbA1c 5.9% · 2026",
+        "now": "Cần theo dõi",
+        "color": "#c88a05",
+        "detail": "Chưa phải đái tháo đường nhưng sát ngưỡng (6.0%). Chồng quá cố của mẹ là Sang từng mắc đái tháo đường típ 2. Đi bộ và uống ít đồ ngọt sẽ có ích."
+      },
+      {
+        "icon": "bone",
+        "title": "Thoái hóa khớp hai đầu gối",
+        "since": "Từ năm 2015",
+        "now": "Đau nhẹ, dùng gậy",
+        "color": "#56706e",
+        "detail": "Thoái hóa khớp do hao mòn. Đi bộ nhẹ nhàng và lớp tập sức mạnh sẽ giúp ích. Dùng paracetamol khi cần."
+      },
+      {
+        "icon": "heart-crack",
+        "title": "Nhịp tim không đều (có thể)",
+        "since": "Đang kiểm tra · Oct 2026",
+        "now": "2 cảnh báo trong tuần này",
+        "color": "#c2417a",
+        "detail": "Đồng hồ của mẹ đã hai lần phát hiện nhịp tim không đều vào ban đêm. Điện tâm đồ ngày 12 Oct bình thường. Bác sĩ gia đình có thể chỉ định đeo máy theo dõi tim trong 2 tuần."
+      },
+      {
+        "icon": "brain",
+        "title": "Trí nhớ",
+        "since": "Chưa có chẩn đoán",
+        "now": "Theo dõi nhẹ nhàng",
+        "color": "#1f8f5f",
+        "detail": "Không có bệnh lý về trí nhớ. Mẹ của bà từng bị sa sút trí tuệ, nên cuộc trò chuyện hằng ngày sẽ theo dõi những thay đổi chậm trong cách nói. Cho đến nay mọi thứ đều bình thường."
+      },
+      {
+        "icon": "bone",
+        "title": "Độ chắc của xương",
+        "since": "Giảm mật độ xương · 2022",
+        "now": "Uống vitamin D mỗi ngày",
+        "color": "#56706e",
+        "detail": "Xương mỏng hơn mức trung bình một chút, điều này khá phổ biến sau tuổi 70. Mẹ uống vitamin D và tập các bài thăng bằng để phòng ngã."
+      }
+    ],
+    "status": "good",
+    "lastChat": "Trò chuyện gần nhất 13:02 · vui vẻ",
+    "devices": {
+      "wearableBattery": 64,
+      "hubSensors": 6
+    },
+    "profile": {
+      "checkedBy": "Hồ sơ sức khỏe của mẹ · bác sĩ gia đình đã kiểm tra ngày 12 Sep",
+      "shareToast": "Đã chia sẻ hồ sơ với vòng tròn chăm sóc",
+      "rows": [
+        {
+          "icon": "user-round",
+          "label": "Giới tính",
+          "value": "Nữ",
+          "key": "gender"
+        },
+        {
+          "icon": "cake",
+          "label": "Tuổi",
+          "value": "78",
+          "key": "age"
+        },
+        {
+          "icon": "ruler",
+          "label": "Chiều cao",
+          "value": "162 cm"
+        },
+        {
+          "icon": "scale",
+          "label": "Cân nặng",
+          "value": "61.2 kg"
+        },
+        {
+          "icon": "ruler",
+          "label": "BMI",
+          "value": "23.4 · khỏe mạnh"
+        },
+        {
+          "icon": "drop",
+          "label": "Nhóm máu",
+          "value": "O dương"
+        },
+        {
+          "icon": "home",
+          "label": "Nơi ở",
+          "value": "Một mình · nhà liền kề 2 tầng"
+        },
+        {
+          "icon": "speech",
+          "label": "Ngôn ngữ",
+          "value": "Tiếng Anh"
+        },
+        {
+          "icon": "accessibility",
+          "label": "Dụng cụ hỗ trợ đi lại",
+          "value": "Dùng gậy khi ra ngoài"
+        },
+        {
+          "icon": "glasses",
+          "label": "Thị lực",
+          "value": "Kính đọc sách"
+        },
+        {
+          "icon": "ear",
+          "label": "Thính lực",
+          "value": "Có máy trợ thính, cả hai tai"
+        },
+        {
+          "icon": "notebook-pen",
+          "label": "Nguyện vọng chăm sóc",
+          "value": "Đã có kế hoạch chăm sóc trước"
+        }
+      ],
+      "chips": [
+        {
+          "text": "Dị ứng: penicillin (phát ban)",
+          "danger": true,
+          "icon": "triangle-alert"
+        },
+        {
+          "text": "4 loại thuốc dùng thường xuyên",
+          "icon": "pill"
+        },
+        {
+          "text": "Chưa từng hút thuốc",
+          "icon": "cigarette-off"
+        },
+        {
+          "text": "1–2 ly mỗi tuần",
+          "icon": "wine"
+        },
+        {
+          "text": "Tiêm cúm Apr 2026 · sắp đến hạn tiêm COVID",
+          "icon": "syringe"
+        }
+      ]
+    },
+    "today": {
+      "updated": "Cập nhật lúc 15:08",
+      "headline": "Mẹ khỏe",
+      "devices": [
+        {
+          "label": "Thiết bị đeo",
+          "value": "64% · đang đeo trên tay"
+        },
+        {
+          "label": "Trung tâm gia đình",
+          "value": "Trực tuyến · 6 cảm biến"
+        },
+        {
+          "label": "Điện thoại",
+          "value": "Đang sạc"
+        }
+      ],
+      "actions": [
+        {
+          "label": "Hỏi thăm mẹ",
+          "icon": "mic",
+          "kind": "chat"
+        },
+        {
+          "label": "Gọi mẹ",
+          "toast": "Đang gọi Mai · bật phụ đề",
+          "kind": "call"
+        }
+      ]
+    },
+    "dayline": [
+      {
+        "time": "Buổi sáng",
+        "text": "Đã dậy và đi lại · chào buổi sáng",
+        "icon": "sunrise"
+      },
+      {
+        "time": "08:12",
+        "text": "Trò chuyện buổi sáng · mọi thứ ổn",
+        "icon": "message-circle"
+      },
+      {
+        "time": "08:31",
+        "text": "Đã uống thuốc buổi sáng",
+        "icon": "pill"
+      },
+      {
+        "time": "09:31",
+        "text": "Liều thuốc tối qua đã uống sau khi được nhắc",
+        "flag": "w",
+        "icon": "pill"
+      },
+      {
+        "time": "Cuối buổi sáng",
+        "text": "Đã ra ngoài đi dạo",
+        "icon": "footprints"
+      },
+      {
+        "time": "13:02",
+        "text": "Trò chuyện buổi trưa · vui vẻ",
+        "icon": "utensils"
+      },
+      {
+        "time": "Buổi chiều",
+        "text": "Đang nghỉ ngơi · hôm nay trời nóng",
+        "flag": "w",
+        "icon": "bed"
+      },
+      {
+        "time": "18:00",
+        "text": "Cuộc trò chuyện tiếp theo",
+        "flag": "n",
+        "icon": "message-circle"
+      }
+    ],
+    "context": {
+      "initials": "MH",
+      "color": "#0b7f71",
+      "sub": "Al Bateen · Đảo Abu Dhabi · Thứ Tư 28 tháng 10, 15:10 GST",
+      "facts": [
+        {
+          "live": true,
+          "label": "Nữ",
+          "value": "78"
+        },
+        {
+          "live": false,
+          "label": "Sinh",
+          "value": "3 Mar 1948"
+        },
+        {
+          "live": false,
+          "label": "Bệnh lý",
+          "value": "8"
+        },
+        {
+          "live": false,
+          "label": "Dị ứng",
+          "value": "penicillin"
+        },
+        {
+          "live": false,
+          "label": "Chế độ",
+          "value": "thính giác"
+        },
+        {
+          "live": false,
+          "label": "Nhóm chăm sóc",
+          "value": "5 người"
+        }
+      ]
+    },
+    "kpis": [
+      {
+        "icon": "heart",
+        "label": "Nhịp tim",
+        "value": "68",
+        "unit": "bpm",
+        "color": "#ef6a5e",
+        "baseline": "thường là 63",
+        "delta": "Hơi cao hơn",
+        "tone": "good",
+        "spark": [
+          62,
+          63,
+          64,
+          63,
+          65,
+          64,
+          66,
+          64,
+          68
+        ],
+        "explain": "heart rate"
+      },
+      {
+        "icon": "stethoscope",
+        "label": "Huyết áp",
+        "value": "146",
+        "unit": "/88",
+        "color": "#c88a05",
+        "baseline": "thường là 132/82",
+        "delta": "Cao hơn thường lệ",
+        "tone": "warn",
+        "spark": [
+          128,
+          130,
+          131,
+          133,
+          135,
+          137,
+          140,
+          143,
+          146
+        ],
+        "explain": "blood pressure"
+      },
+      {
+        "icon": "leaf",
+        "label": "Điểm thư giãn (HRV)",
+        "value": "26",
+        "unit": "",
+        "color": "#5a7fe0",
+        "baseline": "thường là 31",
+        "delta": "Thấp hơn: căng thẳng hơn",
+        "tone": "warn",
+        "spark": [
+          32,
+          31,
+          30,
+          31,
+          29,
+          28,
+          27,
+          27,
+          26
+        ],
+        "explain": "calm score"
+      },
+      {
+        "icon": "bed",
+        "label": "Giấc ngủ",
+        "value": "6h 12m",
+        "unit": "",
+        "color": "#8f6fd0",
+        "baseline": "thường là 7h",
+        "delta": "Ít hơn thường lệ",
+        "tone": "warn",
+        "spark": [
+          7.1,
+          6.9,
+          7,
+          6.6,
+          6.8,
+          6.3,
+          6.5,
+          6,
+          6.2
+        ],
+        "explain": "sleep"
+      },
+      {
+        "icon": "footprints",
+        "label": "Số bước",
+        "value": "3,240",
+        "unit": "hôm nay",
+        "color": "#1fb39c",
+        "baseline": "thường là 3,600",
+        "delta": "Gần như thường lệ",
+        "tone": "good",
+        "spark": [
+          3800,
+          3500,
+          3900,
+          3400,
+          3600,
+          3300,
+          3700,
+          3100,
+          3240
+        ],
+        "explain": "steps"
+      },
+      {
+        "icon": "footprints",
+        "label": "Tốc độ đi bộ",
+        "value": "0.82",
+        "unit": "m/s",
+        "color": "#1f8f5f",
+        "baseline": "thường là 0.89",
+        "delta": "Chậm hơn thường lệ",
+        "tone": "warn",
+        "spark": [
+          0.9,
+          0.89,
+          0.9,
+          0.88,
+          0.87,
+          0.86,
+          0.85,
+          0.83,
+          0.82
+        ],
+        "explain": "walking speed"
+      },
+      {
+        "icon": "pill",
+        "label": "Thuốc đã uống",
+        "value": "86",
+        "unit": "%",
+        "color": "#c88a05",
+        "baseline": "mục tiêu 95%",
+        "delta": "Có vài liều bị bỏ lỡ",
+        "tone": "warn",
+        "spark": [
+          97,
+          96,
+          95,
+          94,
+          92,
+          90,
+          89,
+          87,
+          86
+        ],
+        "explain": "tablets"
+      },
+      {
+        "icon": "phone",
+        "label": "Cuộc gọi đã nghe máy",
+        "value": "97",
+        "unit": "%",
+        "color": "#0b7f71",
+        "baseline": "thường là 98%",
+        "delta": "Như thường lệ",
+        "tone": "good",
+        "spark": [
+          98,
+          99,
+          97,
+          98,
+          98,
+          96,
+          97,
+          98,
+          97
+        ],
+        "explain": "calls answered"
+      },
+      {
+        "icon": "speech",
+        "label": "Tốc độ nói",
+        "value": "132",
+        "unit": "từ/phút",
+        "color": "#2f6fb0",
+        "baseline": "thường là 141",
+        "delta": "Chậm hơn một chút",
+        "tone": "good",
+        "spark": [
+          142,
+          140,
+          141,
+          139,
+          138,
+          137,
+          135,
+          134,
+          132
+        ],
+        "explain": "speaking pace"
+      },
+      {
+        "icon": "handshake",
+        "label": "Thời gian bên mọi người",
+        "value": "5",
+        "unit": "tuần này",
+        "color": "#c2417a",
+        "baseline": "thường là 6",
+        "delta": "Gần như thường lệ",
+        "tone": "good",
+        "spark": [
+          6,
+          7,
+          6,
+          5,
+          6,
+          6,
+          5,
+          5,
+          5
+        ],
+        "explain": "time with people"
+      },
+      {
+        "icon": "thermometer",
+        "label": "Nhiệt độ trong nhà",
+        "value": "29.5",
+        "unit": "°C",
+        "color": "#e07a3f",
+        "baseline": "thường là 25",
+        "delta": "Quá nóng",
+        "tone": "warn",
+        "spark": [
+          24,
+          25,
+          25,
+          26,
+          27,
+          27,
+          28,
+          29,
+          29.5
+        ],
+        "explain": "home temperature"
+      },
+      {
+        "icon": "scale",
+        "label": "Cân nặng",
+        "value": "61.2",
+        "unit": "kg",
+        "color": "#56706e",
+        "baseline": "thường là 61.0",
+        "delta": "Ổn định",
+        "tone": "good",
+        "spark": [
+          61,
+          61.1,
+          60.9,
+          61,
+          61.2,
+          61.1,
+          61,
+          61.3,
+          61.2
+        ],
+        "explain": "weight"
+      }
+    ],
+    "kpisTechnical": [
+      {
+        "label": "Nhịp tim khi nghỉ",
+        "value": "68",
+        "unit": "bpm",
+        "color": "#ef6a5e",
+        "baseline": "nền 63",
+        "delta": "+0.4σ",
+        "tone": "good",
+        "spark": [
+          62,
+          63,
+          64,
+          63,
+          65,
+          64,
+          66,
+          64,
+          68
+        ],
+        "explain": "heart rate",
+        "key": "restingHr"
+      },
+      {
+        "label": "Huyết áp (7 ngày)",
+        "value": "146",
+        "unit": "/88",
+        "color": "#c88a05",
+        "baseline": "nền 132/82",
+        "delta": "+2.8σ",
+        "tone": "warn",
+        "spark": [
+          128,
+          130,
+          131,
+          133,
+          135,
+          137,
+          140,
+          143,
+          146
+        ],
+        "explain": "blood pressure"
+      },
+      {
+        "label": "HRV (RMSSD)",
+        "value": "26",
+        "unit": "ms",
+        "color": "#5a7fe0",
+        "baseline": "nền 31",
+        "delta": "−1.9σ",
+        "tone": "warn",
+        "spark": [
+          32,
+          31,
+          30,
+          31,
+          29,
+          28,
+          27,
+          27,
+          26
+        ]
+      },
+      {
+        "label": "Giấc ngủ",
+        "value": "6:12",
+        "unit": "giờ",
+        "color": "#8f6fd0",
+        "baseline": "hiệu quả 81%",
+        "delta": "−1.2σ",
+        "tone": "warn",
+        "spark": [
+          7.1,
+          6.9,
+          7,
+          6.6,
+          6.8,
+          6.3,
+          6.5,
+          6,
+          6.2
+        ],
+        "explain": "sleep"
+      },
+      {
+        "label": "Số bước",
+        "value": "3,240",
+        "unit": "hôm nay",
+        "color": "#1fb39c",
+        "baseline": "nền 3,600",
+        "delta": "−0.6σ",
+        "tone": "good",
+        "spark": [
+          3800,
+          3500,
+          3900,
+          3400,
+          3600,
+          3300,
+          3700,
+          3100,
+          3240
+        ],
+        "explain": "steps"
+      },
+      {
+        "label": "Tốc độ dáng đi",
+        "value": "0.82",
+        "unit": "m/s",
+        "color": "#1f8f5f",
+        "baseline": "nền 0.89",
+        "delta": "−2.1σ",
+        "tone": "warn",
+        "spark": [
+          0.9,
+          0.89,
+          0.9,
+          0.88,
+          0.87,
+          0.86,
+          0.85,
+          0.83,
+          0.82
+        ]
+      },
+      {
+        "label": "Tuân thủ dùng thuốc",
+        "value": "86",
+        "unit": "% 30 ngày",
+        "color": "#c88a05",
+        "baseline": "mục tiêu 95",
+        "delta": "−1.8σ",
+        "tone": "warn",
+        "spark": [
+          97,
+          96,
+          95,
+          94,
+          92,
+          90,
+          89,
+          87,
+          86
+        ]
+      },
+      {
+        "label": "Phản hồi khi hỏi thăm",
+        "value": "97",
+        "unit": "% 30 ngày",
+        "color": "#0b7f71",
+        "baseline": "nền 98",
+        "delta": "−0.3σ",
+        "tone": "good",
+        "spark": [
+          98,
+          99,
+          97,
+          98,
+          98,
+          96,
+          97,
+          98,
+          97
+        ]
+      },
+      {
+        "label": "Tốc độ nói",
+        "value": "132",
+        "unit": "từ/phút",
+        "color": "#2f6fb0",
+        "baseline": "nền 141",
+        "delta": "−1.4σ",
+        "tone": "good",
+        "spark": [
+          142,
+          140,
+          141,
+          139,
+          138,
+          137,
+          135,
+          134,
+          132
+        ]
+      },
+      {
+        "label": "Tiếp xúc xã hội",
+        "value": "5",
+        "unit": "tuần này",
+        "color": "#c2417a",
+        "baseline": "nền 6",
+        "delta": "−0.5σ",
+        "tone": "good",
+        "spark": [
+          6,
+          7,
+          6,
+          5,
+          6,
+          6,
+          5,
+          5,
+          5
+        ]
+      },
+      {
+        "label": "Nhiệt độ trong nhà",
+        "value": "29.5",
+        "unit": "°C",
+        "color": "#e07a3f",
+        "baseline": "nền 25.1",
+        "delta": "+2.2σ",
+        "tone": "warn",
+        "spark": [
+          24,
+          25,
+          25,
+          26,
+          27,
+          27,
+          28,
+          29,
+          29.5
+        ]
+      },
+      {
+        "label": "Cân nặng cơ thể",
+        "value": "61.2",
+        "unit": "kg",
+        "color": "#56706e",
+        "baseline": "nền 61.0",
+        "delta": "+0.2σ",
+        "tone": "good",
+        "spark": [
+          61,
+          61.1,
+          60.9,
+          61,
+          61.2,
+          61.1,
+          61,
+          61.3,
+          61.2
+        ],
+        "explain": "weight"
+      }
+    ],
+    "helperLog": [
+      {
+        "time": "15:00",
+        "what": "Đã kiểm tra lại tất cả chỉ số sức khỏe của mẹ",
+        "how": "Đã thực hiện",
+        "why": "Mỗi giờ",
+        "result": "Nguy cơ đột quỵ không đổi",
+        "tone": "plain",
+        "needsApproval": false
+      },
+      {
+        "time": "13:02",
+        "what": "Đã trò chuyện 2 phút với mẹ",
+        "how": "Đã thực hiện",
+        "why": "Cuộc gọi hằng ngày",
+        "result": "Nói rõ ràng · hỏi lại \"cái gì cơ?\" hai lần",
+        "tone": "good",
+        "needsApproval": false
+      },
+      {
+        "time": "12:40",
+        "what": "Nhắc mẹ bật quạt và uống nước",
+        "how": "Đã thực hiện",
+        "why": "Trong nhà 29.5°",
+        "result": "Mẹ nói \"được rồi, cảm ơn con\"",
+        "tone": "good",
+        "needsApproval": false
+      },
+      {
+        "time": "10:05",
+        "what": "Nhắc mẹ về buổi đi bộ nhóm vào Thứ Năm",
+        "how": "Đã thực hiện",
+        "why": "Mẹ nhờ nhắc",
+        "result": "Mẹ nói sẽ đi",
+        "tone": "good",
+        "needsApproval": false
+      },
+      {
+        "time": "09:31",
+        "what": "Theo dõi liều thuốc tối qua bị bỏ lỡ",
+        "how": "Đã thực hiện",
+        "why": "Hộp thuốc chưa được mở",
+        "result": "Đã uống lúc 9:33",
+        "tone": "good",
+        "needsApproval": false
+      },
+      {
+        "time": "08:12",
+        "what": "Trò chuyện buổi sáng",
+        "how": "Đã thực hiện",
+        "why": "Cuộc gọi hằng ngày",
+        "result": "Mọi thứ ổn",
+        "tone": "good",
+        "needsApproval": false
+      },
+      {
+        "time": "Hôm qua 21:40",
+        "what": "Đề xuất Hùng chuẩn bị hộp thuốc theo tuần",
+        "how": "Cần bạn đồng ý",
+        "why": "Bỏ lỡ liều thuốc + huyết áp đang tăng",
+        "result": "Đang chờ bạn",
+        "tone": "warn",
+        "needsApproval": true
+      },
+      {
+        "time": "Hôm qua 16:00",
+        "what": "Đã gửi báo cáo huyết áp của mẹ cho BS. Bùi Phương",
+        "how": "Bạn đã duyệt",
+        "why": "Tóm tắt hằng tuần",
+        "result": "Đã gửi · đã đọc lúc 4:42 chiều",
+        "tone": "good",
+        "needsApproval": false
+      }
+    ],
+    "helperLogTechnical": [
+      {
+        "time": "15:00",
+        "what": "Chấm điểm lại tất cả nguy cơ (64 tín hiệu)",
+        "how": "Tự động",
+        "why": "Theo lịch",
+        "result": "Mức nguy cơ đột quỵ không đổi (Cao)",
+        "tone": "plain",
+        "needsApproval": false
+      },
+      {
+        "time": "13:02",
+        "what": "Hỏi thăm bằng giọng nói, 2 phút 14 giây",
+        "how": "Tự động",
+        "why": "Lịch hằng ngày",
+        "result": "Giọng nói rõ · \"cái gì cơ?\" ×2",
+        "tone": "good",
+        "needsApproval": false
+      },
+      {
+        "time": "12:40",
+        "what": "Nhắc nhở nắng nóng: bật quạt, uống nước",
+        "how": "Tự động",
+        "why": "Trong nhà 29.5 °C",
+        "result": "Đã xác nhận bằng giọng nói",
+        "tone": "good",
+        "needsApproval": false
+      },
+      {
+        "time": "10:05",
+        "what": "Phát hiện đến hiệu thuốc (10:14–10:22)",
+        "how": "Thụ động",
+        "why": "Hàng rào địa lý",
+        "result": "Sinh hoạt bình thường",
+        "tone": "plain",
+        "needsApproval": false,
+        "passive": true
+      },
+      {
+        "time": "09:31",
+        "what": "Theo dõi liều thuốc bị bỏ lỡ",
+        "how": "Tự động",
+        "why": "Hộp thuốc: chưa uống liều",
+        "result": "Đã uống lúc 09:33",
+        "tone": "good",
+        "needsApproval": false
+      },
+      {
+        "time": "08:12",
+        "what": "Hỏi thăm buổi sáng",
+        "how": "Tự động",
+        "why": "Lịch hằng ngày",
+        "result": "Rõ ràng",
+        "tone": "good",
+        "needsApproval": false
+      },
+      {
+        "time": "Hôm qua 21:40",
+        "what": "Đề xuất Hùng chuẩn bị hộp thuốc",
+        "how": "Cần phê duyệt",
+        "why": "Xu hướng HA + bỏ lỡ liều",
+        "result": "Đang chờ Khang",
+        "tone": "warn",
+        "needsApproval": true
+      },
+      {
+        "time": "Hôm qua 16:00",
+        "what": "Đã gửi báo cáo HA cho BS. Bùi Phương",
+        "how": "Khang đã phê duyệt",
+        "why": "Tóm tắt hằng tuần",
+        "result": "Đã gửi · đã đọc lúc 16:42",
+        "tone": "good",
+        "needsApproval": false
+      }
+    ],
+    "ownView": {
+      "greeting": "Chào buổi chiều, bà Mai 🌞",
+      "sub": "Hôm nay bà khỏe. Đây là một ngày của riêng bà.",
+      "tiles": [
+        {
+          "icon": "heart",
+          "title": "Tim",
+          "note": "68 · ổn định"
+        },
+        {
+          "icon": "footprints",
+          "title": "3,240 bước",
+          "note": "gần đạt 3,500 rồi!"
+        },
+        {
+          "icon": "bed",
+          "title": "Ngủ 6 giờ",
+          "note": "hơi ít",
+          "warn": true
+        },
+        {
+          "icon": "drop",
+          "title": "Nước",
+          "note": "uống một ly ngay nhé",
+          "warn": true
+        },
+        {
+          "icon": "pill",
+          "title": "Liều thuốc tiếp theo",
+          "note": "6 giờ tối, amlodipine"
+        },
+        {
+          "icon": "phone",
+          "title": "Khang gọi",
+          "note": "tối nay lúc 8 giờ"
+        }
+      ],
+      "ideas": [
+        {
+          "icon": "flame",
+          "title": "Thứ Năm trời sẽ nóng 38°. Bà có muốn được đưa đến phòng mát của majlis cộng đồng không?",
+          "note": "Sơn, một tình nguyện viên, có thể đón bà lúc 11 giờ.",
+          "yes": {
+            "label": "Vâng, nhờ giúp",
+            "toast": "Đã đặt xe đón Thứ Năm lúc 11:00",
+            "done": "Đã đặt"
+          },
+          "no": {
+            "label": "Không, cảm ơn",
+            "toast": "Không sao, chúng tôi sẽ hỏi thăm qua điện thoại",
+            "done": "Để sau"
+          }
+        },
+        {
+          "icon": "pill",
+          "title": "Một hộp thuốc theo tuần có giúp bà nhớ liều thuốc buổi tối không?",
+          "note": "Hùng đề nghị chuẩn bị giúp vào Thứ Bảy.",
+          "yes": {
+            "label": "Vâng, nhờ giúp",
+            "toast": "Hùng sẽ đến vào Thứ Bảy lúc 10:00",
+            "done": "Đồng ý"
+          },
+          "no": {
+            "label": "Không, cảm ơn",
+            "toast": "Được rồi, chúng tôi chỉ giữ lời nhắc thôi",
+            "done": "Để sau"
+          }
+        },
+        {
+          "icon": "ear",
+          "title": "Bà đeo máy trợ thính cho buổi trò chuyện chiều nay nhé?",
+          "note": "Như vậy cuộc gọi sẽ dễ nghe hơn.",
+          "yes": {
+            "label": "Xong rồi",
+            "toast": "Tuyệt quá",
+            "done": "Xong"
+          },
+          "no": {
+            "label": "Lát nữa",
+            "toast": "Không sao ạ",
+            "done": "Lát nữa"
+          }
+        }
+      ],
+      "promise": [
+        {
+          "icon": "hand",
+          "lead": "Bà làm chủ.",
+          "text": "Bà quyết định ai được xem gì, và có thể thay đổi bất cứ lúc nào."
+        },
+        {
+          "icon": "camera",
+          "lead": "Không bao giờ có camera.",
+          "text": "Cảm biến trong nhà chỉ nhận biết chuyển động và nhiệt độ."
+        },
+        {
+          "icon": "mic",
+          "lead": "Không nghe lén.",
+          "text": "Micro chỉ bật trong những cuộc gọi bà nghe máy."
+        },
+        {
+          "icon": "map-pin",
+          "lead": "Không theo dõi vị trí.",
+          "text": "Vị trí đang tắt. Nếu bà bật lên, mọi người chỉ thấy \"ở nhà\" hoặc \"ra ngoài\"."
+        },
+        {
+          "icon": "siren",
+          "lead": "Chỉ trong trường hợp khẩn cấp:",
+          "text": "Hùng và Khang luôn nhận được cảnh báo an toàn để có thể đến giúp kịp thời."
+        }
+      ],
+      "accessLog": [
+        {
+          "when": "Hôm nay 09:12",
+          "who": "Khang",
+          "what": "Tóm tắt tim và huyết áp của bà",
+          "why": "Xem hằng tuần"
+        },
+        {
+          "when": "Hôm nay 08:40",
+          "who": "Hùng",
+          "what": "Hỏi thăm \"Tôi ổn\"",
+          "why": "Kiểm tra buổi sáng"
+        },
+        {
+          "when": "Hôm qua 16:42",
+          "who": "BS. Bùi Phương",
+          "what": "Báo cáo huyết áp",
+          "why": "Bà đã đồng ý gửi"
+        },
+        {
+          "when": "Hôm qua 11:05",
+          "who": "Quỳnh",
+          "what": "Thuốc đã uống trong tuần này",
+          "why": "Lên kế hoạch cho lần điều dưỡng đến thăm"
+        },
+        {
+          "when": "Thứ Hai 19:30",
+          "who": "Lan",
+          "what": "Giấc ngủ và số bước",
+          "why": "Sau đó đã gọi cho bà"
+        }
+      ],
+      "privacy": {
+        "presets": [
+          {
+            "id": "family",
+            "label": "Gia đình xem được hầu hết, trừ tâm trạng của tôi",
+            "icon": "users"
+          },
+          {
+            "id": "safety",
+            "label": "Chỉ cảnh báo an toàn",
+            "icon": "siren"
+          },
+          {
+            "id": "all",
+            "label": "Chia sẻ mọi thứ với gia đình",
+            "icon": "handshake"
+          }
+        ],
+        "safetyNote": "Không thể tắt cảnh báo an toàn đối với người liên hệ khẩn cấp của bà, để luôn có người đến giúp khi bà cần. Bà có thể thay đổi người liên hệ khẩn cấp.",
+        "emergency": {
+          "agreed": "Đã đồng ý ngày 1 tháng 10",
+          "text": "Nếu bà cần xe cấp cứu, bệnh viện sẽ nhận được các bệnh lý, thuốc và dị ứng của bà để có thể giúp nhanh chóng. Không có gì khác, và chỉ trong lần cấp cứu đó.",
+          "buttons": [
+            {
+              "label": "Đọc thỏa thuận",
+              "toast": "Thỏa thuận khẩn cấp của bà được hiển thị trên điện thoại",
+              "done": "Đã mở"
+            },
+            {
+              "label": "Người liên hệ khẩn cấp",
+              "toast": "Người liên hệ khẩn cấp: Hùng và Khang",
+              "done": "Đã kiểm tra"
+            }
+          ]
+        },
+        "safetyIcon": "siren"
+      }
+    }
+  }
+}

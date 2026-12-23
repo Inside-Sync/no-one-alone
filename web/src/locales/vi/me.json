@@ -1,0 +1,170 @@
+{
+  "hello": "Chào buổi chiều, bà Mai 🌞",
+  "sub": "Hôm nay bà đang khỏe lắm. Đây là một ngày của bà, dành riêng cho bà.",
+  "tiles": [
+    {
+      "icon": "heart",
+      "title": "Tim",
+      "note": "68 · ổn định",
+      "warn": false
+    },
+    {
+      "icon": "footprints",
+      "title": "3,240 bước",
+      "note": "sắp đủ 3,500 rồi!",
+      "warn": false
+    },
+    {
+      "icon": "bed",
+      "title": "Ngủ 6 giờ",
+      "note": "hơi ít",
+      "warn": true
+    },
+    {
+      "icon": "drop",
+      "title": "Nước",
+      "note": "bà uống một ly ngay nhé",
+      "warn": true
+    },
+    {
+      "icon": "pill",
+      "title": "Viên thuốc tiếp theo",
+      "note": "6 giờ chiều, amlodipine",
+      "warn": false
+    },
+    {
+      "icon": "phone",
+      "title": "Khang gọi",
+      "note": "tối nay lúc 8 giờ",
+      "warn": false
+    }
+  ],
+  "people": {
+    "title": "Những người thân của bà",
+    "meta": "Bà chọn mỗi người được thấy gì",
+    "paused": "Tạm dừng",
+    "sees": "Thấy {{seen}} trên {{total}}"
+  },
+  "ideasTitle": "Gợi ý cho bà",
+  "ideasMeta": "Chỉ khi bà muốn",
+  "ideas": [
+    {
+      "icon": "flame",
+      "title": "Thứ Năm sẽ nóng 38°. Bà có muốn được đưa đến phòng mát của majlis cộng đồng không?",
+      "note": "Sơn, một tình nguyện viên, có thể đón bà lúc 11 giờ.",
+      "yes": [
+        "Vâng, cảm ơn",
+        "Đã đặt xe đưa đón thứ Năm lúc 11:00",
+        "Đã đặt"
+      ],
+      "no": [
+        "Không, cảm ơn",
+        "Không sao, chúng tôi sẽ hỏi thăm qua điện thoại thay vào đó",
+        "Để sau"
+      ]
+    },
+    {
+      "icon": "pill",
+      "title": "Một hộp thuốc theo tuần có giúp bà nhớ viên thuốc buổi tối không?",
+      "note": "Hùng đề nghị sẽ cài đặt giúp vào thứ Bảy.",
+      "yes": [
+        "Vâng, cảm ơn",
+        "Hùng sẽ đến thứ Bảy lúc 10:00",
+        "Vâng"
+      ],
+      "no": [
+        "Không, cảm ơn",
+        "Được rồi, chúng tôi sẽ chỉ giữ lời nhắc",
+        "Để sau"
+      ]
+    },
+    {
+      "icon": "ear",
+      "title": "Bà đeo máy trợ thính để trò chuyện chiều nay nhé?",
+      "note": "Như vậy các cuộc gọi sẽ dễ hơn.",
+      "yes": [
+        "Xong rồi",
+        "Tuyệt",
+        "Xong"
+      ],
+      "no": [
+        "Lát nữa",
+        "Không sao",
+        "Lát nữa"
+      ]
+    }
+  ],
+  "promise": {
+    "title": "Cam kết riêng tư của bà",
+    "meta": "Hỗ trợ sức khỏe, không phải giám sát",
+    "items": [
+      {
+        "icon": "hand",
+        "bold": "Bà là người quyết định.",
+        "text": "Bà chọn ai được thấy gì, và có thể đổi bất cứ lúc nào."
+      },
+      {
+        "icon": "camera",
+        "bold": "Không bao giờ có camera.",
+        "text": "Cảm biến trong nhà chỉ nhận biết chuyển động và nhiệt độ."
+      },
+      {
+        "icon": "mic",
+        "bold": "Không nghe lén.",
+        "text": "Micro chỉ bật trong các cuộc gọi bà nghe máy."
+      },
+      {
+        "icon": "map-pin",
+        "bold": "Không theo dõi vị trí.",
+        "text": "Vị trí đang tắt. Nếu bà bật, mọi người chỉ thấy \"ở nhà\" hoặc \"ra ngoài\"."
+      },
+      {
+        "icon": "siren",
+        "bold": "Chỉ khi khẩn cấp:",
+        "text": "Hùng và Khang luôn nhận cảnh báo an toàn, để sự giúp đỡ có thể đến kịp."
+      }
+    ]
+  },
+  "access": {
+    "title": "Ai đã xem thông tin của bà",
+    "meta": "Để không có gì xảy ra sau lưng bà",
+    "head": [
+      "Khi nào",
+      "Ai",
+      "Họ đã xem gì",
+      "Vì sao"
+    ],
+    "rows": [
+      [
+        "Hôm nay 09:12",
+        "Khang",
+        "Tóm tắt tim và huyết áp của bà",
+        "Xem hằng tuần"
+      ],
+      [
+        "Hôm nay 08:40",
+        "Hùng",
+        "Lần hỏi thăm \"Tôi ổn\"",
+        "Kiểm tra buổi sáng"
+      ],
+      [
+        "Hôm qua 16:42",
+        "BS. Bùi Phương",
+        "Báo cáo huyết áp",
+        "Bà đã đồng ý gửi"
+      ],
+      [
+        "Hôm qua 11:05",
+        "Quỳnh",
+        "Thuốc đã uống tuần này",
+        "Lập kế hoạch điều dưỡng đến thăm"
+      ],
+      [
+        "Thứ Hai 19:30",
+        "Lan",
+        "Giấc ngủ và số bước chân",
+        "Gọi cho bà sau đó"
+      ]
+    ]
+  }
+}

@@ -1,0 +1,811 @@
+{
+  "idle": {
+    "title": "Không có cảnh báo nào",
+    "body": "Khi có cảnh báo, trang này hiển thị diễn biến xử lý từng phút: ai đang trên đường đến, màn hình của Mai hiển thị gì và khi nào bệnh viện có hồ sơ của bà. Tuần này có 37 cảnh báo trong cộng đồng, 29 cảnh báo được lọc là báo động giả mà không đánh thức ai.",
+    "run": "Chạy bản demo cảnh báo ban đêm lúc 02:03"
+  },
+  "endDemo": "Kết thúc demo",
+  "orbitLabel": "Vòng chăm sóc trong tình huống khẩn cấp: sự giúp đỡ đang tiến về phía Mai",
+  "since": "kể từ cảnh báo",
+  "subtitle": "Trực tiếp · {{time}} GST · Villa 12, Street 18",
+  "actions": {
+    "call000": "Gọi 998",
+    "callMum": {
+      "label": "Gọi Mẹ",
+      "toast": "Đang gọi Mẹ · bật phụ đề"
+    },
+    "callDavid": {
+      "label": "Gọi Hùng",
+      "toast": "Đang gọi Hùng"
+    }
+  },
+  "timeline": {
+    "title": "Dòng thời gian trực tiếp",
+    "meta": "Chia sẻ với vòng chăm sóc"
+  },
+  "player": {
+    "prev": "Bước trước",
+    "next": "Bước tiếp",
+    "pause": "Tạm dừng",
+    "play": "Phát"
+  },
+  "phone": {
+    "title": "Màn hình của Mai",
+    "meta": "Cùng thời điểm",
+    "note": "Chế độ hỗ trợ thính giác đang bật, nên mọi câu hỏi cũng hiện bằng chữ lớn kèm nút có/không.",
+    "header": "{{time}} · Chế độ hỗ trợ thính giác",
+    "yes": "Có",
+    "no": "Không",
+    "answered": "Mai: {{a}}",
+    "helpName": "Hùng"
+  },
+  "liveSubtitle": "Trực tiếp · {{time}} · {{address}}",
+  "live": {
+    "starting": "Đang bắt đầu kịch bản…",
+    "reset": "Đặt lại demo",
+    "resetDone": "Đã đặt lại demo · đã tải lại dữ liệu mẫu",
+    "close": "Đóng sự cố",
+    "closed": "Đã đóng sự cố",
+    "loading": "Đang kết nối với sự cố trực tiếp…",
+    "noLog": "Đang chờ cập nhật đầu tiên…",
+    "actionsTitle": "Các nút của {{name}}",
+    "noActions": "{{name}} chưa có việc gì để làm. Hãy chuyển người xem sang một thành viên đã được cảnh báo.",
+    "action": {
+      "ACCEPT": "Tôi đang đến",
+      "DECLINE": "Tôi không đến được",
+      "ARRIVED": "Tôi đang ở bên bà",
+      "CALLED_115": "Tôi đã gọi {{num}}",
+      "CALL_PERSON": "Gọi {{name}}",
+      "CALL_NEARBY": "Gọi người hỗ trợ gần nhà"
+    },
+    "actionDone": {
+      "ACCEPT": "Bạn phụ trách ca này · mọi người đều thấy",
+      "DECLINE": "Đã từ chối · đang hỏi người tiếp theo",
+      "ARRIVED": "Đã đánh dấu đang ở bên bà",
+      "CALLED_115": "Đã ghi vào dòng thời gian"
+    },
+    "calling": "Đang gọi {{who}}",
+    "record": "Chạm để trả lời",
+    "recording": "Đang ghi âm… chạm để gửi",
+    "sending": "Đang gửi…",
+    "noMic": "Không có micro ở đây · hãy dùng các nút",
+    "noReplyIn": "Không trả lời trong {{s}} giây được tính là không phản hồi",
+    "answered": "Mai: {{a}}",
+    "failed": "Chưa gửi được · vui lòng thử lại",
+    "busy": "Vẫn đang xử lý câu trả lời trước",
+    "scriptTitle": "Kịch bản gọi {{num}}",
+    "scriptPending": "Noa sẽ viết kịch bản này sau khi bà được phân loại."
+  },
+  "sos": {
+    "title": "Kịch bản gọi 998",
+    "intro": "Yêu cầu xe cấp cứu. Hãy đọc to nội dung này.",
+    "rows": [
+      [
+        "Địa chỉ",
+        "Villa 12, Street 18, Al Bateen, Abu Dhabi"
+      ],
+      [
+        "Bệnh nhân",
+        "Trần Mai, 78 tuổi, sống một mình"
+      ],
+      [
+        "Triệu chứng",
+        "Nói lắp từ 02:04, nhịp tim 142"
+      ],
+      [
+        "Lần cuối còn khỏe",
+        "01:22"
+      ],
+      [
+        "Thuốc",
+        "Amlodipine, aspirin, atorvastatin · dị ứng penicillin"
+      ],
+      [
+        "Lối vào",
+        "Anh trai đến lúc 02:11 mang chìa khóa · hàng xóm Thắm giữ một chìa dự phòng"
+      ]
+    ],
+    "call": "Gọi 998",
+    "callToast": "Đang quay số 998 · yêu cầu xe cấp cứu",
+    "copy": "Sao chép địa chỉ",
+    "copied": "Đã sao chép địa chỉ",
+    "note": "Noa gọi 998 theo kịch bản này. Bạn có thể gọi lại nếu cần."
+  },
+  "liveSubtitleShort": "Trực tiếp · {{time}}",
+  "phase": {
+    "verify": "Xác minh",
+    "ask": "Hỏi",
+    "triage": "Phân loại",
+    "escalate": "Nâng mức",
+    "handOff": "Bàn giao",
+    "agent": "Noa",
+    "close": "Đóng"
+  },
+  "level": {
+    "ok": "Mọi thứ ổn",
+    "monitor": "Theo dõi",
+    "comeNow": "Đến ngay",
+    "emergency": "Cấp cứu ngay",
+    "checking": "Đang kiểm tra",
+    "helpArrived": "Đã có người đến giúp",
+    "falseAlarm": "Báo động giả",
+    "closed": "Đã đóng"
+  },
+  "units": {
+    "sec": "{{n}} giây",
+    "min": "{{n}} phút"
+  },
+  "sla": {
+    "verified": "Cảnh báo → đã xác minh",
+    "escalated": "Đã xác minh → đã nâng mức",
+    "accepted": "Đã nhận",
+    "atDoor": "Có mặt tại cửa",
+    "edNotice": "Báo cấp cứu trước khi đến",
+    "edPacket": "Cấp cứu đã có hồ sơ",
+    "minAhead": "sớm {{n}} phút",
+    "yes": "Có"
+  },
+  "steps": [
+    {
+      "d": "Nhịp tim 142, không cử động trong 10 phút",
+      "s": "Mức nền ban đêm là 61. Không giải thích được bằng hoạt động.",
+      "own": [
+        "Hùng · chưa được cảnh báo",
+        "Cách 450 m · người đầu tiên được gọi",
+        "—"
+      ],
+      "what": "Nhịp tim 142, không cử động",
+      "sub": "Noa đang kiểm tra trước khi đánh thức ai",
+      "q": "Mai…",
+      "small": "Điện thoại đổ chuông, màn hình nhấp nháy",
+      "help": ""
+    },
+    {
+      "d": "Gọi Mai bằng giọng nói. Bà trả lời chậm",
+      "s": "Câu hỏi chữ lớn cũng hiện trên màn hình của bà",
+      "own": [
+        "",
+        "",
+        ""
+      ],
+      "what": "Trả lời chậm",
+      "sub": "Noa đang trò chuyện với bà",
+      "q": "Mai, đây là lần hỏi thăm của Noa. Bà có nghe thấy tôi không?",
+      "small": "",
+      "help": ""
+    },
+    {
+      "d": "Kiểm tra nhắc lại theo: giọng nói bị lắp",
+      "s": "Điểm phát âm 0.41 (mức nền 0.94)",
+      "own": [
+        "",
+        "",
+        ""
+      ],
+      "what": "Nói lắp",
+      "sub": "Có thể là dấu hiệu đột quỵ",
+      "q": "Bà hãy nói theo tôi: \"Bầu trời ở Abu Dhabi màu xanh.\"",
+      "small": "",
+      "help": ""
+    },
+    {
+      "d": "Mức độ: cấp cứu ngay",
+      "s": "Lần cuối còn khỏe 01:22",
+      "own": [
+        "",
+        "",
+        ""
+      ],
+      "what": "Nghi có dấu hiệu đột quỵ",
+      "sub": "Lần cuối còn khỏe 01:22",
+      "q": "Bà ngồi yên, bà Mai. Đừng cố đứng dậy.",
+      "small": "",
+      "help": ""
+    },
+    {
+      "d": "Noa gọi 998 · Hùng và bạn được cảnh báo",
+      "s": "Lan ở London nhận được cập nhật",
+      "own": [
+        "Hùng · đã được cảnh báo",
+        "Đang chờ anh ấy nhận",
+        "5:00"
+      ],
+      "what": "",
+      "sub": "",
+      "q": "Tôi đã gọi 998 và Hùng.",
+      "small": "",
+      "help": ""
+    },
+    {
+      "d": "Hùng: \"Tôi đang đến\"",
+      "s": "Anh ấy phụ trách ca này. Ai cũng thấy.",
+      "own": [
+        "Hùng · đang trên đường",
+        "Phụ trách ca này",
+        "6′"
+      ],
+      "what": "",
+      "sub": "",
+      "q": "Hùng đang trên đường đến.",
+      "small": "",
+      "help": "Hùng · còn 6 phút"
+    },
+    {
+      "d": "Xe cấp cứu đang đến · Noa đã đọc kịch bản chuẩn bị sẵn",
+      "s": "Địa chỉ, tuổi, triệu chứng, thuốc, lối vào",
+      "own": [
+        "",
+        "",
+        "5′"
+      ],
+      "what": "",
+      "sub": "",
+      "q": "Xe cấp cứu đang trên đường đến.",
+      "small": "",
+      "help": "Hùng · còn 5 phút"
+    },
+    {
+      "d": "Corniche Stroke Centre đã nhận hồ sơ của bà",
+      "s": "Được chọn vì có chăm sóc đột quỵ 24/7 · 11 phút",
+      "own": [
+        "",
+        "",
+        "4′"
+      ],
+      "what": "",
+      "sub": "",
+      "q": "Bệnh viện đã có thông tin của bà.",
+      "small": "",
+      "help": "Hùng · còn 4 phút"
+    },
+    {
+      "d": "Hùng đang ở bên Mai",
+      "s": "Cửa đã mở, bà đang ngồi, tỉnh táo",
+      "own": [
+        "Hùng · ở bên Mai",
+        "Có mặt từ 02:11",
+        "✓"
+      ],
+      "what": "Hùng đang ở bên bà",
+      "sub": "Xe cấp cứu đang đến",
+      "q": "Hùng đang ở đây, bà Mai.",
+      "small": "",
+      "help": "Hùng đang ở bên bà"
+    },
+    {
+      "d": "Xe cấp cứu đến · đội đột quỵ đã sẵn sàng",
+      "s": "Cấp cứu đã đọc hồ sơ trước khi xe đến 14 phút",
+      "own": [
+        "",
+        "",
+        ""
+      ],
+      "what": "Đang trên đường đến Corniche",
+      "sub": "Kế hoạch hồi phục 30 ngày bắt đầu sau khi xuất viện",
+      "q": "Xe cấp cứu đã đến. Bà đang được chăm sóc tốt.",
+      "small": "",
+      "help": "Hùng đi cùng bà"
+    }
+  ],
+  "script": {
+    "label": "Kịch bản",
+    "call": "Gọi {{num}}",
+    "dialling": "Đang quay số {{num}} · yêu cầu xe cấp cứu",
+    "copy": "Sao chép kịch bản"
+  },
+  "actAs": "Vào vai",
+  "incident": {
+    "who": {
+      "console": "Bảng điều khiển",
+      "system": "Hệ thống",
+      "agent": "Noa",
+      "person": "Người",
+      "her": "bà",
+      "circle": "Vòng chăm sóc",
+      "patient": "Bệnh nhân"
+    },
+    "alert": {
+      "hr": "Nhịp tim {{hr}}",
+      "hrHigh": "Nhịp tim cao",
+      "fall": "Có thể bị ngã",
+      "fallStill": "Có thể bị ngã, không cử động trong {{min}} phút",
+      "whileActive": "{{hr}} khi đang hoạt động",
+      "notMoving": "{{hr}}, không cử động"
+    },
+    "head": {
+      "falseAlarm": "Báo động giả",
+      "verifying": "Noa đang kiểm tra trước khi đánh thức ai",
+      "slurred": "Nói lắp",
+      "slurredSub": "Có thể là dấu hiệu đột quỵ",
+      "noAnswer": "Chưa có phản hồi",
+      "noAnswerSub": "Chữ lớn và nút có/không đang hiện trên màn hình của bà",
+      "checking": "Đang hỏi thăm bà",
+      "checkingSub": "Noa đang trò chuyện với bà",
+      "withHer": "{{name}} đang ở bên bà",
+      "hospital": "Bệnh viện: {{name}}",
+      "helpWithHer": "Đã có người giúp ở bên bà",
+      "lastWell": "Lần cuối còn khỏe {{time}}",
+      "ok": "Bà ổn"
+    },
+    "owner": {
+      "withSelf": "{{name}} · ở bên {{self}}",
+      "onSceneSince": "Có mặt từ {{time}}",
+      "onScene": "Có mặt tại chỗ",
+      "onTheWay": "{{name}} · đang trên đường",
+      "owns": "Phụ trách ca này",
+      "alerted": "{{name}} · đã được cảnh báo",
+      "waiting": "Đang chờ họ nhận",
+      "calling": "Đang gọi",
+      "noNearby": "Không có ai ở gần có thể đến",
+      "callNow": "Gọi {{num}} ngay",
+      "autoCalled": "Đã tự động gọi {{num}}",
+      "notYet": "{{name}} · chưa được cảnh báo",
+      "firstToCall": "Người đầu tiên được gọi"
+    },
+    "phone": {
+      "ringing": "Điện thoại đổ chuông, màn hình nhấp nháy",
+      "listening": "Đang lắng nghe…",
+      "fine": "Mọi thứ đều ổn. Xin lỗi đã làm phiền bà.",
+      "glad": "Cảm ơn bà. Mừng là bà ổn.",
+      "withYou": "{{name}} đang ở bên bà",
+      "away": "{{name}} · còn {{eta}}",
+      "onTheWay": "Người giúp đang trên đường đến.",
+      "status": {
+        "calling": "Tôi đang gọi {{name}}. Bà cứ ngồi yên nhé.",
+        "noAnswer": "{{prev}} không nghe máy, nên tôi đã để lại tin nhắn cho anh ấy. Tôi đang gọi {{name}}.",
+        "onTheWay": "{{name}} đang trên đường đến. Sắp có người giúp rồi.",
+        "calling000": "Tôi đang gọi {{num}} để gọi xe cấp cứu. Bà cứ ở yên đó. Sắp có người giúp rồi.",
+        "calling998": "Tôi đang gọi {{num}} để gọi xe cấp cứu, và cả {{name}} nữa. Bà cứ ngồi yên nhé.",
+        "onTheWayCalling": "{{name}} đang trên đường đến. Anh ấy có chìa khóa. Tôi đang gọi {{num}}.",
+        "ambulance": "Người giúp đang trên đường đến, bà Mai. Xe cấp cứu còn 12 phút nữa. Bà cứ ngồi yên. Tôi ở ngay đây với bà."
+      }
+    },
+    "packet": {
+      "patient": "Bệnh nhân",
+      "status": "Trạng thái",
+      "lastWell": "Lần cuối còn khỏe",
+      "findings": "Phát hiện",
+      "history": "Tiền sử",
+      "medicines": "Thuốc",
+      "allergy": "Dị ứng",
+      "function": "Chức năng",
+      "comms": "Giao tiếp",
+      "onScene": "Tại hiện trường",
+      "contact": "Liên hệ",
+      "packet": "Hồ sơ",
+      "female": "Nữ",
+      "male": "Nam",
+      "suspected": "Nghi {{what}}",
+      "eta": "Giờ đến dự kiến {{eta}}",
+      "unknown": "không rõ",
+      "familyHistory": "Tiền sử gia đình",
+      "withheld": "Không cung cấp",
+      "noConsent": "Không có sự đồng ý hợp lệ",
+      "notRecorded": "Chưa ghi nhận",
+      "noneKnown": "Không có",
+      "anonymous": "Bệnh nhân (ẩn danh tính)",
+      "preArrival": "Trước khi đến",
+      "enrolled": "{{who}} · đã đăng ký",
+      "lastWellAt": "lần cuối còn khỏe {{time}}",
+      "cat": {
+        "identity": "Danh tính",
+        "conditions": "Tiền sử",
+        "medications": "Thuốc",
+        "allergies": "Dị ứng",
+        "familyHistory": "Tiền sử gia đình",
+        "communication": "Giao tiếp"
+      },
+      "comm": {
+        "HARD_OF_HEARING": "Nghe kém: hãy viết câu hỏi ra",
+        "COGNITIVE_IMPAIRMENT": "Suy giảm nhận thức: hãy hỏi đơn giản"
+      }
+    }
+  },
+  "sim": {
+    "title": "Mô phỏng",
+    "meta": "Thử Noa một cách an toàn",
+    "howto": [
+      "Kéo **nhịp tim** lên trên 120",
+      "Kéo **không cử động** lên 10 phút",
+      "Noa tự vào cuộc, trò chuyện với Mai và tìm ra điều gì không ổn",
+      "Tùy chọn: chạm vào câu trả lời của Mai trên điện thoại để thay đổi diễn biến"
+    ],
+    "preset": {
+      "night": "Cấp cứu ban đêm",
+      "stairs": "Vừa leo cầu thang",
+      "asleep": "Ngủ say"
+    },
+    "hr": "Nhịp tim",
+    "hrAria": "Nhịp tim",
+    "bpm": "{{n}} bpm",
+    "still": "Không cử động trong",
+    "stillAria": "Không cử động trong",
+    "moving": "Đang cử động",
+    "min": "{{n}} phút",
+    "minAlert": "{{n}} phút",
+    "alertTick": "10 phút · cảnh báo",
+    "more": "Thêm tùy chọn: ai nghe điện thoại",
+    "speech": "Giọng nói",
+    "speechOpt": {
+      "slurred": "Nói lắp (tự động)",
+      "mic": "Tôi sẽ trả lời (micro)"
+    },
+    "david": "Hùng nghe máy",
+    "yes": "Có",
+    "no": "Không",
+    "pause": "Tạm dừng",
+    "resume": "Tiếp tục",
+    "runTitle": "Việc theo dõi chạy trực tiếp. Có thể tạm dừng bất cứ lúc nào.",
+    "faster": "Nhanh hơn",
+    "normal": "Tốc độ thường",
+    "reset": "↺ Đặt lại",
+    "readings": {
+      "title": "Chỉ số trực tiếp",
+      "meta": "Mỗi phút một chỉ số từ đồng hồ và cảm biến trong nhà của bà",
+      "hr": "Nhịp tim",
+      "run": "Đang đếm",
+      "alert": "Ngưỡng cảnh báo 120",
+      "ago": "−40 phút · xanh = đang cử động",
+      "now": "bây giờ {{time}}",
+      "movement": "Chuyển động, mỗi ô một phút: đứng yên trong {{n}} phút gần nhất",
+      "rule": "Nhịp tim trên 120 trong 10 phút khi bà không cử động",
+      "progress": "{{n}} trên 10 phút · hiện {{hr}} bpm · {{state}}",
+      "moving": "đang cử động",
+      "still": "không cử động",
+      "note": {
+        "alert": "Noa đang hỏi thăm bà",
+        "moving": "Nhịp tim cao nhưng bà đang cử động (leo cầu thang, làm vườn): không cảnh báo",
+        "resting": "Đứng yên, nhưng nhịp tim bình thường (đang ngủ, nghỉ ngơi): không cảnh báo",
+        "counting": "Đang đếm… Noa chờ 10 phút để một lần tăng đột ngột ngắn không đánh thức ai",
+        "normal": "Mọi thứ bình thường"
+      },
+      "movementLabel": "Chuyển động",
+      "condHr": "Nhịp tim trên 120",
+      "condHrSub": "hiện {{hr}} bpm",
+      "condStill": "Không cử động",
+      "condStillSub": "đứng yên {{n}} phút",
+      "condMoving": "đang cử động",
+      "meter": "phút liên tiếp"
+    },
+    "locked": "Bị khóa khi cảnh báo đang chạy"
+  },
+  "call": {
+    "title": "Cuộc gọi 998 · cuộc gọi demo",
+    "operator": "Tổng đài viên 998",
+    "noa": "Noa",
+    "dialling": "Đang quay số 998…",
+    "fine": "Trong dịch vụ thật, các cuộc gọi 998 đi qua một đường chuyển tiếp cấp cứu được phê duyệt và luôn có tổng đài viên là người tiếp nhận. Kịch bản được cố định và do bác sĩ kiểm tra, không phải do AI tự nghĩ ra."
+  },
+  "speech": {
+    "title": "Kiểm tra giọng nói của Noa",
+    "pass": "Đạt · giọng nói rõ",
+    "fail": "Không đạt · nói lắp",
+    "clarity": "độ rõ {{x}} · bình thường của bà {{normal}}",
+    "replay": "↺ Chạy lại kiểm tra giọng nói",
+    "tag": "CÔNG NGHỆ CỐT LÕI CỦA CHÚNG TÔI",
+    "meta": "So sánh giọng nói tối nay với chính giọng của {{name}}, không phải mức trung bình",
+    "state": {
+      "ready": "Sẵn sàng · mức nền từ 41 lần trò chuyện buổi sáng",
+      "listen": "Đang lắng nghe {{name}}…",
+      "analyse": "Đang phân tích so với chính giọng của bà…",
+      "clear": "✓ Rõ · khớp với giọng bình thường của bà",
+      "slurred": "Phát hiện nói lắp · có thể là đột quỵ"
+    },
+    "slurred": "Phát hiện nói lắp · có thể là đột quỵ",
+    "clear": "✓ Rõ · khớp với giọng bình thường của bà",
+    "normal": "Bình thường của bà",
+    "baseline": "mức nền · 30 ngày",
+    "tonight": "Tối nay",
+    "repeating": "{{name}} đang nhắc lại “Bầu trời ở Abu Dhabi màu xanh”",
+    "idle": "Chạy khi Noa cần kiểm tra bà. {{name}} nhắc lại một câu ngắn.",
+    "measure": "Chỉ số",
+    "normalCol": "Bình thường của bà",
+    "tonightCol": "Tối nay",
+    "measures": [
+      "Độ rõ (phát âm)",
+      "Tốc độ nói",
+      "Quãng nghỉ giữa các từ",
+      "Số từ nhận diện được",
+      "Độ ổn định của giọng"
+    ],
+    "how": [
+      [
+        "Học giọng của bà",
+        "từ các cuộc trò chuyện buổi sáng 2 phút"
+      ],
+      [
+        "Một câu",
+        "khi có điều gì đó có vẻ không ổn"
+      ],
+      [
+        "5 chỉ số",
+        "so với mức bình thường của chính bà, trong chưa đầy 2 giây"
+      ],
+      [
+        "Nói lắp = Đỏ:",
+        "Noa bỏ qua các câu hỏi và gọi giúp đỡ"
+      ]
+    ],
+    "fine": "Máy trợ thính và giọng địa phương là một phần của mức nền của bà, nên không gây báo động giả. Chỉ lưu điểm số, không lưu bản ghi âm. Trong bản demo, các con số chỉ mang tính minh họa.",
+    "phrase": "the sky is blue in",
+    "words": "The sky is blue in Abu Dhabi",
+    "metricValues": [
+      [
+        "0.94",
+        "0.93",
+        "0.41"
+      ],
+      [
+        "152 wpm",
+        "148 wpm",
+        "74 wpm"
+      ],
+      [
+        "0.22 s",
+        "0.25 s",
+        "0.90 s"
+      ],
+      [
+        "6 of 6",
+        "6 of 6",
+        "2 of 6"
+      ],
+      [
+        "steady",
+        "steady",
+        "shaky"
+      ]
+    ]
+  },
+  "agent": {
+    "title": "Noa",
+    "sub": "trợ lý No One Alone của bạn",
+    "ask": "Hỏi Noa",
+    "her": "bà",
+    "idle": "Mọi thứ đều bình thường. Noa chỉ vào cuộc nếu cả hai dấu hiệu cảnh báo xảy ra cùng lúc.",
+    "nowHr": "Dấu hiệu cảnh báo: nhịp tim trên 120 trong 10 phút khi bà không cử động (hiện {{hr}} bpm). Hỏi thăm {{name}} trước, chưa đánh thức ai.",
+    "nowFall": "Dấu hiệu cảnh báo: bị ngã mạnh và không cử động kể từ đó. Hỏi thăm {{name}} trước, chưa đánh thức ai.",
+    "pending": {
+      "title": "Các bước tiếp theo tùy vào câu trả lời của bà",
+      "text": "ổn → trấn an bà và kiểm tra lại · không khỏe nhưng nói rõ → y tá + gia đình · nói lắp, không trả lời, đau ngực, yếu người hoặc bị ngã → {{num}}"
+    },
+    "decision": {
+      "green": {
+        "title": {
+          "stroke": "Xanh: bà ổn",
+          "fall": "Xanh: bà ổn",
+          "other": "Xanh: bà ổn"
+        },
+        "text": "Giọng nói rõ, không có triệu chứng cảnh báo và bà nghe như bình thường. Giữ bình tĩnh và không đánh thức ai."
+      },
+      "amber": {
+        "title": {
+          "stroke": "Vàng: không khỏe, nhưng nói rõ",
+          "fall": "Vàng: không khỏe, nhưng nói rõ",
+          "other": "Vàng: không khỏe, nhưng nói rõ"
+        },
+        "text": "Bà cần có người ở cạnh tối nay. Noa gọi vòng chăm sóc của bà theo thứ tự."
+      },
+      "red": {
+        "title": {
+          "stroke": "Đỏ: có thể là đột quỵ",
+          "fall": "Đỏ: có thể là cú ngã nghiêm trọng",
+          "other": "Đỏ: cấp cứu"
+        },
+        "text": "Thời gian rất quan trọng, nên Noa bỏ qua các câu hỏi tiếp theo và gọi giúp đỡ ngay."
+      }
+    },
+    "step": {
+      "detect": "Nhận ra dấu hiệu cảnh báo",
+      "ask": "Hỏi thăm {{name}}",
+      "speech": "Kiểm tra giọng nói",
+      "feel": "Hỏi bà cảm thấy thế nào",
+      "decide": "Quyết định: xanh, vàng hay đỏ",
+      "alertAll": "Cảnh báo cả vòng chăm sóc của bà",
+      "call": "Gọi {{name}} ({{detail}})",
+      "scan": "Tìm người ở gần nhất",
+      "ooo": "Gọi {{num}} theo kịch bản",
+      "packet": "Gửi hồ sơ của bà đến bệnh viện",
+      "company": "Ở bên bà cho đến khi có người đến giúp",
+      "paramedics": "Ở bên bà · bàn giao cho nhân viên cấp cứu",
+      "g1": "Trấn an bà: uống nước và thở chậm",
+      "g2": "Kiểm tra lại tim của bà sau 10 phút",
+      "g3": "Ghi chú buổi sáng cho gia đình"
+    },
+    "state": {
+      "done": "Xong",
+      "cur": "Hiện tại",
+      "fail": "Thất bại",
+      "skip": "Đã bỏ qua",
+      "noAnswer": "Không trả lời"
+    },
+    "pill": {
+      "watching": "Đang theo dõi",
+      "verifying": "Đang kiểm tra cảnh báo",
+      "deciding": "Đang quyết định",
+      "falseAlarm": "Báo động giả",
+      "allClear": "Mọi thứ ổn",
+      "handedOver": "Đã bàn giao",
+      "withHer": "Đã có người giúp ở bên bà",
+      "detect": "Đang kiểm tra cảnh báo",
+      "ask": "Đang hỏi thăm bà",
+      "speech": "Kiểm tra giọng nói",
+      "feel": "Đang hỏi bà cảm thấy thế nào",
+      "decide": "Đang quyết định",
+      "alertall": "Đang cảnh báo vòng chăm sóc",
+      "calling": "Đang gọi {{name}}",
+      "scan": "Đang tìm người giúp",
+      "ooo": "Đang gọi {{num}}",
+      "packet": "Đang báo cho bệnh viện",
+      "company": "Đang ở bên bà",
+      "g1": "Đang trấn an bà",
+      "g2": "Đang kiểm tra lại",
+      "g3": "Đang hoàn tất"
+    },
+    "calls": {
+      "title": "Cuộc gọi theo thứ tự",
+      "meta": "Danh sách ưu tiên, rồi đến người gần nhất"
+    },
+    "alerts": {
+      "title": "Cảnh báo gửi vòng chăm sóc của bà",
+      "meta": "Mọi người đã bật cảnh báo an toàn",
+      "none": "Chưa gửi cảnh báo nào",
+      "noneSub": "Không có gì để báo"
+    },
+    "call": {
+      "waiting": "Đang chờ",
+      "ringing": "Đang đổ chuông…",
+      "answered": "Đã nghe máy",
+      "onTheWay": "Đã nghe máy · đang trên đường",
+      "withHer": "Ở bên bà",
+      "declined": "Không đến được",
+      "voicemail": "Không trả lời · hộp thư thoại",
+      "text": "Không trả lời · tin nhắn",
+      "notNeeded": "Không cần",
+      "dialling": "Đang quay số…",
+      "connected": "Đã kết nối · đang nói chuyện",
+      "dispatched": "Đã điều xe cấp cứu"
+    },
+    "ambulance": "Xe cấp cứu",
+    "priority": "ưu tiên {{n}}",
+    "nearest": "gần nhất, {{d}}",
+    "m": "{{n}} m",
+    "km": "{{n}} km",
+    "sent": "Đã gửi {{time}}",
+    "relation": {
+      "son": "Con trai",
+      "daughter": "Con gái",
+      "brother": "Anh/em trai",
+      "sister": "Chị/em gái",
+      "neighbour": "Hàng xóm",
+      "neighbor": "Hàng xóm",
+      "wife": "Vợ",
+      "husband": "Chồng",
+      "friend": "Bạn"
+    },
+    "phone": {
+      "title": "Điện thoại của {{name}}",
+      "spoken": "Đọc to · chữ lớn",
+      "goodnight": "Chúc ngủ ngon, {{name}}",
+      "sleep": "Ngủ ngon nhé. Tôi ở đây nếu bà cần gì 💙",
+      "ok": "Tôi ổn",
+      "help": "Giúp tôi",
+      "okToast": "Gia đình biết bà ổn"
+    },
+    "log": {
+      "title": "Nhật ký của Noa",
+      "meta": "Từng bước, có dấu thời gian",
+      "idle": "Đang lặng lẽ theo dõi. Không có gì để báo.",
+      "sla": "Thời gian phản hồi cho đến nay"
+    },
+    "circle": {
+      "title": "Vòng chăm sóc của {{name}}",
+      "allNormal": "Mọi thứ bình thường",
+      "watching": "Đang lặng lẽ theo dõi",
+      "lkw": "Lần cuối còn khỏe —",
+      "inPlace": "Mọi người đều ở đúng chỗ",
+      "inPlaceSub": "Chưa ai bị đánh thức",
+      "checking": "Noa đang hỏi thăm {{name}}",
+      "checkingSub": "Chưa đánh thức ai",
+      "allClear": "Mọi thứ ổn",
+      "allClearSub": "Không ai bị đánh thức",
+      "farAway": "{{names}} ở xa",
+      "and": " và "
+    },
+    "light": {
+      "green": "Xanh",
+      "greenSub": "Bà ổn",
+      "amber": "Vàng",
+      "amberSub": "Không khỏe, nói rõ",
+      "red": "Đỏ",
+      "redSub": "Gọi giúp đỡ ngay"
+    }
+  },
+  "talk": {
+    "title": "Cuộc trò chuyện trực tiếp",
+    "meta": "Mọi điều Noa nói, và nói với ai",
+    "live": "Trực tiếp · {{time}}",
+    "filter": "Lọc cuộc trò chuyện",
+    "all": "Tất cả",
+    "to": "Noa → {{name}}",
+    "none": "Chưa nói gì. Noa đang lặng lẽ theo dõi.",
+    "noReply": "(không có phản hồi)",
+    "operator": "Tổng đài viên",
+    "hospital": "Bệnh viện",
+    "strokeTeam": "Đội đột quỵ",
+    "ACCEPTED": "“Tôi đang đến.”",
+    "DECLINED": "“Tôi không đến được.”",
+    "ARRIVED": "“Tôi đang ở bên bà.”",
+    "onCall": "Đang gọi {{num}}"
+  },
+  "hand": {
+    "title": "Ai nhận được gì",
+    "meta": "Mỗi người chỉ nhận những gì họ cần · chạm để xem",
+    "none": "Không chia sẻ gì",
+    "noneSub": "Thông tin chỉ được chuyển giao khi Noa hành động",
+    "safety": "Cảnh báo an toàn",
+    "push": "Thông báo đẩy + tin nhắn",
+    "message": "Tin nhắn",
+    "distant": "Cuộc gọi + trang trực tiếp",
+    "distantMissed": "Thư thoại + tin nhắn + trang trực tiếp",
+    "nearby": "Đến ngay + việc cần làm",
+    "nearbyMissed": "Thư thoại + tin nhắn",
+    "how": "Cách thức",
+    "told": "Đã báo",
+    "eta": "Đang trên đường",
+    "ambulance": "Xe cấp cứu {{num}}",
+    "fullCall": "Toàn bộ cuộc gọi cấp cứu",
+    "script": "Kịch bản",
+    "packet": "Hồ sơ trước khi đến (FHIR)",
+    "status": "Trạng thái",
+    "fine": "Chia sẻ theo cài đặt riêng của {{name}}. Mọi lần chuyển giao đều được ghi lại và bà có thể xem lại sau."
+  },
+  "owner": {
+    "name": "Hùng",
+    "initial": "D"
+  },
+  "deviceCircleLabel": "Vòng gia đình của Mai",
+  "line": {
+    "sep": ", ",
+    "ALERT": "Nhịp tim {{hr}}, không cử động {{min}} phút",
+    "fallback": {
+      "VERIFY": "Bước xác minh dùng phương án dự phòng",
+      "CHECKIN": "Bước hỏi thăm dùng phương án dự phòng",
+      "TRIAGE": "Bước phân loại dùng phương án dự phòng",
+      "PLAN": "Bước lập kế hoạch dùng phương án dự phòng",
+      "HANDOFF": "Bước bàn giao dùng phương án dự phòng"
+    },
+    "answered": {
+      "YES": "Có",
+      "NO": "Không",
+      "noSpeech": "Không có giọng nói"
+    },
+    "NO_REPLY": "Không có phản hồi",
+    "level": {
+      "OK": "Ổn",
+      "MONITOR": "Theo dõi",
+      "COME_NOW": "Đến ngay",
+      "EMERGENCY": "Cấp cứu"
+    },
+    "TRIAGED": "Mức {{level}}: {{reasons}}",
+    "ALERTED": "Đã cảnh báo {{names}}",
+    "ALERTED_STROKE": "Đã cảnh báo {{names}}: có thể là đột quỵ",
+    "NOTIFIED": "Đang gọi {{name}}",
+    "NOTIFIED_ETA": "Đang gọi {{name}}, cách {{eta}} phút",
+    "EXPIRED": "{{name}} không trả lời trong {{seconds}} giây",
+    "EXPIRED_VOICEMAIL": "{{name}} không trả lời trong {{seconds}} giây · đã gửi thư thoại và tin nhắn",
+    "ACCEPTED": "{{name}} đã nhận",
+    "DECLINED": "{{name}} không đến được",
+    "ARRIVED": "{{name}} đã đến",
+    "NO_NEARBY": "Không có ai ở gần nhận",
+    "CALLED_115_AUTO": "Tự động gọi {{number}} theo kịch bản cuộc gọi (cuộc gọi demo)",
+    "CALLED_115_MEMBER": "{{name}} đã gọi {{number}}",
+    "HANDOFF_RECEIVED": "Đã nhận. Đã kích hoạt quy trình đột quỵ, máy chụp CT sẵn sàng.",
+    "HANDOFF_FAILED": "Không liên lạc được với {{hospital}}",
+    "closed": {
+      "CHECKIN": "Đã đóng sau khi hỏi thăm",
+      "CONSOLE": "Đã đóng từ bảng điều khiển demo"
+    },
+    "DISCHARGED": "{{name}} cho xuất viện về nhà kèm kế hoạch hồi phục"
+  }
+}

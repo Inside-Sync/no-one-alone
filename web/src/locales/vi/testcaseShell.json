@@ -1,0 +1,40 @@
+{
+  "bar": {
+    "title": "Ca thử nghiệm · phòng ngừa, sàng lọc và lưới an toàn",
+    "subtitle": "Chọn một ca hoặc nhập dữ liệu của riêng bạn. Các tác nhân của Noa quyết định cần làm gì; theo dõi qua phòng khám, tại nhà và Sở Y tế. Dữ liệu giả định.",
+    "close": "Đóng",
+    "closeLabel": "Đóng ca thử nghiệm"
+  },
+  "tabs": {
+    "label": "Các mục của ca thử nghiệm",
+    "case": "Ca thử nghiệm",
+    "judges": "Dành cho ban giám khảo",
+    "bench": "Đối chuẩn"
+  },
+  "button": {
+    "label": "Ca thử nghiệm"
+  },
+  "banner": {
+    "title": "No One Alone: các tác nhân AI chăm sóc giúp các gia đình Abu Dhabi được kiểm tra và an toàn tại nhà, dành cho gia đình, bệnh viện và Sở Y tế",
+    "text": "Dữ liệu giả định: bốn thế hệ ở sáu địa điểm. Bắt đầu với lộ trình giám khảo 3 phút, hoặc chọn một ca và thử ngay.",
+    "start": "Bắt đầu chuyến tham quan 3 phút"
+  },
+  "layout": {
+    "steps": "Các bước",
+    "baton": "Ai đang phụ trách chăm sóc người bệnh",
+    "team": "Đội tác nhân Noa",
+    "family": "Hộ chiếu sức khỏe gia đình",
+    "picker": "Các ca",
+    "dataPath": "Đường đi dữ liệu"
+  },
+  "screen": {
+    "phone": "Ứng dụng điện thoại No One Alone · Cá nhân",
+    "web": "No One Alone web · Gia đình",
+    "noa": "No One Alone · Bệnh viện và Chính phủ"
+  },
+  "demo": {
+    "caption": "Xem trước bố cục",
+    "region": "{{name}} nằm ở đây"
+  },
+  "loading": "Đang tải ca thử nghiệm…"
+}

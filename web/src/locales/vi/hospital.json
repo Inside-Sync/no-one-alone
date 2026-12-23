@@ -1,0 +1,311 @@
+{
+  "ed": {
+    "inbox": {
+      "title": "Hộp thư tiếp nhận trước",
+      "meta": "Hồ sơ đến trước xe cấp cứu",
+      "newPill": "1 mới",
+      "newTag": "Mới"
+    },
+    "incoming": {
+      "title": "Xe cấp cứu đang đến",
+      "meta": "60 phút tới",
+      "head": [
+        "Giờ đến dự kiến",
+        "Bệnh nhân",
+        "Lý do đến",
+        "Phân loại",
+        "Hồ sơ",
+        "Giường"
+      ]
+    },
+    "packet": {
+      "title": "Hồ sơ",
+      "meta": "Chọn một bệnh nhân",
+      "demoMeta": "Mai H., 78",
+      "statusLabel": "Trạng thái",
+      "noteLabel": "Ghi chú"
+    },
+    "pathway": {
+      "title": "Quy trình đột quỵ",
+      "meta": "Khung thời gian điều trị",
+      "pending": "đang chờ"
+    },
+    "page": {
+      "label": "Gọi đội đột quỵ",
+      "toast": "Đã gọi đội đột quỵ · giữ máy CT 2"
+    },
+    "divert": {
+      "label": "Chuyển hướng",
+      "toast": "Đã đề nghị xe cấp cứu chuyển hướng"
+    },
+    "recovery": {
+      "title": "Kế hoạch xuất viện và hồi phục",
+      "meta": "Chỉnh sửa, phê duyệt, và trợ lý sẽ gửi đến cổng thông tin của Mai bằng lời dễ hiểu",
+      "staff": "Bác sĩ",
+      "diagnosis": "Chẩn đoán",
+      "meds": "Thuốc",
+      "medName": "Tên thuốc {{n}}",
+      "medDose": "Liều thuốc {{n}}",
+      "activities": "Hướng dẫn",
+      "actText": "Hoạt động {{n}}",
+      "actTimes": "Giờ hoạt động {{n}}",
+      "followUps": "Tái khám",
+      "fuText": "Tái khám {{n}}",
+      "notes": "Ghi chú của bác sĩ",
+      "hint": "Chọn giờ nhắc cho từng hướng dẫn. Lời khuyên không có giờ nhắc vẫn nằm trong kế hoạch của bà.",
+      "sentAt": "Đã gửi về nhà lúc {{time}}",
+      "sent": "Đã gửi về nhà",
+      "failed": "Không gửi được kế hoạch",
+      "delivering": "Trợ lý đang gửi…",
+      "why": "Lý do: {{text}}",
+      "medHead": "Thuốc",
+      "doseHead": "Liều",
+      "changeHead": "Thay đổi",
+      "slots": {
+        "morning": "Sáng",
+        "midday": "Trưa",
+        "evening": "Chiều tối",
+        "night": "Đêm"
+      },
+      "medSlot": "Thuốc {{n}} {{slot}}",
+      "medChange": "Thay đổi thuốc {{n}}",
+      "change": {
+        "New": "Mới",
+        "Increased": "Tăng liều",
+        "Continue": "Tiếp tục",
+        "Stop": "Ngừng"
+      },
+      "calls": "Cuộc gọi theo dõi của trợ lý",
+      "callDay": "✓ Ngày {{day}}",
+      "finalise": "Chốt kế hoạch",
+      "signed": "Đã chốt bởi {{name}} · {{time}}",
+      "editAgain": "Chỉnh sửa lại",
+      "approve": "Phê duyệt và bàn giao cho Noa",
+      "approveNote": "Trợ lý chuyển kế hoạch thành lời dễ hiểu, đặt giờ nhắc và chia sẻ với những người thân trong vòng chăm sóc theo cài đặt riêng của Mai.",
+      "toastFinal": "Đã chốt và ký kế hoạch. Giờ hãy phê duyệt để bàn giao cho trợ lý.",
+      "toastSent": "Đã gửi kế hoạch hồi phục đến cổng thông tin của Mai",
+      "steps": {
+        "summary": "Đã viết phần tóm tắt bằng lời dễ hiểu",
+        "summaryFallback": "Dùng ghi chú của bác sĩ làm phần tóm tắt",
+        "reminders": "Đã đặt {{n}} lời nhắc, {{voiced}} lời nhắc có giọng nói",
+        "calls": "Đã thêm ngày gọi hỏi thăm vào kế hoạch của bà: Ngày {{days}}",
+        "appointments": "Lịch hẹn: {{list}}",
+        "circle": "Hiển thị cho {{names}}",
+        "delivered": "Kế hoạch đã có trên màn hình của Mai"
+      },
+      "stepsTitle": "Trợ lý đã làm gì",
+      "remindersTitle": "Một ngày của Mai, như Noa sẽ nhắc bà",
+      "actHead": "Hướng dẫn",
+      "timesHead": "Giờ nhắc",
+      "fuHead": "Lịch hẹn",
+      "daysHead": "Ngày",
+      "addMed": "Thêm thuốc",
+      "addAct": "Thêm hướng dẫn",
+      "addFu": "Thêm lịch hẹn",
+      "remove": "Xóa {{what}}",
+      "removeHead": "Xóa",
+      "thisRow": "dòng này",
+      "medPlaceholder": "Tên thuốc",
+      "keepHint": "Không thể xóa thuốc bà đang dùng: hãy đặt thành Ngừng để Noa báo cho bà và hiệu thuốc của bà.",
+      "toastFix": "Một số dòng chưa đầy đủ. Hãy sửa các dòng đánh dấu đỏ rồi chốt lại.",
+      "errors": {
+        "nameMissing": "Hãy nhập tên thuốc.",
+        "noTimes": "Chọn ít nhất một giờ, hoặc đặt thành Ngừng.",
+        "textMissing": "Hãy viết hướng dẫn hoặc xóa dòng này.",
+        "badDays": "Chọn một ngày từ ngày mai đến tối đa một năm sau.",
+        "doseMissing": "Hãy nhập liều, ví dụ 5 mg."
+      },
+      "full": "Tối đa {{n}} dòng.",
+      "noteHead": "Ghi chú cho bệnh nhân",
+      "medNote": "Ghi chú thuốc {{n}} cho bệnh nhân",
+      "notePlaceholder": "Vì sao bà dùng thuốc này, nói đơn giản",
+      "addTime": "Hoạt động {{n}}: thêm giờ nhắc",
+      "removeTime": "Xóa {{time}} khỏi hoạt động {{n}}",
+      "fuDate": "Ngày tái khám {{n}}",
+      "inDays_one": "sau {{count}} ngày",
+      "inDays_other": "sau {{count}} ngày",
+      "addTimeShort": "Thêm giờ",
+      "noReminder": "Không nhắc",
+      "defaultPlan": {
+        "staffName": "BS. Đặng Thùy, bác sĩ chuyên khoa đột quỵ",
+        "diagnosis": "Đột quỵ do thiếu máu cục bộ, đã tiêu huyết khối · rung nhĩ kịch phát mới",
+        "meds": [
+          {
+            "name": "Apixaban",
+            "dose": "5 mg",
+            "times": [
+              "08:00",
+              "18:00"
+            ],
+            "change": "New",
+            "note": "Ngăn cục máu đông hình thành do nhịp tim không đều. Thay thế aspirin.",
+            "key": "apixaban"
+          },
+          {
+            "name": "Perindopril",
+            "dose": "4 mg",
+            "times": [
+              "08:00"
+            ],
+            "change": "New",
+            "note": "Hạ huyết áp và bảo vệ não.",
+            "key": "perindopril"
+          },
+          {
+            "name": "Atorvastatin",
+            "dose": "40 mg",
+            "times": [
+              "21:00"
+            ],
+            "change": "Increased",
+            "note": "Hạ cholesterol. Liều tăng từ 20 mg.",
+            "key": "atorvastatin"
+          },
+          {
+            "name": "Amlodipine",
+            "dose": "5 mg",
+            "times": [
+              "18:00"
+            ],
+            "change": "Continue",
+            "note": "Thuốc huyết áp, như trước.",
+            "key": "amlodipine"
+          },
+          {
+            "name": "Vitamin D",
+            "dose": "1000 IU",
+            "times": [
+              "08:00"
+            ],
+            "change": "Continue",
+            "note": "Cho xương, như trước.",
+            "key": "vitamin_d"
+          },
+          {
+            "name": "Aspirin",
+            "dose": "100 mg",
+            "times": [],
+            "change": "Stop",
+            "note": "Ngừng uống thuốc này. Giờ đã có apixaban đảm nhiệm.",
+            "key": "aspirin"
+          }
+        ],
+        "activities": [
+          {
+            "text": "Đi bộ 20 phút mỗi ngày",
+            "times": [
+              "10:00"
+            ],
+            "reminder": "Đến giờ đi bộ 20 phút của bà rồi.",
+            "key": "walk"
+          },
+          {
+            "text": "Đo huyết áp buổi sáng và buổi tối, mục tiêu dưới 130/80",
+            "times": [
+              "08:15",
+              "18:15"
+            ],
+            "reminder": "Đến giờ đo huyết áp rồi. Mục tiêu là dưới 130/80.",
+            "key": "blood_pressure"
+          },
+          {
+            "text": "Bài tập nói 15 phút",
+            "times": [
+              "14:00"
+            ],
+            "reminder": "Đến giờ tập nói rồi, 15 phút.",
+            "key": "speech"
+          },
+          {
+            "text": "Uống 1,5 L nước mỗi ngày",
+            "times": [
+              "11:00",
+              "16:00"
+            ],
+            "reminder": "Đến lúc uống một ly nước rồi.",
+            "key": "water"
+          },
+          {
+            "text": "Ăn nhạt, dưới 5 g muối mỗi ngày",
+            "times": []
+          },
+          {
+            "text": "Không lái xe trong 1 tháng",
+            "times": []
+          },
+          {
+            "text": "Gọi 998 ngay nếu mặt bị xệ, tay yếu hoặc nói khó",
+            "times": []
+          }
+        ],
+        "followUps": [
+          {
+            "text": "Tái khám bác sĩ gia đình với BS. Bùi Phương lúc 10:30",
+            "inDays": 7
+          },
+          {
+            "text": "Vật lý trị liệu tại nhà",
+            "inDays": 4
+          },
+          {
+            "text": "Âm ngữ trị liệu, mỗi tuần một lần trong 6 tuần",
+            "inDays": 6
+          },
+          {
+            "text": "Phòng khám đột quỵ, Corniche lúc 09:00",
+            "inDays": 45
+          },
+          {
+            "text": "Xét nghiệm máu (thận, khi dùng apixaban)",
+            "inDays": 7
+          }
+        ],
+        "notes": "Bà đã bị một cơn đột quỵ nhẹ vào ngày 15 October. Bệnh viện đã điều trị kịp thời và bà đang hồi phục tốt. Họ cũng phát hiện nhịp tim của bà đôi khi không đều, nên có thêm một loại thuốc mới để ngăn cục máu đông."
+      },
+      "dosePlaceholder": "5 mg"
+    }
+  },
+  "actions": {
+    "row": [
+      [
+        "Mở toàn bộ hồ sơ",
+        "Đã mở hồ sơ trong EMR (bản demo)",
+        "Đã mở"
+      ],
+      [
+        "Nhắn bác sĩ gia đình",
+        "Đã gửi tin nhắn bảo mật cho bác sĩ gia đình",
+        "Đã gửi"
+      ],
+      [
+        "Giao cho tôi",
+        "Đã giao cho bạn",
+        "Đã phân công"
+      ]
+    ],
+    "kpi": [
+      [
+        "Thêm vào danh sách theo dõi",
+        "Đã thêm vào danh sách theo dõi của bạn",
+        "Đang theo dõi"
+      ],
+      [
+        "Xuất CSV",
+        "Đã xếp hàng xuất",
+        "Đã xuất"
+      ]
+    ],
+    "mini": [
+      [
+        "Gắn cờ để xem xét",
+        "Đã gắn cờ",
+        "Đã gắn cờ"
+      ],
+      [
+        "Giao cho tôi",
+        "Đã giao cho bạn",
+        "Đã phân công"
+      ]
+    ]
+  }
+}
