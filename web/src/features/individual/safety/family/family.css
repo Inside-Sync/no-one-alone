@@ -1,0 +1,74 @@
+/* Family view, phase 2 (task W2): who else is coming, the hospital block, the 115 strip and confirmation steps.
+   Every class starts with fm- so nothing here reaches the hospital or government views. Glass tokens of the tab;
+   logical properties only. Meaning is carried by words and icons, never by colour alone. */
+
+.fm-h3{display:flex;align-items:center;gap:7px;margin:0;font-size:13.5px;font-weight:600}
+.fm-h3 .ic{font-size:16px;color:var(--brand)}
+.fm-num{font-variant-numeric:tabular-nums;font-weight:500;opacity:.85}
+
+/* 115: the red strip sits right above the button; the button is on every open card */
+.fm-115{display:grid;gap:8px;justify-items:start}
+.fm-115.is-prompt{padding:12px;border-radius:16px;background:rgba(217,68,63,.1);box-shadow:inset 0 0 0 2px rgba(217,68,63,.55)}
+.fm-115-strip{display:flex;align-items:flex-start;gap:9px;margin:0;font-size:15.5px;font-weight:700;line-height:1.4;color:var(--bad-text)}
+.fm-115-strip .ic{font-size:20px;margin-top:1px;flex:none}
+.fm-115-btn{min-height:48px;font-size:15px}
+.fm-115.is-prompt .fm-115-btn{min-height:52px;padding-inline:22px;font-size:16px}
+.fm-115-note{margin:0;font-size:12.5px;color:var(--ink2);max-width:62ch}
+body.night .fm-115.is-prompt{background:rgba(255,123,127,.13);box-shadow:inset 0 0 0 2px rgba(255,123,127,.6)}
+body.night .fm-115-strip{color:#ffd2cf}
+
+/* The wearer's own "I am fine", and calling the wearer */
+.fm-wearer{display:grid;gap:8px;justify-items:start}
+.fm-wearer-ok{display:flex;align-items:flex-start;gap:8px;margin:0;padding:9px 12px;border-radius:12px;font-size:13.5px;font-weight:500;line-height:1.45;color:var(--warn-text);background:rgba(185,127,4,.12);box-shadow:inset 0 0 0 1px rgba(185,127,4,.32)}
+.fm-wearer-ok .ic{font-size:16px;margin-top:1px;flex:none}
+.fm-wearer-call,.fm-hosp-call{min-height:44px;flex-wrap:wrap;white-space:normal;text-decoration:none}
+body.night .fm-wearer-ok{color:#ffd88a;background:rgba(243,192,79,.14);box-shadow:inset 0 0 0 1px rgba(243,192,79,.4)}
+
+/* Who else is coming */
+.fm-helpers{display:grid;gap:8px}
+.fm-nobody{display:flex;align-items:center;gap:8px;margin:0;font-size:14px;font-weight:700;color:var(--bad-text)}
+.fm-nobody .ic{font-size:17px}
+.fm-helper-list{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:6px}
+.fm-helper{display:inline-flex;align-items:center;gap:7px;padding:6px 11px;border-radius:12px;font-size:13px;background:var(--glass-2);box-shadow:var(--glass-edge);min-width:0}
+.fm-helper .ic{font-size:15px;color:var(--muted-text)}
+.fm-helper-name{font-weight:600;overflow-wrap:anywhere}
+.fm-helper-state{color:var(--ink2)}
+.fm-helper-state small{font-size:11.5px;color:var(--muted-text);font-variant-numeric:tabular-nums}
+.fm-helper.is-arrived .ic,.fm-helper.is-resolved .ic{color:var(--good)}
+.fm-helper.is-arrived,.fm-helper.is-on_my_way{box-shadow:var(--glass-edge),inset 0 0 0 1.5px color-mix(in srgb,var(--good) 55%,transparent)}
+.fm-helper.is-on_my_way .ic{color:var(--brand)}
+.fm-helper.is-cannot .fm-helper-state{text-decoration:none;color:var(--muted-text)}
+body.night .fm-nobody{color:#ffc9c6}
+
+/* Hospital block */
+.fm-hosp{display:grid;gap:10px;padding:14px;border-radius:16px;background:var(--glass-2);box-shadow:var(--glass-edge);min-width:0}
+.fm-hosp-head{display:flex;flex-wrap:wrap;align-items:center;gap:6px 12px}
+.fm-area{font-size:12.5px;color:var(--muted-text)}
+.fm-hosp-line{margin:0;font-size:15px;font-weight:600;line-height:1.45}
+.fm-hosp-line.is-waiting{color:var(--warn-text)}
+.fm-hosp-line.is-progress{color:var(--good-text)}
+.fm-hosp-line.is-alert{color:var(--bad-text)}
+.fm-times{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:6px 14px;font-size:12.5px;color:var(--muted-text)}
+.fm-times b{color:var(--ink);font-weight:600;font-variant-numeric:tabular-nums}
+.fm-hosp-why{display:flex;align-items:flex-start;gap:8px;margin:0;font-size:13.5px;line-height:1.45;color:var(--ink2)}
+.fm-hosp-why .ic{font-size:16px;margin-top:1px;flex:none}
+.fm-hosp-actions{display:flex;flex-wrap:wrap;gap:8px}
+.fm-hosp-btn{min-height:44px}
+.fm-action{margin:0;font-size:13px;font-weight:500;color:var(--ink2)}
+.fm-action.is-unsure{padding:8px 12px;border-radius:12px;color:var(--warn-text);background:rgba(185,127,4,.12);box-shadow:inset 0 0 0 1px rgba(185,127,4,.32)}
+body.night .fm-hosp-line.is-waiting,body.night .fm-action.is-unsure{color:#ffd88a}
+body.night .fm-hosp-line.is-progress{color:#8fe3b5}
+body.night .fm-hosp-line.is-alert{color:#ffc9c6}
+
+/* Confirmation step */
+.fm-confirm{display:grid;gap:8px;padding:12px 14px;border-radius:14px;background:var(--glass-2);box-shadow:var(--glass-edge),inset 0 0 0 1.5px var(--brand)}
+.fm-confirm.is-danger{box-shadow:var(--glass-edge),inset 0 0 0 2px rgba(217,68,63,.6)}
+.fm-confirm-title{font-size:15px}
+.fm-confirm-body{margin:0;font-size:13.5px;line-height:1.45;color:var(--ink2)}
+.fm-confirm-actions{display:flex;flex-wrap:wrap;gap:8px}
+.fm-confirm-actions .btn{min-height:44px;white-space:normal;text-align:start}
+
+@media (max-width:520px){
+  .fm-115-btn,.fm-hosp-btn,.fm-wearer-call,.fm-hosp-call,.fm-confirm-actions .btn{flex:1 1 100%;justify-self:stretch;width:100%}
+  .fm-115,.fm-wearer{justify-items:stretch}
+}
