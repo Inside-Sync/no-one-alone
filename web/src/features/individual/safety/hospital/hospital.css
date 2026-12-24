@@ -1,0 +1,154 @@
+/* Hospital view of the Safety calls tab (task W3). Every class starts with hs- so nothing here reaches the family or
+   government views. Built on the tab's glass cards and tokens; logical properties only. A case that needs attention is
+   marked by a thick edge, a ring and a flag with words, never by colour alone. Big buttons (min 48px) for staff under
+   stress; times use tabular numbers so a ticking clock does not shift the layout. */
+
+/* Status bar: the fixed "keep this page open" strip on top of the usual bar */
+.hs-keep{flex-basis:100%;display:flex;align-items:flex-start;gap:8px;margin:0;padding:8px 12px;border-radius:12px;font-size:13.5px;font-weight:600;line-height:1.4;color:var(--warn-text);background:rgba(185,127,4,.12);box-shadow:inset 0 0 0 1px rgba(185,127,4,.32)}
+.hs-keep .ic{font-size:16px;margin-top:1px}
+.hs-org b{color:var(--ink);font-weight:600}
+body.night .hs-keep{color:#ffd88a;background:rgba(243,192,79,.14);box-shadow:inset 0 0 0 1px rgba(243,192,79,.4)}
+
+/* Section tabs */
+.hs-tabs{display:flex;gap:4px;padding:4px;border-radius:16px}
+.hs-tab{flex:1 1 0;display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:8px 12px;border:0;border-radius:12px;font:inherit;font-size:14.5px;font-weight:500;color:var(--ink2);background:transparent;cursor:pointer}
+.hs-tab:hover{background:var(--glass-2)}
+.hs-tab.is-current{background:rgba(255,255,255,.95);color:var(--brand-text);font-weight:700;box-shadow:0 1px 3px rgba(8,50,48,.14),inset 0 0 0 1.5px var(--brand)}
+.hs-tab:focus-visible{outline:2px solid var(--brand-2);outline-offset:2px}
+.hs-tab-count{min-width:24px;padding:1px 8px;border-radius:10px;font-size:12.5px;font-weight:700;font-variant-numeric:tabular-nums;background:var(--glass-2);color:var(--ink2);box-shadow:var(--glass-edge)}
+.hs-tab-count.is-urgent{background:var(--sos-fill);color:#fff;box-shadow:none}
+body.night .hs-tab:not(.is-current){color:var(--ink)}
+body.night .hs-tab.is-current{background:rgba(255,255,255,.92);--brand-text:#064a42}
+body.night .hs-tab.is-current .hs-tab-count:not(.is-urgent){color:#0d2a2a}
+
+/* Notice after an action */
+.hs-notice{display:flex;align-items:center;gap:10px;padding:10px 10px 10px 14px;border-radius:14px;font-size:14px;font-weight:600;line-height:1.4}
+.hs-notice.is-done{background:rgba(31,143,95,.14);color:var(--good-text);box-shadow:inset 0 0 0 1px rgba(31,143,95,.35)}
+.hs-notice.is-error{background:rgba(217,68,63,.14);color:var(--bad-text);box-shadow:inset 0 0 0 1.5px rgba(217,68,63,.45)}
+.hs-notice .ic{font-size:18px}
+.hs-notice-text{flex:1 1 auto;min-width:0}
+.hs-notice-x{min-width:40px;min-height:40px}
+body.night .hs-notice.is-done{color:#8fe3b5;background:rgba(114,210,156,.14)}
+body.night .hs-notice.is-error{color:#ffc9c6;background:rgba(255,123,127,.16)}
+
+/* Board: list, and the open case beside it on wide screens or instead of it on narrow ones */
+.hs-board{display:grid;grid-template-columns:minmax(0,1fr);gap:16px;align-items:start}
+.hs-list{display:grid;gap:12px;min-width:0;align-content:start}
+.hs-empty{display:flex;margin:0;font-size:14px}
+
+/* Case card */
+.hs-card{gap:12px;border-inline-start:6px solid transparent}
+.hs-card.is-waiting{border-inline-start-color:var(--sos)}
+.hs-card.is-attn{box-shadow:var(--glass-edge),var(--glass-drop),inset 0 0 0 2px rgba(239,78,74,.55)}
+.hs-card.is-selected{box-shadow:var(--glass-edge),var(--glass-drop),inset 0 0 0 2.5px var(--brand)}
+.hs-card-top,.hs-detail-top{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px}
+.hs-state{display:inline-flex;align-items:center;gap:6px;padding:5px 11px;border-radius:10px;font-size:12.5px;font-weight:700;letter-spacing:.02em;background:var(--glass-2);color:var(--ink);box-shadow:var(--glass-edge)}
+.hs-state .ic{font-size:15px}
+.hs-state.is-open{background:var(--sos-fill);color:#fff;box-shadow:none;text-transform:uppercase;letter-spacing:.05em}
+.hs-state.is-act{color:var(--bad-text);box-shadow:var(--glass-edge),inset 0 0 0 1.5px rgba(217,68,63,.5)}
+.hs-state.is-go{color:var(--warn-text);box-shadow:var(--glass-edge),inset 0 0 0 1.5px rgba(185,127,4,.5)}
+.hs-state.is-there{color:var(--good-text);box-shadow:var(--glass-edge),inset 0 0 0 1.5px rgba(31,143,95,.5)}
+.hs-state.is-done{color:var(--muted-text)}
+.hs-state.is-unknown{color:var(--ink2);border:1.5px dashed var(--muted)}
+body.night .hs-state.is-act{color:#ffc9c6}
+body.night .hs-state.is-go{color:#ffd88a}
+body.night .hs-state.is-there{color:#8fe3b5}
+.hs-waited{display:inline-flex;flex-wrap:wrap;align-items:center;gap:4px 8px;margin-inline-start:auto;font-size:13px;color:var(--muted-text);font-variant-numeric:tabular-nums}
+.hs-waited b{font-size:16px;font-weight:700;color:var(--ink)}
+.hs-at{font-size:12.5px}
+.hs-where{display:grid;gap:2px}
+.hs-area{margin:0;font-size:22px;font-weight:650;letter-spacing:-.2px;line-height:1.25;overflow-wrap:anywhere}
+.hs-dist{display:flex;align-items:center;gap:6px;margin:0;font-size:15px;font-weight:500;color:var(--ink2)}
+.hs-dist .ic{color:var(--hue-red)}
+
+.hs-facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:0}
+.hs-facts div{display:grid;gap:2px;padding:8px 10px;border-radius:12px;background:var(--glass-2);box-shadow:var(--glass-edge);min-width:0}
+.hs-facts dt{font-size:11.5px;color:var(--muted-text)}
+.hs-facts dd{margin:0;font-size:13.5px;font-weight:600;line-height:1.35;overflow-wrap:anywhere}
+.hs-facts div:first-child{grid-column:1/-1}
+.hs-facts div:first-child dd{font-size:15px}
+
+.hs-flags{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+.hs-flag{display:flex;align-items:flex-start;gap:8px;padding:8px 12px;border-radius:12px;font-size:14px;font-weight:600;line-height:1.4}
+.hs-flag .ic{font-size:17px;margin-top:1px}
+.hs-flag.bad{background:rgba(217,68,63,.14);color:var(--bad-text);box-shadow:inset 0 0 0 1.5px rgba(217,68,63,.45)}
+.hs-flag.warn{background:rgba(185,127,4,.12);color:var(--warn-text);box-shadow:inset 0 0 0 1px rgba(185,127,4,.4)}
+.hs-flag.info{background:var(--glass-2);color:var(--ink);box-shadow:var(--glass-edge)}
+body.night .hs-flag.bad{color:#ffc9c6;background:rgba(255,123,127,.16)}
+body.night .hs-flag.warn{color:#ffd88a;background:rgba(243,192,79,.14)}
+
+.hs-privacy{display:flex;align-items:flex-start;gap:8px;margin:0;font-size:13px;color:var(--muted-text);line-height:1.4}
+.hs-privacy .ic{font-size:15px;margin-top:1px}
+.hs-neutral{margin:0;padding:8px 12px;border-radius:12px;font-size:13.5px;line-height:1.4;color:var(--ink);background:var(--glass-2);border:1.5px dashed var(--muted)}
+.hs-muted{margin:0;font-size:13px;color:var(--muted-text)}
+
+/* Buttons: large, wrap on phones */
+.hs-actions{display:flex;flex-wrap:wrap;gap:10px}
+.hs-btn{min-height:48px;padding-inline:20px;font-size:15px;font-weight:600;white-space:normal;text-align:center}
+.hs-primary{min-width:160px}
+.hs-btn:focus-visible,.hs-back:focus-visible,.hs-notice-x:focus-visible{outline:3px solid var(--brand-2);outline-offset:2px}
+
+/* Forms (decline, withdraw, close) */
+.hs-form{display:grid;gap:10px;padding:14px;border-radius:14px;background:var(--glass-2);box-shadow:var(--glass-edge),inset 0 0 0 1.5px var(--brand)}
+.hs-form-title{font-size:15.5px}
+.hs-form-body{margin:0;font-size:13.5px;color:var(--ink2);line-height:1.45}
+.hs-form textarea{font:inherit;font-size:14.5px;color:var(--ink);background:rgba(255,255,255,.7);border:0;border-radius:12px;padding:10px 12px;min-width:0;width:100%;resize:vertical;box-shadow:inset 0 0 0 1px var(--line)}
+.hs-form textarea:focus-visible{outline:0;background:#fff;box-shadow:inset 0 0 0 1.5px var(--brand),0 0 0 4px color-mix(in srgb,var(--brand) 18%,transparent)}
+.hs-form textarea[aria-invalid="true"]{box-shadow:inset 0 0 0 2px var(--bad)}
+.hs-count{font-size:12px;color:var(--muted-text);font-variant-numeric:tabular-nums}
+.hs-choices{display:grid;gap:8px;margin:0;padding:0;border:0;min-width:0}
+.hs-choices legend{padding:0;margin-bottom:6px;font-size:12.5px;font-weight:600;color:var(--ink2)}
+.hs-choice{position:relative;display:flex;align-items:center;gap:10px;min-height:48px;padding:8px 14px;border-radius:12px;font-size:14.5px;font-weight:500;background:rgba(255,255,255,.6);box-shadow:inset 0 0 0 1px var(--line);cursor:pointer}
+.hs-choice input{width:20px;height:20px;margin:0;accent-color:var(--brand)}
+.hs-choice.is-checked{font-weight:700;box-shadow:inset 0 0 0 2px var(--brand)}
+.hs-choice:has(input:focus-visible){outline:2px solid var(--brand-2);outline-offset:2px}
+body.night .hs-form textarea{background:rgba(255,255,255,.08)}
+body.night .hs-form textarea:focus-visible{background:rgba(255,255,255,.14)}
+body.night .hs-choice{background:rgba(255,255,255,.06)}
+
+/* Detail */
+.hs-detail{gap:14px;min-width:0;border-inline-start:6px solid var(--brand)}
+.hs-back{min-height:40px}
+.hs-detail-title{margin:0;font-size:26px;font-weight:650;letter-spacing:-.3px;line-height:1.2;overflow-wrap:anywhere}
+.hs-detail-title:focus{outline:none}
+.hs-detail-title:focus-visible{outline:2px solid var(--brand-2);outline-offset:4px;border-radius:6px}
+.hs-detail .sf-stale-line{padding:8px 12px;border-radius:12px;background:rgba(185,127,4,.12)}
+.hs-identity{display:grid;gap:10px}
+.hs-block{display:grid;gap:8px;padding:12px 14px;border-radius:16px;background:var(--glass-2);box-shadow:var(--glass-edge);min-width:0}
+.hs-block h3{display:flex;align-items:center;gap:7px;margin:0;font-size:13px;font-weight:600;color:var(--ink2)}
+.hs-block h3 .ic{font-size:15px}
+.hs-person{margin:0;font-size:20px;font-weight:650;overflow-wrap:anywhere}
+.hs-address{margin:0;font-size:16px;font-weight:600;line-height:1.4;overflow-wrap:anywhere}
+.hs-links{display:grid;gap:8px}
+.hs-fix{display:grid;gap:2px}
+.hs-tel{justify-self:start;text-decoration:none;font-variant-numeric:tabular-nums}
+.hs-people{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.hs-people li{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px}
+.hs-timeline{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px}
+.hs-timeline li{display:grid;gap:2px;padding:8px 10px;border-radius:12px;font-size:12.5px;background:var(--glass-2);box-shadow:var(--glass-edge);min-width:0}
+.hs-timeline li b{font-size:14px;font-variant-numeric:tabular-nums}
+.hs-timeline li .ic{font-size:15px}
+.hs-timeline li.done .ic{color:var(--good)}
+.hs-timeline li.wait{background:transparent;box-shadow:none;border:1.5px dashed rgba(13,42,42,.24);color:var(--muted-text)}
+body.night .hs-timeline li.wait{border-color:rgba(255,255,255,.28)}
+
+/* Wide: list and detail side by side, the detail stays in view while the list scrolls */
+@media (min-width:1100px){
+  .hs-board.has-detail{grid-template-columns:minmax(0,5fr) minmax(0,7fr)}
+  .hs-board.has-detail .hs-detail{position:sticky;top:16px}
+}
+/* Narrow: the open case takes the place of the list (the back button returns) */
+@media (max-width:1099px){
+  .hs-board.has-detail .hs-list{display:none}
+  .hs-timeline{grid-template-columns:repeat(auto-fill,minmax(110px,1fr))}
+}
+@media (max-width:520px){
+  .hs-tab{flex-direction:column;gap:2px;padding:6px;font-size:13.5px}
+  .hs-timeline{grid-template-columns:minmax(0,1fr)}
+  .hs-timeline li{grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:8px;padding:6px 10px}
+  .hs-waited{margin-inline-start:0;flex-basis:100%}
+  .hs-actions .hs-btn,.hs-actions .btn{flex:1 1 100%}
+  .hs-tel{justify-self:stretch}
+  .hs-area{font-size:20px}
+  .hs-detail-title{font-size:22px}
+}

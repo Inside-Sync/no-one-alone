@@ -1,0 +1,166 @@
+/* Safety calls tab (InsideSync alerts). Glass cards and tokens of the app; logical properties only, so it also sits
+   right inside an Arabic page (the page itself is Vietnamese, left to right). An unanswered alert is marked by a tag
+   with an icon and words, a thick edge and a ring, never by colour alone. */
+.sf{align-content:start}
+.sf-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+
+/* Role switch: "Xem với vai trò" and three radio pills. The checked one has a filled pill, bold text and a ring,
+   so the choice is not shown by colour alone. Wraps to a column on phones. */
+.sf-roles{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;margin:0;padding:8px 10px 8px 16px;border:0;border-radius:18px;min-width:0}
+.sf-roles-legend{float:inline-start;padding:0;font-size:12.5px;font-weight:600;color:var(--ink2)}
+.sf-roles-options{display:flex;flex-wrap:wrap;gap:4px;padding:3px;border-radius:14px;background:var(--glass-2);box-shadow:var(--glass-edge)}
+.sf-role{position:relative;display:inline-flex;align-items:center;gap:7px;min-height:40px;padding:6px 14px;border-radius:11px;font-size:13.5px;font-weight:500;color:var(--ink2);cursor:pointer}
+.sf-role input{position:absolute;inset:0;margin:0;opacity:0;cursor:pointer}
+.sf-role .ic{font-size:16px}
+.sf-role[data-checked]{background:rgba(255,255,255,.95);color:var(--brand-text);font-weight:700;box-shadow:0 1px 3px rgba(8,50,48,.14),inset 0 0 0 1.5px var(--brand)}
+.sf-role:has(input:focus-visible){outline:2px solid var(--brand-2);outline-offset:2px}
+body.night .sf-roles-options{background:rgba(6,20,24,.55)}
+body.night .sf-role:not([data-checked]){color:var(--ink)}
+body.night .sf-role[data-checked]{background:rgba(255,255,255,.92);--brand-text:#064a42}
+
+/* Role gate: membership check, its failure, and "this account has no role here" */
+.sf-gate-actions{display:flex;flex-wrap:wrap;gap:8px}
+.sf-gate-actions .btn{min-height:42px;padding-inline:18px}
+.sf-norole{max-width:560px;width:100%;justify-self:center}
+
+/* Status bar: last check, open count, sign out; the stale line under it */
+.sf-bar{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;padding:10px 12px 10px 16px;border-radius:18px;font-size:13px}
+.sf-bar-state{display:inline-flex;align-items:center;gap:8px;color:var(--ink2);font-variant-numeric:tabular-nums}
+.sf-bar-state .ic{font-size:15px;color:var(--brand)}
+.sf-count{font-size:12px;font-weight:600;padding:3px 10px;border-radius:10px;background:rgba(217,68,63,.14);color:var(--bad-text)}
+.sf-out{margin-inline-start:auto}
+.sf-bar.is-stale{box-shadow:var(--glass-edge),var(--glass-drop),inset 0 0 0 1.5px var(--warn)}
+.sf-bar.is-stale .sf-bar-state .ic{color:var(--warn)}
+.sf-stale-line{flex-basis:100%;margin:0;font-size:12.5px;color:var(--warn-text);font-weight:500}
+
+/* Sign in */
+.sf-signin{max-width:480px;width:100%;justify-self:center}
+.sf-lead{color:var(--ink2);font-size:14px;max-width:60ch}
+.sf-form{display:grid;gap:12px}
+.sf-field{display:grid;gap:5px;font-size:12.5px;font-weight:500;color:var(--ink2)}
+.sf-field input{font:inherit;font-size:14.5px;color:var(--ink);background:rgba(255,255,255,.7);border:0;border-radius:12px;padding:10px 12px;min-width:0;width:100%;box-shadow:inset 0 0 0 1px var(--line)}
+.sf-field input:focus-visible{outline:0;background:#fff;box-shadow:inset 0 0 0 1.5px var(--brand),0 0 0 4px color-mix(in srgb,var(--brand) 18%,transparent)}
+.sf-field input:disabled{opacity:.6}
+.sf-form .btn{justify-self:start;min-height:42px;padding-inline:18px}
+.btn:disabled{opacity:.55;cursor:default;box-shadow:none}
+.sf-error{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:0;padding:9px 12px;border-radius:12px;font-size:13px;font-weight:500;background:rgba(217,68,63,.12);color:var(--bad-text);box-shadow:inset 0 0 0 1px rgba(217,68,63,.3)}
+.sf-error .ic{font-size:16px}
+.sf-note{display:flex;align-items:center;gap:8px;margin:0;font-size:13px;color:var(--ink2)}
+body.night .sf-field input{background:rgba(255,255,255,.08)}
+body.night .sf-field input:focus-visible{background:rgba(255,255,255,.14)}
+body.night .sf-error{color:#ffc9c6;background:rgba(255,123,127,.16)}
+
+/* Empty state */
+.sf-empty-ic{width:56px;height:56px;font-size:26px}
+.sf-checked{font-size:12.5px;color:var(--muted-text);font-variant-numeric:tabular-nums}
+
+/* Incident card */
+.sf-card{gap:14px;border-inline-start:6px solid transparent}
+.sf-card.is-urgent{border-inline-start-color:var(--sos);box-shadow:var(--glass-edge),var(--glass-drop),inset 0 0 0 2px rgba(239,78,74,.55)}
+.sf-card.is-stale{opacity:.85}
+.sf-card.is-closed{border-inline-start-color:var(--track);opacity:.78}
+.sf-body{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);gap:20px;align-items:start}
+.sf-main{display:grid;gap:12px;min-width:0}
+.sf-head{display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+.sf-tag{display:inline-flex;align-items:center;gap:6px;padding:4px 10px;border-radius:10px;font-size:12px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;background:var(--sos-fill);color:#fff}
+.sf-tag .ic{font-size:14px}
+.sf-tag.closed{background:var(--glass-2);color:var(--ink2);box-shadow:var(--glass-edge)}
+.sf-when{display:inline-flex;align-items:center;gap:6px;font-size:12.5px;color:var(--muted-text);font-variant-numeric:tabular-nums;margin-inline-start:auto}
+.sf-when b{color:var(--ink);font-weight:600}
+.sf-name{font-size:24px;font-weight:600;letter-spacing:-.3px;line-height:1.2;overflow-wrap:anywhere}
+.sf-reason{display:flex;align-items:flex-start;gap:8px;margin:0;font-size:16px;font-weight:500;line-height:1.4}
+.sf-reason .ic{font-size:18px;margin-top:2px;color:var(--hue-red)}
+.sf-mine{display:flex;align-items:center;gap:8px;margin:0;font-size:13.5px;font-weight:600;color:var(--good-text)}
+body.night .sf-mine{color:#8fe3b5}
+
+/* Steps: a row of four on wide cards, a list on phones */
+.sf-steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}
+.sf-steps li{display:flex;align-items:flex-start;gap:7px;padding:8px 10px;border-radius:12px;background:var(--glass-2);box-shadow:var(--glass-edge);font-size:12.5px;min-width:0}
+.sf-steps li .ic{font-size:15px;margin-top:1px}
+.sf-steps li.done .ic{color:var(--good)}
+.sf-steps li.wait{background:transparent;box-shadow:none;border:1.5px dashed rgba(13,42,42,.24)}
+body.night .sf-steps li.wait{border-color:rgba(255,255,255,.28)}
+.sf-steps li.wait .ic{color:var(--muted-text)}
+.sf-step-t{display:grid;min-width:0}
+.sf-step-t b{font-weight:600;line-height:1.3}
+.sf-step-t small{font-size:11.5px;color:var(--muted-text);font-variant-numeric:tabular-nums}
+
+/* Answers */
+.sf-answers{display:grid;gap:10px}
+.sf-buttons{display:flex;flex-wrap:wrap;gap:8px}
+.sf-buttons .btn{min-height:42px;white-space:normal;text-align:start}
+.sf-confirm{display:grid;gap:8px;padding:12px 14px;border-radius:14px;background:var(--glass-2);box-shadow:var(--glass-edge),inset 0 0 0 1.5px var(--brand)}
+.sf-confirm b{font-size:14.5px}
+.sf-confirm p{margin:0;font-size:13px;color:var(--ink2)}
+.sf-call{justify-self:start;min-height:42px;text-decoration:none;flex-wrap:wrap;white-space:normal}
+.sf-call-hint{font-size:11.5px;font-weight:400;opacity:.9}
+
+/* Place */
+.sf-place{display:grid;gap:10px;padding:14px;border-radius:16px;background:var(--glass-2);box-shadow:var(--glass-edge);min-width:0}
+.sf-place h3{display:flex;align-items:center;gap:7px;font-size:13.5px;font-weight:600}
+.sf-place h3 .ic{color:var(--hue-red)}
+.sf-muted{margin:0;font-size:13px;color:var(--muted-text)}
+.sf-facts{display:grid;gap:10px;margin:0}
+.sf-facts div{display:grid;gap:2px}
+.sf-facts dt{font-size:11.5px;color:var(--muted-text)}
+.sf-facts dd{margin:0;font-size:13.5px;display:grid;gap:3px;overflow-wrap:anywhere}
+.sf-maplink{display:inline-flex;align-items:center;gap:6px;width:fit-content;font-size:13px;font-weight:600;color:var(--brand-text);text-decoration:underline;text-underline-offset:2px}
+body.night .sf-maplink{color:var(--hue-teal)}
+
+/* Street map (map/VietMap: Leaflet + Vietmap tiles), in the family place block and the hospital case detail. The
+   tiles are always a light street map, so what is drawn on them (pins, labels, the failure cover) keeps light-theme
+   colours in night mode too. `isolation` keeps Leaflet's pane and control z-indexes (400-1000) inside the frame, so
+   they never cover drawers, dialogs or the sticky bars. */
+.vm{display:grid;gap:6px;min-width:0}
+.vm-frame{position:relative;height:220px;border-radius:12px;overflow:hidden;isolation:isolate;box-shadow:var(--glass-edge)}
+.vm-host{position:absolute;inset:0;z-index:0;isolation:isolate;background:var(--sky2);font:inherit}
+.vm-host .leaflet-control-attribution{font-size:10px}
+.vm-host .leaflet-control-zoom a{color:#0d2a2a}
+.vm-host:focus-visible{outline:2px solid var(--brand);outline-offset:-2px}
+body.night .vm-host .leaflet-tile-pane{filter:brightness(.88)}
+.vm-cover{position:absolute;inset:0;z-index:1;display:grid;place-content:center;justify-items:center;gap:8px;margin:0;padding:12px;
+  text-align:center;font-size:13px;color:var(--ink2);background:var(--sky2)}
+.vm-failed p{margin:0;font-weight:500;color:var(--ink)}
+.vm-marker{background:none;border:0}
+.vm-pin{position:relative;display:block;width:28px;height:28px}
+.vm-pin-mark{display:grid;place-items:center;width:28px;height:28px;color:#fff;border:2px solid #fff;box-shadow:0 2px 6px rgba(8,50,48,.35)}
+.vm-pin-mark svg{width:15px;height:15px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.vm-pin-home .vm-pin-mark{border-radius:7px;background:var(--brand)}
+.vm-pin-last .vm-pin-mark{border-radius:50%;background:var(--bad)}
+.vm-pin-label{position:absolute;inset-inline-start:calc(100% + 4px);top:50%;transform:translateY(-50%);padding:2px 7px;border-radius:8px;
+  font-size:11.5px;font-weight:600;line-height:1.35;white-space:nowrap;color:#0d2a2a;background:rgba(255,255,255,.94);box-shadow:0 1px 4px rgba(8,50,48,.25)}
+.vm-accuracy{stroke:var(--bad);fill:var(--bad);fill-opacity:.12;stroke-opacity:.6}
+.vm-legend{display:flex;flex-wrap:wrap;gap:4px 14px;margin:0;padding:0;list-style:none;font-size:12px;color:var(--muted-text)}
+.vm-legend li{display:inline-flex;align-items:center;gap:6px}
+.vm-key{display:block;width:11px;height:11px;border:1.5px solid #fff;box-shadow:0 0 0 1px var(--line)}
+.vm-key-home{border-radius:3px;background:var(--brand)}
+.vm-key-last{border-radius:50%;background:var(--bad)}
+
+/* Closed */
+.sf-closed-line{display:flex;flex-wrap:wrap;align-items:center;gap:10px}
+.sf-closed-line p{margin:0;font-weight:500}
+.sf-closed-line .btn{margin-inline-start:auto}
+
+@media (max-width:860px){
+  .sf-body{grid-template-columns:minmax(0,1fr)}
+  .sf-steps{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+}
+/* Phones: the family tabs plus "Cuộc gọi an toàn" fit without scrolling the label out of view. */
+@media (max-width:440px){
+  .topnav .tabs:has(> button[lang="vi"]) button{padding-inline:7px;gap:5px}
+}
+@media (max-width:520px){
+  .sf-steps{grid-template-columns:minmax(0,1fr)}
+  .sf-when{margin-inline-start:0;flex-basis:100%}
+  .sf-buttons .btn,.sf-call,.sf-form .btn,.sf-gate-actions .btn{flex:1 1 100%;justify-self:stretch}
+  .sf-roles{padding:10px}
+  .sf-roles-legend{width:100%}
+  .sf-roles-options{flex-direction:column;width:100%}
+  .sf-name{font-size:21px}
+}
+
+/* Shared account line under the role switch (roles/SharedAccountNote): quiet text, the button wraps under it on phones. */
+.sf-shared{flex-wrap:wrap;padding-inline:16px}
+.sf-shared .ic{font-size:15px}
+.sf-shared .btn{min-height:40px}
+@media (max-width:860px){ .sf-shared>span:not(.ic){flex:1 1 200px} }

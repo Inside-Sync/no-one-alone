@@ -71,6 +71,10 @@ jobs:
           VITE_FIREBASE_AUTH_DOMAIN: ${{ vars.GCP_PROJECT_ID }}.firebaseapp.com
           VITE_FIREBASE_PROJECT_ID: ${{ vars.GCP_PROJECT_ID }}
           VITE_FIREBASE_STORAGE_BUCKET: ${{ vars.GCP_PROJECT_ID }}.firebasestorage.app
+          # Safety calls page (/safety-call); without the URL the page does not exist.
+          VITE_INSIDESYNC_API_URL: ${{ vars.VITE_INSIDESYNC_API_URL }}
+          # Public in the browser too; a secret only so it stays out of the logs.
+          VITE_VIETMAP_TILEMAP_KEY: ${{ secrets.VITE_VIETMAP_TILEMAP_KEY }}
         run: |
           npm ci
           npm run build

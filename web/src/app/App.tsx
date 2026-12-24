@@ -6,10 +6,13 @@ import { DrawerProvider } from '@/components/ui/Drawer'
 import { ToastProvider } from '@/components/ui/Toast'
 import { allRoutes, firstPage, INDIVIDUAL_REDIRECTS, LEGACY_ROUTES, ROLE_REDIRECT_PAGES } from '@/domain/views'
 import { RoutedPage } from '@/features/RoutedPage'
+import { isSafetyPath } from '@/config/insideSync'
 import { legacyPagesOn } from '@/config/legacy'
+import { SafetyApp } from '@/features/individual/safety/SafetyApp'
 import { AppStateProvider, useAppState } from '@/state/AppState'
 import { TourProvider } from '@/state/Tour'
 import { LiveIncidentProvider } from '@/state/LiveIncident'
+import { usePathname } from './navigation'
 import { NotFound } from './NotFound'
 
 const KNOWN = new Set(allRoutes().map((r) => `${r.view}/${r.page}`))
@@ -27,7 +30,12 @@ function RoleHome() {
   return <Navigate to={`/individual/${firstPage('individual', who)}`} replace />
 }
 
+/** Safety calls has its own address and none of the demo's frame or state; every other path is the demo. */
 export function App() {
+  return isSafetyPath(usePathname()) ? <SafetyApp /> : <DemoApp />
+}
+
+function DemoApp() {
   return (
     <>
       <Scene />
