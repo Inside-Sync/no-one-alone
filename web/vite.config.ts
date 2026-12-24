@@ -3,6 +3,9 @@ import { fileURLToPath } from "node:url";
 import { loadEnv } from "vite";
 import { defineConfig } from "vitest/config";
 
+// Tests expect Vietnam clock times and CI runs in UTC. Set here, before vitest starts its workers: later is too late.
+if (process.env.VITEST) process.env.TZ = "Asia/Ho_Chi_Minh";
+
 export default defineConfig(({ mode }) => ({
   plugins: [react()],
   resolve: {
